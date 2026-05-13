@@ -1,0 +1,8 @@
+D:\EMILAB\SGINTF\obj\Release\ResolveAssemblyReference.cache
+D:\EMILAB\WinApp1\bin\Release\SgDrivers\SGINTF.dll
+D:\EMILAB\WinApp1\bin\Release\SgDrivers\SGINTF.pdb
+D:\EMILAB\SGINTF\obj\Release\SGINTF.dll
+D:\EMILAB\SGINTF\obj\Release\SGINTF.pdb
+D:\EMILAB\SGIF\obj\Release\ResolveAssemblyReference.cache
+D:\EMILAB\SGIF\obj\Release\SGINTF.dll
+D:\EMILAB\SGIF\obj\Release\SGINTF.pdb

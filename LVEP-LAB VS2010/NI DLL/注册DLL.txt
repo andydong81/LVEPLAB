@@ -1,0 +1,8 @@
+×¢²áNationalInstruments.Common.dll·½·¨£º
+
+C:\Program Files (x86)\Microsoft Visual Studio 8\SDK\v2.0\Bin>gacutil
+gacutil /i C:\NationalInstruments.Common.dll
+
+
+C:\Windows\Microsoft.NET\Framework64\v2.0.50727>regasm
+regasm C:\NationalInstruments.Common.dll

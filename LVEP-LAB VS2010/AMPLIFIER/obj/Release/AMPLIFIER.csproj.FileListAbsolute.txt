@@ -1,0 +1,119 @@
+D:\LFT-LAB\WinApp1\bin\Release\AmplifierDrivers\AMPLIFIER.dll
+D:\LFT-LAB\WinApp1\bin\Release\AmplifierDrivers\AMPLIFIER.pdb
+D:\LFT-LAB\AMPLIFIER\obj\Release\AMPLIFIER.csprojResolveAssemblyReference.cache
+D:\LFT-LAB\AMPLIFIER\obj\Release\AMPLIFIER.Properties.Resources.resources
+D:\LFT-LAB\AMPLIFIER\obj\Release\AMPLIFIER.csproj.GenerateResource.Cache
+D:\LFT-LAB\AMPLIFIER\obj\Release\AMPLIFIER.dll
+D:\LFT-LAB\AMPLIFIER\obj\Release\AMPLIFIER.pdb
+D:\LFT-LAB VS2010\WinApp1\bin\Release\AmplifierDrivers\AMPLIFIER.dll
+D:\LFT-LAB VS2010\WinApp1\bin\Release\AmplifierDrivers\AMPLIFIER.pdb
+D:\LFT-LAB VS2010\AMPLIFIER\obj\Release\AMPLIFIER.csprojResolveAssemblyReference.cache
+D:\LFT-LAB VS2010\AMPLIFIER\obj\Release\AMPLIFIER.Properties.Resources.resources
+D:\LFT-LAB VS2010\AMPLIFIER\obj\Release\AMPLIFIER.csproj.GenerateResource.Cache
+D:\LFT-LAB VS2010\AMPLIFIER\obj\Release\AMPLIFIER.dll
+D:\LFT-LAB VS2010\AMPLIFIER\obj\Release\AMPLIFIER.pdb
+D:\Work\工作\LFT-LAB VS2010-230428\LFT-LAB VS2010\WinApp1\bin\Release\AmplifierDrivers\AMPLIFIER.dll
+D:\Work\工作\LFT-LAB VS2010-230428\LFT-LAB VS2010\WinApp1\bin\Release\AmplifierDrivers\AMPLIFIER.pdb
+D:\Work\工作\LFT-LAB VS2010-230428\LFT-LAB VS2010\AMPLIFIER\obj\Release\AMPLIFIER.csprojResolveAssemblyReference.cache
+D:\Work\工作\LFT-LAB VS2010-230428\LFT-LAB VS2010\AMPLIFIER\obj\Release\AMPLIFIER.Properties.Resources.resources
+D:\Work\工作\LFT-LAB VS2010-230428\LFT-LAB VS2010\AMPLIFIER\obj\Release\AMPLIFIER.csproj.GenerateResource.Cache
+D:\Work\工作\LFT-LAB VS2010-230428\LFT-LAB VS2010\AMPLIFIER\obj\Release\AMPLIFIER.dll
+D:\Work\工作\LFT-LAB VS2010-230428\LFT-LAB VS2010\AMPLIFIER\obj\Release\AMPLIFIER.pdb
+E:\Work\工作\LFT-LAB VS2010-230630\LFT-LAB VS2010\WinApp1\bin\Release\AmplifierDrivers\AMPLIFIER.dll
+E:\Work\工作\LFT-LAB VS2010-230630\LFT-LAB VS2010\WinApp1\bin\Release\AmplifierDrivers\AMPLIFIER.pdb
+E:\Work\工作\LFT-LAB VS2010-230630\LFT-LAB VS2010\AMPLIFIER\obj\Release\AMPLIFIER.csprojResolveAssemblyReference.cache
+E:\Work\工作\LFT-LAB VS2010-230630\LFT-LAB VS2010\AMPLIFIER\obj\Release\AMPLIFIER.Properties.Resources.resources
+E:\Work\工作\LFT-LAB VS2010-230630\LFT-LAB VS2010\AMPLIFIER\obj\Release\AMPLIFIER.csproj.GenerateResource.Cache
+E:\Work\工作\LFT-LAB VS2010-230630\LFT-LAB VS2010\AMPLIFIER\obj\Release\AMPLIFIER.dll
+E:\Work\工作\LFT-LAB VS2010-230630\LFT-LAB VS2010\AMPLIFIER\obj\Release\AMPLIFIER.pdb
+E:\Work\工作\LFT-LAB VS2010-230809\LFT-LAB VS2010\WinApp1\bin\Release\AmplifierDrivers\AMPLIFIER.dll
+E:\Work\工作\LFT-LAB VS2010-230809\LFT-LAB VS2010\WinApp1\bin\Release\AmplifierDrivers\AMPLIFIER.pdb
+E:\Work\工作\LFT-LAB VS2010-230809\LFT-LAB VS2010\AMPLIFIER\obj\Release\AMPLIFIER.csprojResolveAssemblyReference.cache
+E:\Work\工作\LFT-LAB VS2010-230809\LFT-LAB VS2010\AMPLIFIER\obj\Release\AMPLIFIER.Properties.Resources.resources
+E:\Work\工作\LFT-LAB VS2010-230809\LFT-LAB VS2010\AMPLIFIER\obj\Release\AMPLIFIER.csproj.GenerateResource.Cache
+E:\Work\工作\LFT-LAB VS2010-230809\LFT-LAB VS2010\AMPLIFIER\obj\Release\AMPLIFIER.dll
+E:\Work\工作\LFT-LAB VS2010-230809\LFT-LAB VS2010\AMPLIFIER\obj\Release\AMPLIFIER.pdb
+E:\Work\工作\LFT-LAB VS2010-240115\LFT-LAB VS2010\WinApp1\bin\Release\AmplifierDrivers\AMPLIFIER.dll
+E:\Work\工作\LFT-LAB VS2010-240115\LFT-LAB VS2010\WinApp1\bin\Release\AmplifierDrivers\AMPLIFIER.pdb
+E:\Work\工作\LFT-LAB VS2010-240115\LFT-LAB VS2010\AMPLIFIER\obj\Release\AMPLIFIER.csprojResolveAssemblyReference.cache
+E:\Work\工作\LFT-LAB VS2010-240115\LFT-LAB VS2010\AMPLIFIER\obj\Release\AMPLIFIER.Properties.Resources.resources
+E:\Work\工作\LFT-LAB VS2010-240115\LFT-LAB VS2010\AMPLIFIER\obj\Release\AMPLIFIER.csproj.GenerateResource.Cache
+E:\Work\工作\LFT-LAB VS2010-240115\LFT-LAB VS2010\AMPLIFIER\obj\Release\AMPLIFIER.dll
+E:\Work\工作\LFT-LAB VS2010-240115\LFT-LAB VS2010\AMPLIFIER\obj\Release\AMPLIFIER.pdb
+E:\Work\工作\LFT-LAB VS2010-240122\LFT-LAB VS2010\WinApp1\bin\Release\AmplifierDrivers\AMPLIFIER.dll
+E:\Work\工作\LFT-LAB VS2010-240122\LFT-LAB VS2010\WinApp1\bin\Release\AmplifierDrivers\AMPLIFIER.pdb
+E:\Work\工作\LFT-LAB VS2010-240122\LFT-LAB VS2010\AMPLIFIER\obj\Release\AMPLIFIER.csprojResolveAssemblyReference.cache
+E:\Work\工作\LFT-LAB VS2010-240122\LFT-LAB VS2010\AMPLIFIER\obj\Release\AMPLIFIER.Properties.Resources.resources
+E:\Work\工作\LFT-LAB VS2010-240122\LFT-LAB VS2010\AMPLIFIER\obj\Release\AMPLIFIER.csproj.GenerateResource.Cache
+E:\Work\工作\LFT-LAB VS2010-240122\LFT-LAB VS2010\AMPLIFIER\obj\Release\AMPLIFIER.dll
+E:\Work\工作\LFT-LAB VS2010-240122\LFT-LAB VS2010\AMPLIFIER\obj\Release\AMPLIFIER.pdb
+E:\Work\工作\LFT-LAB VS2010-240311\LFT-LAB VS2010\WinApp1\bin\Release\AmplifierDrivers\AMPLIFIER.dll
+E:\Work\工作\LFT-LAB VS2010-240311\LFT-LAB VS2010\WinApp1\bin\Release\AmplifierDrivers\AMPLIFIER.pdb
+E:\Work\工作\LFT-LAB VS2010-240311\LFT-LAB VS2010\AMPLIFIER\obj\Release\AMPLIFIER.csprojResolveAssemblyReference.cache
+E:\Work\工作\LFT-LAB VS2010-240311\LFT-LAB VS2010\AMPLIFIER\obj\Release\AMPLIFIER.Properties.Resources.resources
+E:\Work\工作\LFT-LAB VS2010-240311\LFT-LAB VS2010\AMPLIFIER\obj\Release\AMPLIFIER.csproj.GenerateResource.Cache
+E:\Work\工作\LFT-LAB VS2010-240311\LFT-LAB VS2010\AMPLIFIER\obj\Release\AMPLIFIER.dll
+E:\Work\工作\LFT-LAB VS2010-240311\LFT-LAB VS2010\AMPLIFIER\obj\Release\AMPLIFIER.pdb
+E:\Work\工作\LFT-LAB VS2010-240327\LFT-LAB VS2010\WinApp1\bin\Release\AmplifierDrivers\AMPLIFIER.dll
+E:\Work\工作\LFT-LAB VS2010-240327\LFT-LAB VS2010\WinApp1\bin\Release\AmplifierDrivers\AMPLIFIER.pdb
+E:\Work\工作\LFT-LAB VS2010-240327\LFT-LAB VS2010\AMPLIFIER\obj\Release\AMPLIFIER.Properties.Resources.resources
+E:\Work\工作\LFT-LAB VS2010-240327\LFT-LAB VS2010\AMPLIFIER\obj\Release\AMPLIFIER.csproj.GenerateResource.Cache
+E:\Work\工作\LFT-LAB VS2010-240327\LFT-LAB VS2010\AMPLIFIER\obj\Release\AMPLIFIER.dll
+E:\Work\工作\LFT-LAB VS2010-240327\LFT-LAB VS2010\AMPLIFIER\obj\Release\AMPLIFIER.pdb
+E:\Work\工作\LFT-LAB VS2010-240327\LFT-LAB VS2010\AMPLIFIER\obj\Release\AMPLIFIER.csprojResolveAssemblyReference.cache
+F:\Work\工作\LFT-LAB VS2010-240327\LFT-LAB VS2010\WinApp1\bin\Release\AmplifierDrivers\AMPLIFIER.dll
+F:\Work\工作\LFT-LAB VS2010-240327\LFT-LAB VS2010\WinApp1\bin\Release\AmplifierDrivers\AMPLIFIER.pdb
+F:\Work\工作\LFT-LAB VS2010-240327\LFT-LAB VS2010\AMPLIFIER\obj\Release\AMPLIFIER.csprojResolveAssemblyReference.cache
+F:\Work\工作\LFT-LAB VS2010-240327\LFT-LAB VS2010\AMPLIFIER\obj\Release\AMPLIFIER.Properties.Resources.resources
+F:\Work\工作\LFT-LAB VS2010-240327\LFT-LAB VS2010\AMPLIFIER\obj\Release\AMPLIFIER.csproj.GenerateResource.Cache
+F:\Work\工作\LFT-LAB VS2010-240327\LFT-LAB VS2010\AMPLIFIER\obj\Release\AMPLIFIER.dll
+F:\Work\工作\LFT-LAB VS2010-240327\LFT-LAB VS2010\AMPLIFIER\obj\Release\AMPLIFIER.pdb
+D:\LVEP-LAB VS2010\WinApp1\bin\Release\AmplifierDrivers\AMPLIFIER.dll
+D:\LVEP-LAB VS2010\WinApp1\bin\Release\AmplifierDrivers\AMPLIFIER.pdb
+D:\LVEP-LAB VS2010\AMPLIFIER\obj\Release\AMPLIFIER.csprojResolveAssemblyReference.cache
+D:\LVEP-LAB VS2010\AMPLIFIER\obj\Release\AMPLIFIER.Properties.Resources.resources
+D:\LVEP-LAB VS2010\AMPLIFIER\obj\Release\AMPLIFIER.csproj.GenerateResource.Cache
+D:\LVEP-LAB VS2010\AMPLIFIER\obj\Release\AMPLIFIER.dll
+D:\LVEP-LAB VS2010\AMPLIFIER\obj\Release\AMPLIFIER.pdb
+E:\Work\工作\LVEP-LAB -20240521\LVEP-LAB VS2010\WinApp1\bin\Release\AmplifierDrivers\AMPLIFIER.dll
+E:\Work\工作\LVEP-LAB -20240521\LVEP-LAB VS2010\WinApp1\bin\Release\AmplifierDrivers\AMPLIFIER.pdb
+E:\Work\工作\LVEP-LAB -20240521\LVEP-LAB VS2010\AMPLIFIER\obj\Release\AMPLIFIER.csprojResolveAssemblyReference.cache
+E:\Work\工作\LVEP-LAB -20240521\LVEP-LAB VS2010\AMPLIFIER\obj\Release\AMPLIFIER.Properties.Resources.resources
+E:\Work\工作\LVEP-LAB -20240521\LVEP-LAB VS2010\AMPLIFIER\obj\Release\AMPLIFIER.csproj.GenerateResource.Cache
+E:\Work\工作\LVEP-LAB -20240521\LVEP-LAB VS2010\AMPLIFIER\obj\Release\AMPLIFIER.dll
+E:\Work\工作\LVEP-LAB -20240521\LVEP-LAB VS2010\AMPLIFIER\obj\Release\AMPLIFIER.pdb
+E:\Work\工作\LVEP-LAB -20240601\LVEP-LAB VS2010\WinApp1\bin\Release\AmplifierDrivers\AMPLIFIER.dll
+E:\Work\工作\LVEP-LAB -20240601\LVEP-LAB VS2010\WinApp1\bin\Release\AmplifierDrivers\AMPLIFIER.pdb
+E:\Work\工作\LVEP-LAB -20240601\LVEP-LAB VS2010\AMPLIFIER\obj\Release\AMPLIFIER.csprojResolveAssemblyReference.cache
+E:\Work\工作\LVEP-LAB -20240601\LVEP-LAB VS2010\AMPLIFIER\obj\Release\AMPLIFIER.Properties.Resources.resources
+E:\Work\工作\LVEP-LAB -20240601\LVEP-LAB VS2010\AMPLIFIER\obj\Release\AMPLIFIER.csproj.GenerateResource.Cache
+E:\Work\工作\LVEP-LAB -20240601\LVEP-LAB VS2010\AMPLIFIER\obj\Release\AMPLIFIER.dll
+E:\Work\工作\LVEP-LAB -20240601\LVEP-LAB VS2010\AMPLIFIER\obj\Release\AMPLIFIER.pdb
+E:\Work\工作\LVEP-LAB -20240603\LVEP-LAB VS2010\WinApp1\bin\Release\AmplifierDrivers\AMPLIFIER.dll
+E:\Work\工作\LVEP-LAB -20240603\LVEP-LAB VS2010\WinApp1\bin\Release\AmplifierDrivers\AMPLIFIER.pdb
+E:\Work\工作\LVEP-LAB -20240603\LVEP-LAB VS2010\AMPLIFIER\obj\Release\AMPLIFIER.csprojResolveAssemblyReference.cache
+E:\Work\工作\LVEP-LAB -20240603\LVEP-LAB VS2010\AMPLIFIER\obj\Release\AMPLIFIER.Properties.Resources.resources
+E:\Work\工作\LVEP-LAB -20240603\LVEP-LAB VS2010\AMPLIFIER\obj\Release\AMPLIFIER.csproj.GenerateResource.Cache
+E:\Work\工作\LVEP-LAB -20240603\LVEP-LAB VS2010\AMPLIFIER\obj\Release\AMPLIFIER.dll
+E:\Work\工作\LVEP-LAB -20240603\LVEP-LAB VS2010\AMPLIFIER\obj\Release\AMPLIFIER.pdb
+E:\Work\工作\LVEP-LAB -20241009\LVEP-LAB VS2010\WinApp1\bin\Release\AmplifierDrivers\AMPLIFIER.dll
+E:\Work\工作\LVEP-LAB -20241009\LVEP-LAB VS2010\WinApp1\bin\Release\AmplifierDrivers\AMPLIFIER.pdb
+E:\Work\工作\LVEP-LAB -20241009\LVEP-LAB VS2010\AMPLIFIER\obj\Release\AMPLIFIER.csprojResolveAssemblyReference.cache
+E:\Work\工作\LVEP-LAB -20241009\LVEP-LAB VS2010\AMPLIFIER\obj\Release\AMPLIFIER.Properties.Resources.resources
+E:\Work\工作\LVEP-LAB -20241009\LVEP-LAB VS2010\AMPLIFIER\obj\Release\AMPLIFIER.csproj.GenerateResource.Cache
+E:\Work\工作\LVEP-LAB -20241009\LVEP-LAB VS2010\AMPLIFIER\obj\Release\AMPLIFIER.dll
+E:\Work\工作\LVEP-LAB -20241009\LVEP-LAB VS2010\AMPLIFIER\obj\Release\AMPLIFIER.pdb
+D:\work\LEVP\new\LVEP-LAB VS2010\WinApp1\bin\Release\AmplifierDrivers\AMPLIFIER.dll
+D:\work\LEVP\new\LVEP-LAB VS2010\WinApp1\bin\Release\AmplifierDrivers\AMPLIFIER.pdb
+D:\work\LEVP\new\LVEP-LAB VS2010\AMPLIFIER\obj\Release\AMPLIFIER.csprojResolveAssemblyReference.cache
+D:\work\LEVP\new\LVEP-LAB VS2010\AMPLIFIER\obj\Release\AMPLIFIER.Properties.Resources.resources
+D:\work\LEVP\new\LVEP-LAB VS2010\AMPLIFIER\obj\Release\AMPLIFIER.csproj.GenerateResource.Cache
+D:\work\LEVP\new\LVEP-LAB VS2010\AMPLIFIER\obj\Release\AMPLIFIER.dll
+D:\work\LEVP\new\LVEP-LAB VS2010\AMPLIFIER\obj\Release\AMPLIFIER.pdb
+D:\work\LEVP\withnew\LVEP-LAB VS2010\WinApp1\bin\Release\AmplifierDrivers\AMPLIFIER.dll
+D:\work\LEVP\withnew\LVEP-LAB VS2010\WinApp1\bin\Release\AmplifierDrivers\AMPLIFIER.pdb
+D:\work\LEVP\withnew\LVEP-LAB VS2010\AMPLIFIER\obj\Release\AMPLIFIER.csprojResolveAssemblyReference.cache
+D:\work\LEVP\withnew\LVEP-LAB VS2010\AMPLIFIER\obj\Release\AMPLIFIER.Properties.Resources.resources
+D:\work\LEVP\withnew\LVEP-LAB VS2010\AMPLIFIER\obj\Release\AMPLIFIER.csproj.GenerateResource.Cache
+D:\work\LEVP\withnew\LVEP-LAB VS2010\AMPLIFIER\obj\Release\AMPLIFIER.dll
+D:\work\LEVP\withnew\LVEP-LAB VS2010\AMPLIFIER\obj\Release\AMPLIFIER.pdb

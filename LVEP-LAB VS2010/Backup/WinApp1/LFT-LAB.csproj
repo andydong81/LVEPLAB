@@ -1,0 +1,1687 @@
+﻿<Project DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProductVersion>8.0.50727</ProductVersion>
+    <SchemaVersion>2.0</SchemaVersion>
+    <ProjectGuid>{5B545487-CD17-4597-83D4-B4FF853DB6BC}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>LFILAB</RootNamespace>
+    <AssemblyName>LFT-LAB</AssemblyName>
+    <StartupObject>
+    </StartupObject>
+    <TargetZone>LocalIntranet</TargetZone>
+    <GenerateManifests>false</GenerateManifests>
+    <ApplicationIcon>LFTLAB_1.ico</ApplicationIcon>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <PlatformTarget>x86</PlatformTarget>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+    <UseVSHostingProcess>false</UseVSHostingProcess>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="Accessibility" />
+    <Reference Include="CDSI_USBKey, Version=1.0.0.0, Culture=neutral, processorArchitecture=x86" />
+    <Reference Include="EMILAB.WinFormsUI, Version=1.2.1.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\WinFormsUI\bin\Release\EMILAB.WinFormsUI.dll</HintPath>
+    </Reference>
+    <Reference Include="ICSharpCode.SharpZipLib, Version=0.5.0.0, Culture=neutral, PublicKeyToken=1b03e6acf1164f73">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\ICSharpCode.SharpZipLib.dll</HintPath>
+    </Reference>
+    <Reference Include="itextsharp, Version=1.0.4.0, Culture=neutral">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\itextsharp.dll</HintPath>
+    </Reference>
+    <Reference Include="Ivi.Visa.Interop, Version=5.0.0.0, Culture=neutral, PublicKeyToken=a128c98f1d7717c1, processorArchitecture=x86" />
+    <Reference Include="Khendys.Controls.ExRichTextBox, Version=1.0.4805.20789, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\Khendys.Controls.ExRichTextBox.dll</HintPath>
+    </Reference>
+    <Reference Include="LFI-LAB, Version=1.0.0.0, Culture=neutral, processorArchitecture=x86">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>obj\Release\LFI-LAB.exe</HintPath>
+    </Reference>
+    <Reference Include="NationalInstruments.Common, Version=9.0.20.362, Culture=neutral, PublicKeyToken=4544464cdeaab541, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\NI DLL\NationalInstruments.Common.dll</HintPath>
+    </Reference>
+    <Reference Include="NationalInstruments.Common.Native, Version=9.0.20.362, Culture=neutral, PublicKeyToken=4544464cdeaab541, processorArchitecture=x86">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\NI DLL\NationalInstruments.Common.Native.dll</HintPath>
+    </Reference>
+    <Reference Include="NationalInstruments.NI4882, Version=8.9.20.104, Culture=neutral, PublicKeyToken=4544464cdeaab541, processorArchitecture=x86">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\NI DLL\NationalInstruments.NI4882.dll</HintPath>
+    </Reference>
+    <Reference Include="NationalInstruments.VisaNS, Version=9.0.20.156, Culture=neutral, PublicKeyToken=4544464cdeaab541, processorArchitecture=x86">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\NI DLL\NationalInstruments.VisaNS.dll</HintPath>
+    </Reference>
+    <Reference Include="O2S.Components.PDFRender4NET, Version=1.0.3.0, Culture=neutral, processorArchitecture=MSIL" />
+    <Reference Include="O2S.Components.PDFView4NET, Version=1.0.3.0, Culture=neutral, processorArchitecture=MSIL" />
+    <Reference Include="pdfbox, Version=0.0.0.0, Culture=neutral, processorArchitecture=MSIL" />
+    <Reference Include="SGINTF, Version=1.0.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>bin\Release\SgDrivers\SGINTF.dll</HintPath>
+    </Reference>
+    <Reference Include="Spire.Doc, Version=7.1.13.41035, Culture=neutral, PublicKeyToken=663f351905198cb3, processorArchitecture=MSIL" />
+    <Reference Include="Spire.License, Version=1.3.7.35, Culture=neutral, PublicKeyToken=b1144360237c8b3f, processorArchitecture=MSIL" />
+    <Reference Include="Spire.Pdf, Version=5.1.23.18035, Culture=neutral, PublicKeyToken=663f351905198cb3, processorArchitecture=MSIL" />
+    <Reference Include="System" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Design" />
+    <Reference Include="System.DirectoryServices" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Management" />
+    <Reference Include="System.Web" />
+    <Reference Include="System.Web.Services" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+    <Reference Include="TeeChart, Version=2.0.2652.22324, Culture=neutral, processorArchitecture=MSIL" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="AccountForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="AccountForm.Designer.cs">
+      <DependentUpon>AccountForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="NGS5500.cs" />
+    <Compile Include="ReportChangCheng\AddMultiLineObjDialog.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ReportChangCheng\AddMultiLineObjDialog.Designer.cs">
+      <DependentUpon>AddMultiLineObjDialog.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ReportChangCheng\ChangChengReportTmpl.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ReportChangCheng\ChangChengReportTmpl.designer.cs">
+      <DependentUpon>ChangChengReportTmpl.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ReportChangCheng\OpenTestTmpl.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ReportChangCheng\OpenTestTmpl.designer.cs">
+      <DependentUpon>OpenTestTmpl.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ReportChangCheng\DeviationTmpl.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ReportChangCheng\DeviationTmpl.designer.cs">
+      <DependentUpon>DeviationTmpl.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ReportChangCheng\ReverseVoltageTmpl.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ReportChangCheng\ReverseVoltageTmpl.designer.cs">
+      <DependentUpon>ReverseVoltageTmpl.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ReportChangCheng\LoadDumpTmpl.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ReportChangCheng\LoadDumpTmpl.designer.cs">
+      <DependentUpon>LoadDumpTmpl.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ReportChangCheng\SpireDoc.cs" />
+    <Compile Include="ReportChangCheng\StartProfileTmpl.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ReportChangCheng\StartProfileTmpl.designer.cs">
+      <DependentUpon>StartProfileTmpl.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ReportChangCheng\DropResetTmpl.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ReportChangCheng\DropResetTmpl.designer.cs">
+      <DependentUpon>DropResetTmpl.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ReportChangCheng\MomentaryDropTmpl.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ReportChangCheng\MomentaryDropTmpl.designer.cs">
+      <DependentUpon>MomentaryDropTmpl.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ReportChangCheng\SlowDecreaseIncreaseTmpl.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ReportChangCheng\SlowDecreaseIncreaseTmpl.designer.cs">
+      <DependentUpon>SlowDecreaseIncreaseTmpl.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ReportChangCheng\SuperImposedACTmpl.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ReportChangCheng\SuperImposedACTmpl.designer.cs">
+      <DependentUpon>SuperImposedACTmpl.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ReportChangCheng\OverVoltageTmpl.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ReportChangCheng\OverVoltageTmpl.designer.cs">
+      <DependentUpon>OverVoltageTmpl.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ReportChangCheng\DCTestTmpl.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ReportChangCheng\DCTestTmpl.designer.cs">
+      <DependentUpon>DCTestTmpl.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ReportChangCheng\ShowImageForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ReportChangCheng\ShowImageForm.Designer.cs">
+      <DependentUpon>ShowImageForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Report\AddDeviationDialog.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Report\AddDeviationDialog.Designer.cs">
+      <DependentUpon>AddDeviationDialog.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Report\DeviationList.cs" />
+    <Compile Include="Report\DocGenerate.cs" />
+    <Compile Include="Report\ReportCI220TestResult_UC.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Report\ReportCI220TestResult_UC.Designer.cs">
+      <DependentUpon>ReportCI220TestResult_UC.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Report\ReportCI220Tmpl.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Report\ReportCI220Tmpl.Designer.cs">
+      <DependentUpon>ReportCI220Tmpl.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Report\SampleSelection.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Report\SampleSelection.Designer.cs">
+      <DependentUpon>SampleSelection.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Report\StartTest.cs" />
+    <Compile Include="Report\TestCondition_US.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Report\TestCondition_US.Designer.cs">
+      <DependentUpon>TestCondition_US.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Report\TestStandard.cs" />
+    <Compile Include="SampleInfoTmpl.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="SampleInfoTmpl.Designer.cs">
+      <DependentUpon>SampleInfoTmpl.cs</DependentUpon>
+    </Compile>
+    <Compile Include="TestDeviceTmpl.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="TestDeviceTmpl.Designer.cs">
+      <DependentUpon>TestDeviceTmpl.cs</DependentUpon>
+    </Compile>
+    <Compile Include="AWG.cs" />
+    <Compile Include="Compare.cs" />
+    <Compile Include="Const.cs" />
+    <Compile Include="CustomWaveFormTest.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="CustomWaveFormTest.Designer.cs">
+      <DependentUpon>CustomWaveFormTest.cs</DependentUpon>
+    </Compile>
+    <Compile Include="CustomWaveForms\LineForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="CustomWaveForms\LineForm.Designer.cs">
+      <DependentUpon>LineForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="CustomWaveForms\ButtonEx.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="CustomWaveForms\PolyLineForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="CustomWaveForms\PolyLineForm.Designer.cs">
+      <DependentUpon>PolyLineForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="CustomWaveForms\PulseForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="CustomWaveForms\PulseForm.Designer.cs">
+      <DependentUpon>PulseForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="CustomWaveForms\SineForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="CustomWaveForms\SineForm.Designer.cs">
+      <DependentUpon>SineForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="CustomWaveForms\TransientPulseForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="CustomWaveForms\TransientPulseForm.Designer.cs">
+      <DependentUpon>TransientPulseForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="CustomWaveForms\TriangleForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="CustomWaveForms\TriangleForm.Designer.cs">
+      <DependentUpon>TriangleForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="CustomWave_UC.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="CustomWave_UC.Designer.cs">
+      <DependentUpon>CustomWave_UC.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Devices\AmplifierForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Devices\AmplifierForm.Designer.cs">
+      <DependentUpon>AmplifierForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Devices\Factor.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Devices\Factor.Designer.cs">
+      <DependentUpon>Factor.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Devices\General.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Devices\General.Designer.cs">
+      <DependentUpon>General.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Devices\OcsilloscopeForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Devices\OcsilloscopeForm.Designer.cs">
+      <DependentUpon>OcsilloscopeForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Devices\RemoteCtrl.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Devices\RemoteCtrl.Designer.cs">
+      <DependentUpon>RemoteCtrl.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Devices\SignalGeneratorForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Devices\SignalGeneratorForm.Designer.cs">
+      <DependentUpon>SignalGeneratorForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="EMSChart.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="EMSChart.designer.cs">
+      <DependentUpon>EMSChart.cs</DependentUpon>
+    </Compile>
+    <Compile Include="GlobalCfgForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="GlobalCfgForm.Designer.cs">
+      <DependentUpon>GlobalCfgForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="PowerSupplyDialog.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="PowerSupplyDialog.Designer.cs">
+      <DependentUpon>PowerSupplyDialog.cs</DependentUpon>
+    </Compile>
+    <Compile Include="RefLevel.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="RefLevel.designer.cs">
+      <DependentUpon>RefLevel.cs</DependentUpon>
+    </Compile>
+    <Compile Include="RefLevelForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="RefLevelForm.Designer.cs">
+      <DependentUpon>RefLevelForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="RTFGenerator.cs" />
+    <Compile Include="SetChartRangeDialog.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="SetChartRangeDialog.Designer.cs">
+      <DependentUpon>SetChartRangeDialog.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ShutDownForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ShutDownForm.Designer.cs">
+      <DependentUpon>ShutDownForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UserControls\LevelRange.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="UserControls\LevelRange.Designer.cs">
+      <DependentUpon>LevelRange.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UserControls\Time.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="UserControls\Time.Designer.cs">
+      <DependentUpon>Time.cs</DependentUpon>
+    </Compile>
+    <Compile Include="VISA32.cs" />
+    <Compile Include="UserControls\WaveForms\7637-2\ISO7637-2-Pulse1.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="UserControls\WaveForms\7637-2\ISO7637-2-Pulse1.Designer.cs">
+      <DependentUpon>ISO7637-2-Pulse1.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UserControls\WaveForms\CATL\CATL_7637_4.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="UserControls\WaveForms\CATL\CATL_7637_4.Designer.cs">
+      <DependentUpon>CATL_7637_4.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UserControls\WaveForms\CATL\CATL Ripple.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="UserControls\WaveForms\CATL\CATL Ripple.Designer.cs">
+      <DependentUpon>CATL Ripple.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UserControls\WaveForms\ChangAn\ChangAn Pulse7C.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="UserControls\WaveForms\ChangAn\ChangAn Pulse7C.Designer.cs">
+      <DependentUpon>ChangAn Pulse7C.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UserControls\WaveForms\ChangAn\ChangAn Pulse7D.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="UserControls\WaveForms\ChangAn\ChangAn Pulse7D.Designer.cs">
+      <DependentUpon>ChangAn Pulse7D.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UserControls\WaveForms\CATL\CATL square voltage.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="UserControls\WaveForms\CATL\CATL square voltage.Designer.cs">
+      <DependentUpon>CATL square voltage.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UserControls\WaveForms\ChangCheng\CCSlowICC.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="UserControls\WaveForms\ChangCheng\CCSlowICC.Designer.cs">
+      <DependentUpon>CCSlowICC.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UserControls\WaveForms\ChangCheng\OverCurrent.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="UserControls\WaveForms\ChangCheng\OverCurrent.Designer.cs">
+      <DependentUpon>OverCurrent.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UserControls\WaveForms\ChangCheng\ShortProtect.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="UserControls\WaveForms\ChangCheng\ShortProtect.Designer.cs">
+      <DependentUpon>ShortProtect.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UserControls\WaveForms\ChangCheng\OpenTest_E13.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="UserControls\WaveForms\ChangCheng\OpenTest_E13.Designer.cs">
+      <DependentUpon>OpenTest_E13.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UserControls\WaveForms\ChangCheng\GroundSupplyDeviation.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="UserControls\WaveForms\ChangCheng\GroundSupplyDeviation.Designer.cs">
+      <DependentUpon>GroundSupplyDeviation.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UserControls\WaveForms\ChangCheng\ReversePowerSupply.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="UserControls\WaveForms\ChangCheng\ReversePowerSupply.Designer.cs">
+      <DependentUpon>ReversePowerSupply.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UserControls\WaveForms\ChangCheng\LoadDump.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="UserControls\WaveForms\ChangCheng\LoadDump.Designer.cs">
+      <DependentUpon>LoadDump.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UserControls\WaveForms\ChangCheng\CCFastCCC.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="UserControls\WaveForms\ChangCheng\CCFastCCC.Designer.cs">
+      <DependentUpon>CCFastCCC.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UserControls\WaveForms\ChangCheng\StartProfile.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="UserControls\WaveForms\ChangCheng\StartProfile.Designer.cs">
+      <DependentUpon>StartProfile.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UserControls\WaveForms\ChangCheng\VoltageDropReset.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="UserControls\WaveForms\ChangCheng\VoltageDropReset.Designer.cs">
+      <DependentUpon>VoltageDropReset.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UserControls\WaveForms\ChangCheng\ShortTimeInterrupt_E10.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="UserControls\WaveForms\ChangCheng\ShortTimeInterrupt_E10.Designer.cs">
+      <DependentUpon>ShortTimeInterrupt_E10.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UserControls\WaveForms\ChangCheng\MomentaryDrop.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="UserControls\WaveForms\ChangCheng\MomentaryDrop.Designer.cs">
+      <DependentUpon>MomentaryDrop.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UserControls\WaveForms\ChangCheng\SlowIncreaseDecrease.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="UserControls\WaveForms\ChangCheng\SlowIncreaseDecrease.Designer.cs">
+      <DependentUpon>SlowIncreaseDecrease.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UserControls\WaveForms\ChangCheng\SuperImposedAV.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="UserControls\WaveForms\ChangCheng\SuperImposedAV.Designer.cs">
+      <DependentUpon>SuperImposedAV.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UserControls\WaveForms\ChangCheng\OverVoltage.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="UserControls\WaveForms\ChangCheng\OverVoltage.Designer.cs">
+      <DependentUpon>OverVoltage.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UserControls\WaveForms\ChangCheng\ShortTimeIntDataDialogForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="UserControls\WaveForms\ChangCheng\ShortTimeIntDataDialogForm.Designer.cs">
+      <DependentUpon>ShortTimeIntDataDialogForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UserControls\WaveForms\ChangCheng\ShortTimeInterruption.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="UserControls\WaveForms\ChangCheng\ShortTimeInterruption.Designer.cs">
+      <DependentUpon>ShortTimeInterruption.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UserControls\WaveForms\ChangCheng\DataDialogForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="UserControls\WaveForms\ChangCheng\DataDialogForm.Designer.cs">
+      <DependentUpon>DataDialogForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UserControls\WaveForms\ChangCheng\HV_Ripple.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="UserControls\WaveForms\ChangCheng\HV_Ripple.Designer.cs">
+      <DependentUpon>HV_Ripple.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UserControls\WaveForms\CS_00054\SignalLintShortCircuit.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="UserControls\WaveForms\CS_00054\SignalLintShortCircuit.Designer.cs">
+      <DependentUpon>SignalLintShortCircuit.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UserControls\WaveForms\EnviromentParms_UC.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="UserControls\WaveForms\EnviromentParms_UC.Designer.cs">
+      <DependentUpon>EnviromentParms_UC.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UserControls\WaveForms\FMC1278\AWG_CI230.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="UserControls\WaveForms\FMC1278\AWG_CI230.Designer.cs">
+      <DependentUpon>AWG_CI230.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UserControls\WaveForms\FMC1278\SIG_CI250.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="UserControls\WaveForms\FMC1278\SIG_CI250.Designer.cs">
+      <DependentUpon>SIG_CI250.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UserControls\WaveForms\FMC1278\PFS3001.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="UserControls\WaveForms\FMC1278\PFS3001.Designer.cs">
+      <DependentUpon>PFS3001.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UserControls\WaveForms\FMC1278\CI250ParmsSelect.Dialog.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="UserControls\WaveForms\FMC1278\CI250ParmsSelect.Dialog.Designer.cs">
+      <DependentUpon>CI250ParmsSelect.Dialog.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UserControls\WaveForms\FMC1278\CI250_Correction.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="UserControls\WaveForms\FMC1278\CI250_Correction.Designer.cs">
+      <DependentUpon>CI250_Correction.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UserControls\WaveForms\FMC1278\CI260ParmsSelect.Dialog.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="UserControls\WaveForms\FMC1278\CI260ParmsSelect.Dialog.Designer.cs">
+      <DependentUpon>CI260ParmsSelect.Dialog.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UserControls\WaveForms\FMC1278\TTG RI150Cali.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="UserControls\WaveForms\FMC1278\TTG RI150Cali.Designer.cs">
+      <DependentUpon>TTG RI150Cali.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UserControls\WaveForms\FMC1278\TTG_A12C.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="UserControls\WaveForms\FMC1278\TTG_A12C.Designer.cs">
+      <DependentUpon>TTG_A12C.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UserControls\WaveForms\FMC1278\DeviationDialogForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="UserControls\WaveForms\FMC1278\DeviationDialogForm.Designer.cs">
+      <DependentUpon>DeviationDialogForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UserControls\WaveForms\FMC1278\ReportDialog.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="UserControls\WaveForms\FMC1278\ReportDialog.Designer.cs">
+      <DependentUpon>ReportDialog.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UserControls\WaveForms\FMC1278\SamplesSelectForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="UserControls\WaveForms\FMC1278\SamplesSelectForm.Designer.cs">
+      <DependentUpon>SamplesSelectForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UserControls\WaveForms\FMC1278\FMC1278-V3-CI260.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="UserControls\WaveForms\FMC1278\FMC1278-V3-CI260.Designer.cs">
+      <DependentUpon>FMC1278-V3-CI260.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UserControls\WaveForms\FMC1278\FMC1278-V4-RE321.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="UserControls\WaveForms\FMC1278\FMC1278-V4-RE321.designer.cs">
+      <DependentUpon>FMC1278-V4-RE321.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UserControls\WaveForms\FMC1278\FMC1278-V2-CI220-Mode1.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="UserControls\WaveForms\FMC1278\FMC1278-V2-CI220-Mode1.Designer.cs">
+      <DependentUpon>FMC1278-V2-CI220-Mode1.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UserControls\WaveForms\FMC1278\FMC1278-V2-CI220-Mode2.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="UserControls\WaveForms\FMC1278\FMC1278-V2-CI220-Mode2.designer.cs">
+      <DependentUpon>FMC1278-V2-CI220-Mode2.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UserControls\WaveForms\7637-2\ISO7637-2-Pulse2B.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="UserControls\WaveForms\7637-2\ISO7637-2-Pulse2B.Designer.cs">
+      <DependentUpon>ISO7637-2-Pulse2B.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UserControls\WaveForms\FMC1278\FMC1278-V2-CI230.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="UserControls\WaveForms\FMC1278\FMC1278-V2-CI230.Designer.cs">
+      <DependentUpon>FMC1278-V2-CI230.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UserControls\WaveForms\FMC1278\FMC1278-V2-CI231.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="UserControls\WaveForms\FMC1278\FMC1278-V2-CI231.designer.cs">
+      <DependentUpon>FMC1278-V2-CI231.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UserControls\WaveForms\FMC1278\SamplesForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="UserControls\WaveForms\FMC1278\SamplesForm.Designer.cs">
+      <DependentUpon>SamplesForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UserControls\WaveForms\OBDFunction\OBD_KL30_KL87.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="UserControls\WaveForms\OBDFunction\OBD_KL30_KL87.Designer.cs">
+      <DependentUpon>OBD_KL30_KL87.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UserControls\WaveForms\OBDFunction\OBD_Endurance.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="UserControls\WaveForms\OBDFunction\OBD_Endurance.Designer.cs">
+      <DependentUpon>OBD_Endurance.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UserControls\WaveForms\RENAULT\HEQ-IC-07.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="UserControls\WaveForms\RENAULT\HEQ-IC-07.Designer.cs">
+      <DependentUpon>HEQ-IC-07.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UserControls\WaveForms\RENAULT\EQ-IC-04.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="UserControls\WaveForms\RENAULT\EQ-IC-04.Designer.cs">
+      <DependentUpon>EQ-IC-04.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UserControls\WaveForms\VinFast\PulseHV1.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="UserControls\WaveForms\VinFast\PulseHV1.Designer.cs">
+      <DependentUpon>PulseHV1.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UserControls\WaveForms\VinFast\VinsFast_PulseHV1_RiseData.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="UserControls\WaveForms\VinFast\VinsFast_PulseHV1_RiseData.Designer.cs">
+      <DependentUpon>VinsFast_PulseHV1_RiseData.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UserControls\WaveForms\WaveForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="UserControls\WaveForms\WaveForm.Designer.cs">
+      <DependentUpon>WaveForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UserControls\WaveForms\TransientReportDialog.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="UserControls\WaveForms\TransientReportDialog.Designer.cs">
+      <DependentUpon>TransientReportDialog.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UserControls\WaveForms\Volks Wagon\VW EHV-9.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="UserControls\WaveForms\Volks Wagon\VW EHV-9.designer.cs">
+      <DependentUpon>VW EHV-9.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UserControls\WaveForms\HyundaiMoto\HyundaiMoto-PowerResponseFeasture.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="UserControls\WaveForms\HyundaiMoto\HyundaiMoto-PowerResponseFeasture.Designer.cs">
+      <DependentUpon>HyundaiMoto-PowerResponseFeasture.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UserControls\WaveForms\Volks Wagon\VW EHV-10-2.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="UserControls\WaveForms\Volks Wagon\VW EHV-10-2.Designer.cs">
+      <DependentUpon>VW EHV-10-2.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UserControls\WaveForms\Volks Wagon\VW EHV-10-1.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="UserControls\WaveForms\Volks Wagon\VW EHV-10-1.Designer.cs">
+      <DependentUpon>VW EHV-10-1.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UserControls\WaveForms\7637-2\ISO7637-2-Pulse4.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="UserControls\WaveForms\7637-2\ISO7637-2-Pulse4.Designer.cs">
+      <DependentUpon>ISO7637-2-Pulse4.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UserControls\WaveForms\GMW3172\GMW3172-CrankWaveforms.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="UserControls\WaveForms\GMW3172\GMW3172-CrankWaveforms.Designer.cs">
+      <DependentUpon>GMW3172-CrankWaveforms.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UserControls\WaveForms\GMW3172\GMW3172-DiscreteThresholdVoltage.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="UserControls\WaveForms\GMW3172\GMW3172-DiscreteThresholdVoltage.Designer.cs">
+      <DependentUpon>GMW3172-DiscreteThresholdVoltage.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UserControls\WaveForms\GMW3172\GMW3172-BatteryVoltageDropout.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="UserControls\WaveForms\GMW3172\GMW3172-BatteryVoltageDropout.Designer.cs">
+      <DependentUpon>GMW3172-BatteryVoltageDropout.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UserControls\WaveForms\GMW3172\GMW3172-BatteryLine.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="UserControls\WaveForms\GMW3172\GMW3172-BatteryLine.Designer.cs">
+      <DependentUpon>GMW3172-BatteryLine.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UserControls\WaveForms\FMC1278\FMC1278-V2-CI260.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="UserControls\WaveForms\FMC1278\FMC1278-V2-CI260.Designer.cs">
+      <DependentUpon>FMC1278-V2-CI260.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UserControls\WaveForms\FMC1278\FMC1278-V2-CI250.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="UserControls\WaveForms\FMC1278\FMC1278-V2-CI250.Designer.cs">
+      <DependentUpon>FMC1278-V2-CI250.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UserControls\WaveForms\DataWave.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="UserControls\WaveForms\DataWave.Designer.cs">
+      <DependentUpon>DataWave.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UserControls\WaveForms\ISO16750\Load dump.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="UserControls\WaveForms\ISO16750\Load dump.Designer.cs">
+      <DependentUpon>Load dump.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UserControls\WaveForms\ISO16750\Starting profile.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="UserControls\WaveForms\ISO16750\Starting profile.Designer.cs">
+      <DependentUpon>Starting profile.cs</DependentUpon>
+    </Compile>
+    <Compile Include="StartupForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="StartupForm.designer.cs">
+      <DependentUpon>StartupForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="SaveDeviceForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="SaveDeviceForm.designer.cs">
+      <DependentUpon>SaveDeviceForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Chart.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Chart.Designer.cs">
+      <DependentUpon>Chart.cs</DependentUpon>
+    </Compile>
+    <Compile Include="CRockey2.cs" />
+    <Compile Include="NavigateForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="NavigateForm.Designer.cs">
+      <DependentUpon>NavigateForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="OpenDeviceForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="OpenDeviceForm.designer.cs">
+      <DependentUpon>OpenDeviceForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="OpenForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="OpenForm.Designer.cs">
+      <DependentUpon>OpenForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Event.cs">
+    </Compile>
+    <Compile Include="ProgressForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ProgressForm.Designer.cs">
+      <DependentUpon>ProgressForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Resources.resx</DependentUpon>
+    </Compile>
+    <Compile Include="Report.cs" />
+    <Compile Include="SaveForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="SaveForm.Designer.cs">
+      <DependentUpon>SaveForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="SimpleTable.cs" />
+    <Compile Include="Units.cs" />
+    <Compile Include="VersionForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="VersionForm.Designer.cs">
+      <DependentUpon>VersionForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="CoverForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="CoverForm.designer.cs">
+      <DependentUpon>CoverForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Drivers.cs" />
+    <Compile Include="Structs.cs" />
+    <Compile Include="Utils.cs" />
+    <Compile Include="LoginForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="LoginForm.designer.cs">
+      <DependentUpon>LoginForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="MainForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="MainForm.Designer.cs">
+      <DependentUpon>MainForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <EmbeddedResource Include="AccountForm.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>AccountForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="AccountForm.zh-CN.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>AccountForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ReportChangCheng\AddMultiLineObjDialog.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>AddMultiLineObjDialog.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ReportChangCheng\ChangChengReportTmpl.resx">
+      <DependentUpon>ChangChengReportTmpl.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ReportChangCheng\OpenTestTmpl.resx">
+      <DependentUpon>OpenTestTmpl.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ReportChangCheng\DeviationTmpl.resx">
+      <DependentUpon>DeviationTmpl.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ReportChangCheng\ReverseVoltageTmpl.resx">
+      <DependentUpon>ReverseVoltageTmpl.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ReportChangCheng\LoadDumpTmpl.resx">
+      <DependentUpon>LoadDumpTmpl.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ReportChangCheng\StartProfileTmpl.resx">
+      <DependentUpon>StartProfileTmpl.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ReportChangCheng\DropResetTmpl.resx">
+      <DependentUpon>DropResetTmpl.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ReportChangCheng\MomentaryDropTmpl.resx">
+      <DependentUpon>MomentaryDropTmpl.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ReportChangCheng\SlowDecreaseIncreaseTmpl.resx">
+      <DependentUpon>SlowDecreaseIncreaseTmpl.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ReportChangCheng\SuperImposedACTmpl.resx">
+      <DependentUpon>SuperImposedACTmpl.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ReportChangCheng\OverVoltageTmpl.resx">
+      <DependentUpon>OverVoltageTmpl.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ReportChangCheng\DCTestTmpl.resx">
+      <DependentUpon>DCTestTmpl.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ReportChangCheng\ShowImageForm.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>ShowImageForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Report\AddDeviationDialog.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>AddDeviationDialog.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Report\ReportCI220TestResult_UC.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>ReportCI220TestResult_UC.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Report\ReportCI220Tmpl.resx">
+      <DependentUpon>ReportCI220Tmpl.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Report\SampleSelection.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>SampleSelection.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Report\TestCondition_US.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>TestCondition_US.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SampleInfoTmpl.resx">
+      <DependentUpon>SampleInfoTmpl.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="TestDeviceTmpl.resx">
+      <DependentUpon>TestDeviceTmpl.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CustomWaveFormTest.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>CustomWaveFormTest.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CustomWaveFormTest.zh-CN.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>CustomWaveFormTest.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CustomWaveForms\LineForm.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>LineForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CustomWaveForms\LineForm.zh-CN.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>LineForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CustomWaveForms\PolyLineForm.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>PolyLineForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CustomWaveForms\PolyLineForm.zh-CN.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>PolyLineForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CustomWaveForms\PulseForm.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>PulseForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CustomWaveForms\PulseForm.zh-CN.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>PulseForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CustomWaveForms\SineForm.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>SineForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CustomWaveForms\SineForm.zh-CN.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>SineForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CustomWaveForms\TransientPulseForm.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>TransientPulseForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CustomWaveForms\TransientPulseForm.zh-CN.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>TransientPulseForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CustomWaveForms\TriangleForm.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>TriangleForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CustomWaveForms\TriangleForm.zh-CN.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>TriangleForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CustomWave_UC.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>CustomWave_UC.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CustomWave_UC.zh-CN.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>CustomWave_UC.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Devices\AmplifierForm.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>AmplifierForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Devices\AmplifierForm.zh-CN.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>AmplifierForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Devices\Factor.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>Factor.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Devices\Factor.zh-CN.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>Factor.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Devices\General.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>General.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Devices\General.zh-CN.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>General.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Devices\OcsilloscopeForm.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>OcsilloscopeForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Devices\OcsilloscopeForm.zh-CN.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>OcsilloscopeForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Devices\RemoteCtrl.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>RemoteCtrl.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Devices\RemoteCtrl.zh-CN.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>RemoteCtrl.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Devices\SignalGeneratorForm.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>SignalGeneratorForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Devices\SignalGeneratorForm.zh-CN.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>SignalGeneratorForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="EMSChart.resx">
+      <DependentUpon>EMSChart.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="GlobalCfgForm.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>GlobalCfgForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MainForm.zh-CN.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>MainForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="NavigateForm.zh-CN.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>NavigateForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PowerSupplyDialog.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>PowerSupplyDialog.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="RefLevel.resx">
+      <DependentUpon>RefLevel.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="RefLevelForm.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>RefLevelForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="RefLevelForm.zh-CN.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>RefLevelForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SetChartRangeDialog.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>SetChartRangeDialog.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ShutDownForm.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>ShutDownForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ShutDownForm.zh-CN.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>ShutDownForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UserControls\LevelRange.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>LevelRange.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UserControls\Time.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>Time.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UserControls\WaveForms\7637-2\ISO7637-2-Pulse1.resx">
+      <DependentUpon>ISO7637-2-Pulse1.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UserControls\WaveForms\CATL\CATL_7637_4.resx">
+      <DependentUpon>CATL_7637_4.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UserControls\WaveForms\CATL\CATL_7637_4.zh-CN.resx">
+      <DependentUpon>CATL_7637_4.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UserControls\WaveForms\CATL\CATL Ripple.resx">
+      <DependentUpon>CATL Ripple.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UserControls\WaveForms\CATL\CATL Ripple.zh-CN.resx">
+      <DependentUpon>CATL Ripple.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UserControls\WaveForms\ChangAn\ChangAn Pulse7C.resx">
+      <DependentUpon>ChangAn Pulse7C.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UserControls\WaveForms\ChangAn\ChangAn Pulse7D.resx">
+      <DependentUpon>ChangAn Pulse7D.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UserControls\WaveForms\CATL\CATL square voltage.resx">
+      <DependentUpon>CATL square voltage.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UserControls\WaveForms\CATL\CATL square voltage.zh-CN.resx">
+      <DependentUpon>CATL square voltage.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UserControls\WaveForms\ChangCheng\CCSlowICC.resx">
+      <DependentUpon>CCSlowICC.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UserControls\WaveForms\ChangCheng\CCSlowICC.zh-CN.resx">
+      <DependentUpon>CCSlowICC.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UserControls\WaveForms\ChangCheng\OverCurrent.resx">
+      <DependentUpon>OverCurrent.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UserControls\WaveForms\ChangCheng\ShortProtect.resx">
+      <DependentUpon>ShortProtect.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UserControls\WaveForms\ChangCheng\OpenTest_E13.resx">
+      <DependentUpon>OpenTest_E13.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UserControls\WaveForms\ChangCheng\GroundSupplyDeviation.resx">
+      <DependentUpon>GroundSupplyDeviation.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UserControls\WaveForms\ChangCheng\ReversePowerSupply.resx">
+      <DependentUpon>ReversePowerSupply.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UserControls\WaveForms\ChangCheng\LoadDump.resx">
+      <DependentUpon>LoadDump.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UserControls\WaveForms\ChangCheng\CCFastCCC.resx">
+      <DependentUpon>CCFastCCC.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UserControls\WaveForms\ChangCheng\CCFastCCC.zh-CN.resx">
+      <DependentUpon>CCFastCCC.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UserControls\WaveForms\ChangCheng\StartProfile.resx">
+      <DependentUpon>StartProfile.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UserControls\WaveForms\ChangCheng\VoltageDropReset.resx">
+      <DependentUpon>VoltageDropReset.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UserControls\WaveForms\ChangCheng\ShortTimeInterrupt_E10.resx">
+      <DependentUpon>ShortTimeInterrupt_E10.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UserControls\WaveForms\ChangCheng\MomentaryDrop.resx">
+      <DependentUpon>MomentaryDrop.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UserControls\WaveForms\ChangCheng\SlowIncreaseDecrease.resx">
+      <DependentUpon>SlowIncreaseDecrease.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UserControls\WaveForms\ChangCheng\SuperImposedAV.resx">
+      <DependentUpon>SuperImposedAV.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UserControls\WaveForms\ChangCheng\OverVoltage.resx">
+      <DependentUpon>OverVoltage.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UserControls\WaveForms\ChangCheng\ShortTimeIntDataDialogForm.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>ShortTimeIntDataDialogForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UserControls\WaveForms\ChangCheng\ShortTimeInterruption.resx">
+      <DependentUpon>ShortTimeInterruption.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UserControls\WaveForms\ChangCheng\ShortTimeInterruption.zh-CN.resx">
+      <DependentUpon>ShortTimeInterruption.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UserControls\WaveForms\ChangCheng\DataDialogForm.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>DataDialogForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UserControls\WaveForms\ChangCheng\HV_Ripple.resx">
+      <DependentUpon>HV_Ripple.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UserControls\WaveForms\ChangCheng\HV_Ripple.zh-CN.resx">
+      <DependentUpon>HV_Ripple.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UserControls\WaveForms\CS_00054\SignalLintShortCircuit.resx">
+      <DependentUpon>SignalLintShortCircuit.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UserControls\WaveForms\EnviromentParms_UC.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>EnviromentParms_UC.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UserControls\WaveForms\EnviromentParms_UC.zh-CN.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>EnviromentParms_UC.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UserControls\WaveForms\FMC1278\AWG_CI230.resx">
+      <DependentUpon>AWG_CI230.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UserControls\WaveForms\FMC1278\AWG_CI230.zh-CN.resx">
+      <DependentUpon>AWG_CI230.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UserControls\WaveForms\FMC1278\SIG_CI250.resx">
+      <DependentUpon>SIG_CI250.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UserControls\WaveForms\FMC1278\SIG_CI250.zh-CN.resx">
+      <DependentUpon>SIG_CI250.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UserControls\WaveForms\FMC1278\PFS3001.resx">
+      <DependentUpon>PFS3001.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UserControls\WaveForms\FMC1278\PFS3001.zh-CN.resx">
+      <DependentUpon>PFS3001.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UserControls\WaveForms\FMC1278\CI250ParmsSelect.Dialog.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>CI250ParmsSelect.Dialog.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UserControls\WaveForms\FMC1278\CI250_Correction.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>CI250_Correction.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UserControls\WaveForms\FMC1278\CI260ParmsSelect.Dialog.resx">
+      <DependentUpon>CI260ParmsSelect.Dialog.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UserControls\WaveForms\FMC1278\TTG RI150Cali.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>TTG RI150Cali.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UserControls\WaveForms\FMC1278\TTG_A12C.resx">
+      <DependentUpon>TTG_A12C.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UserControls\WaveForms\FMC1278\DeviationDialogForm.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>DeviationDialogForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UserControls\WaveForms\FMC1278\ReportDialog.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>ReportDialog.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UserControls\WaveForms\FMC1278\SamplesSelectForm.resx">
+      <DependentUpon>SamplesSelectForm.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UserControls\WaveForms\FMC1278\FMC1278-V3-CI260.resx">
+      <DependentUpon>FMC1278-V3-CI260.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UserControls\WaveForms\FMC1278\FMC1278-V4-RE321.resx">
+      <DependentUpon>FMC1278-V4-RE321.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UserControls\WaveForms\FMC1278\FMC1278-V2-CI220-Mode1.resx">
+      <DependentUpon>FMC1278-V2-CI220-Mode1.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UserControls\WaveForms\FMC1278\FMC1278-V2-CI220-Mode2.resx">
+      <DependentUpon>FMC1278-V2-CI220-Mode2.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UserControls\WaveForms\7637-2\ISO7637-2-Pulse2B.resx">
+      <DependentUpon>ISO7637-2-Pulse2B.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UserControls\WaveForms\FMC1278\FMC1278-V2-CI230.resx">
+      <DependentUpon>FMC1278-V2-CI230.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UserControls\WaveForms\FMC1278\FMC1278-V2-CI231.resx">
+      <DependentUpon>FMC1278-V2-CI231.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UserControls\WaveForms\FMC1278\SamplesForm.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>SamplesForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UserControls\WaveForms\OBDFunction\OBD_KL30_KL87.resx">
+      <DependentUpon>OBD_KL30_KL87.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UserControls\WaveForms\OBDFunction\OBD_Endurance.resx">
+      <DependentUpon>OBD_Endurance.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UserControls\WaveForms\RENAULT\HEQ-IC-07.resx">
+      <DependentUpon>HEQ-IC-07.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UserControls\WaveForms\RENAULT\EQ-IC-04.resx">
+      <DependentUpon>EQ-IC-04.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UserControls\WaveForms\VinFast\PulseHV1.resx">
+      <DependentUpon>PulseHV1.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UserControls\WaveForms\VinFast\VinsFast_PulseHV1_RiseData.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>VinsFast_PulseHV1_RiseData.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UserControls\WaveForms\WaveForm.resx">
+      <DependentUpon>WaveForm.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UserControls\WaveForms\TransientReportDialog.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>TransientReportDialog.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UserControls\WaveForms\Volks Wagon\VW EHV-9.resx">
+      <DependentUpon>VW EHV-9.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UserControls\WaveForms\HyundaiMoto\HyundaiMoto-PowerResponseFeasture.resx">
+      <DependentUpon>HyundaiMoto-PowerResponseFeasture.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UserControls\WaveForms\Volks Wagon\VW EHV-10-2.resx">
+      <DependentUpon>VW EHV-10-2.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UserControls\WaveForms\Volks Wagon\VW EHV-10-2.zh-CN.resx">
+      <DependentUpon>VW EHV-10-2.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UserControls\WaveForms\Volks Wagon\VW EHV-10-1.resx">
+      <DependentUpon>VW EHV-10-1.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UserControls\WaveForms\Volks Wagon\VW EHV-10-1.zh-CN.resx">
+      <DependentUpon>VW EHV-10-1.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UserControls\WaveForms\7637-2\ISO7637-2-Pulse4.resx">
+      <DependentUpon>ISO7637-2-Pulse4.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UserControls\WaveForms\GMW3172\GMW3172-CrankWaveforms.resx">
+      <DependentUpon>GMW3172-CrankWaveforms.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UserControls\WaveForms\GMW3172\GMW3172-DiscreteThresholdVoltage.resx">
+      <DependentUpon>GMW3172-DiscreteThresholdVoltage.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UserControls\WaveForms\GMW3172\GMW3172-BatteryVoltageDropout.resx">
+      <DependentUpon>GMW3172-BatteryVoltageDropout.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UserControls\WaveForms\GMW3172\GMW3172-BatteryLine.resx">
+      <DependentUpon>GMW3172-BatteryLine.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UserControls\WaveForms\GMW3172\GMW3172-BatteryLine.zh-CN.resx">
+      <DependentUpon>GMW3172-BatteryLine.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UserControls\WaveForms\FMC1278\FMC1278-V2-CI260.resx">
+      <DependentUpon>FMC1278-V2-CI260.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UserControls\WaveForms\FMC1278\FMC1278-V2-CI250.resx">
+      <DependentUpon>FMC1278-V2-CI250.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UserControls\WaveForms\DataWave.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>DataWave.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UserControls\WaveForms\ISO16750\Load dump.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>Load dump.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UserControls\WaveForms\ISO16750\Load dump.zh-CN.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>Load dump.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UserControls\WaveForms\ISO16750\Starting profile.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>Starting profile.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="StartupForm.resx">
+      <DependentUpon>StartupForm.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="StartupForm.zh-CN.resx">
+      <DependentUpon>StartupForm.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SaveDeviceForm.resx">
+      <DependentUpon>SaveDeviceForm.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SaveDeviceForm.zh-CN.resx">
+      <DependentUpon>SaveDeviceForm.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Chart.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>Chart.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="NavigateForm.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>NavigateForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="OpenDeviceForm.resx">
+      <DependentUpon>OpenDeviceForm.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="OpenDeviceForm.zh-CN.resx">
+      <DependentUpon>OpenDeviceForm.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="OpenForm.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>OpenForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="OpenForm.zh-CN.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>OpenForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ProgressForm.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>ProgressForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <SubType>Designer</SubType>
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SaveForm.resx">
+      <DependentUpon>SaveForm.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SaveForm.zh-CN.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>SaveForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="VersionForm.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>VersionForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="VersionForm.zh-CN.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>VersionForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CoverForm.resx">
+      <DependentUpon>CoverForm.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="LoginForm.resx">
+      <DependentUpon>LoginForm.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="LoginForm.zh-CN.resx">
+      <DependentUpon>LoginForm.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MainForm.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>MainForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UserControls\WaveForms\ISO16750\Momentary drop.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>Momentary drop.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UserControls\WaveForms\ISO16750\Superimposed alternating voltage.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>Superimposed alternating voltage.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UserControls\WaveForms\ISO16750\Superimposed alternating voltage.zh-CN.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>Superimposed alternating voltage.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UserControls\WaveForms\ISO16750\Voltage Drop.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>Voltage Drop.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UserControls\WaveForms\WaveChart.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>WaveChart.cs</DependentUpon>
+    </EmbeddedResource>
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+    <Compile Include="UserControls\WaveForms\ISO16750\Momentary drop.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="UserControls\WaveForms\ISO16750\Momentary drop.Designer.cs">
+      <DependentUpon>Momentary drop.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UserControls\WaveForms\ISO16750\Superimposed alternating voltage.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="UserControls\WaveForms\ISO16750\Superimposed alternating voltage.Designer.cs">
+      <DependentUpon>Superimposed alternating voltage.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UserControls\WaveForms\ISO16750\Voltage Drop.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="UserControls\WaveForms\ISO16750\Voltage Drop.Designer.cs">
+      <DependentUpon>Voltage Drop.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UserControls\WaveForms\WaveChart.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="UserControls\WaveForms\WaveChart.Designer.cs">
+      <DependentUpon>WaveChart.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UserControls\WaveForms\WaveFormCapture.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <COMReference Include="Microsoft.Office.Core">
+      <Guid>{2DF8D04C-5BFA-101B-BDE5-00AA0044DE52}</Guid>
+      <VersionMajor>2</VersionMajor>
+      <VersionMinor>4</VersionMinor>
+      <Lcid>0</Lcid>
+      <WrapperTool>tlbimp</WrapperTool>
+      <Isolated>False</Isolated>
+    </COMReference>
+    <COMReference Include="Microsoft.Office.Interop.Excel">
+      <Guid>{00020813-0000-0000-C000-000000000046}</Guid>
+      <VersionMajor>1</VersionMajor>
+      <VersionMinor>6</VersionMinor>
+      <Lcid>0</Lcid>
+      <WrapperTool>tlbimp</WrapperTool>
+      <Isolated>False</Isolated>
+    </COMReference>
+    <COMReference Include="Microsoft.Office.Interop.Word">
+      <Guid>{00020905-0000-0000-C000-000000000046}</Guid>
+      <VersionMajor>8</VersionMajor>
+      <VersionMinor>4</VersionMinor>
+      <Lcid>0</Lcid>
+      <WrapperTool>tlbimp</WrapperTool>
+      <Isolated>False</Isolated>
+    </COMReference>
+    <COMReference Include="MXCTRLLib">
+      <Guid>{7ABB2C7F-7B83-4AAA-8281-43B91F1E1DB5}</Guid>
+      <VersionMajor>1</VersionMajor>
+      <VersionMinor>1</VersionMinor>
+      <Lcid>0</Lcid>
+      <WrapperTool>tlbimp</WrapperTool>
+      <Isolated>False</Isolated>
+    </COMReference>
+    <COMReference Include="VBIDE">
+      <Guid>{0002E157-0000-0000-C000-000000000046}</Guid>
+      <VersionMajor>5</VersionMajor>
+      <VersionMinor>3</VersionMinor>
+      <Lcid>0</Lcid>
+      <WrapperTool>tlbimp</WrapperTool>
+      <Isolated>False</Isolated>
+    </COMReference>
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\DriverIf\DriverIf.csproj">
+      <Project>{D712ED91-01B5-49AA-A08E-B0E46C6C8DD6}</Project>
+      <Name>DriverIf</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\SGDRIVERS\SGDRIVERS.csproj">
+      <Project>{87831C5C-BAF9-4DF8-89F1-62140A9611B4}</Project>
+      <Name>SGDRIVERS</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="ClassDiagram1.cd" />
+    <None Include="Devices\Resources\FOLDER_CLOSE.bmp" />
+    <None Include="Devices\Resources\FOLDER_OPEN.bmp" />
+    <Content Include="lfilab_icon.ico" />
+    <Content Include="Devices\Resources\dB.png" />
+    <None Include="Devices\Resources\dB1.png" />
+    <Content Include="Devices\Resources\freqChart.jpg" />
+    <Content Include="Devices\Resources\lfilab_icon.png" />
+    <Content Include="Devices\Resources\Pause.png" />
+    <Content Include="Devices\Resources\Start.png" />
+    <Content Include="LFTLAB.ico" />
+    <Content Include="LFTLAB_1.ico" />
+    <Content Include="Resources\ChangChengWaveForm\MomentaryDrop.png" />
+    <None Include="Resources\RadiateLoop.png" />
+    <None Include="Resources\发射环.png" />
+    <None Include="Resources\Coils.png" />
+    <None Include="Devices\Resources\Transducer.jpg" />
+    <None Include="Devices\Resources\SG.jpg" />
+    <None Include="Devices\Resources\NAVIGATE.gif" />
+  </ItemGroup>
+  <Import Project="$(MSBuildBinPath)\Microsoft.CSharp.targets" />
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>

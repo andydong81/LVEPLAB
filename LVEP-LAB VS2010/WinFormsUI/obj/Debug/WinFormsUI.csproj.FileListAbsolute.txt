@@ -1,0 +1,12 @@
+D:\work\LEVP\new\LVEP-LAB VS2010\WinFormsUI\bin\Debug\EMILAB.WinFormsUI.dll
+D:\work\LEVP\new\LVEP-LAB VS2010\WinFormsUI\bin\Debug\EMILAB.WinFormsUI.pdb
+D:\work\LEVP\new\LVEP-LAB VS2010\WinFormsUI\bin\Debug\zh-CN\EMILAB.WinFormsUI.resources.dll
+D:\work\LEVP\new\LVEP-LAB VS2010\WinFormsUI\obj\Debug\EMILAB.WinFormsUI.Content.resources
+D:\work\LEVP\new\LVEP-LAB VS2010\WinFormsUI\obj\Debug\EMILAB.WinFormsUI.DockManager.resources
+D:\work\LEVP\new\LVEP-LAB VS2010\WinFormsUI\obj\Debug\EMILAB.WinFormsUI.FloatWindow.resources
+D:\work\LEVP\new\LVEP-LAB VS2010\WinFormsUI\obj\Debug\EMILAB.WinFormsUI.HiddenMdiChild.resources
+D:\work\LEVP\new\LVEP-LAB VS2010\WinFormsUI\obj\Debug\EMILAB.WinFormsUI.TabWindow.resources
+D:\work\LEVP\new\LVEP-LAB VS2010\WinFormsUI\obj\Debug\WinFormsUI.csproj.GenerateResource.Cache
+D:\work\LEVP\new\LVEP-LAB VS2010\WinFormsUI\obj\Debug\zh-CN\EMILAB.WinFormsUI.resources.dll
+D:\work\LEVP\new\LVEP-LAB VS2010\WinFormsUI\obj\Debug\EMILAB.WinFormsUI.dll
+D:\work\LEVP\new\LVEP-LAB VS2010\WinFormsUI\obj\Debug\EMILAB.WinFormsUI.pdb

@@ -1,0 +1,1419 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!-- 
+    Microsoft ResX Schema 
+    
+    Version 2.0
+    
+    The primary goals of this format is to allow a simple XML format 
+    that is mostly human readable. The generation and parsing of the 
+    various data types are done through the TypeConverter classes 
+    associated with the data types.
+    
+    Example:
+    
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+                
+    There are any number of "resheader" rows that contain simple 
+    name/value pairs.
+    
+    Each data row contains a name, and value. The row also contains a 
+    type or mimetype. Type corresponds to a .NET class that support 
+    text/value conversion through the TypeConverter architecture. 
+    Classes that don't support this are serialized and stored with the 
+    mimetype set.
+    
+    The mimetype is used for serialized objects, and tells the 
+    ResXResourceReader how to depersist the object. This is currently not 
+    extensible. For a given mimetype the value must be set accordingly:
+    
+    Note - application/x-microsoft.net.object.binary.base64 is the format 
+    that the ResXResourceWriter will generate, however the reader can 
+    read any of the formats listed below.
+    
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+    
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array 
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <assembly alias="mscorlib" name="mscorlib, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" />
+  <data name="label1.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <assembly alias="System.Windows.Forms" name="System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" />
+  <data name="label1.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <assembly alias="System.Drawing" name="System.Drawing, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a" />
+  <data name="label1.Location" type="System.Drawing.Point, System.Drawing">
+    <value>8, 15</value>
+  </data>
+  <data name="label1.Size" type="System.Drawing.Size, System.Drawing">
+    <value>89, 12</value>
+  </data>
+  <data name="label1.TabIndex" type="System.Int32, mscorlib">
+    <value>1</value>
+  </data>
+  <data name="label1.Text" xml:space="preserve">
+    <value>Template Name:</value>
+  </data>
+  <data name="&gt;&gt;label1.Name" xml:space="preserve">
+    <value>label1</value>
+  </data>
+  <data name="&gt;&gt;label1.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;label1.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;label1.ZOrder" xml:space="preserve">
+    <value>48</value>
+  </data>
+  <data name="tbTmplName.Location" type="System.Drawing.Point, System.Drawing">
+    <value>127, 12</value>
+  </data>
+  <data name="tbTmplName.Size" type="System.Drawing.Size, System.Drawing">
+    <value>422, 21</value>
+  </data>
+  <data name="tbTmplName.TabIndex" type="System.Int32, mscorlib">
+    <value>2</value>
+  </data>
+  <data name="&gt;&gt;tbTmplName.Name" xml:space="preserve">
+    <value>tbTmplName</value>
+  </data>
+  <data name="&gt;&gt;tbTmplName.Type" xml:space="preserve">
+    <value>System.Windows.Forms.TextBox, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;tbTmplName.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;tbTmplName.ZOrder" xml:space="preserve">
+    <value>47</value>
+  </data>
+  <data name="btnSave.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="btnSave.Location" type="System.Drawing.Point, System.Drawing">
+    <value>555, 10</value>
+  </data>
+  <data name="btnSave.Size" type="System.Drawing.Size, System.Drawing">
+    <value>52, 23</value>
+  </data>
+  <data name="btnSave.TabIndex" type="System.Int32, mscorlib">
+    <value>3</value>
+  </data>
+  <data name="btnSave.Text" xml:space="preserve">
+    <value>Save</value>
+  </data>
+  <data name="&gt;&gt;btnSave.Name" xml:space="preserve">
+    <value>btnSave</value>
+  </data>
+  <data name="&gt;&gt;btnSave.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Button, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;btnSave.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;btnSave.ZOrder" xml:space="preserve">
+    <value>46</value>
+  </data>
+  <data name="btnCancel.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="btnCancel.Location" type="System.Drawing.Point, System.Drawing">
+    <value>613, 9</value>
+  </data>
+  <data name="btnCancel.Size" type="System.Drawing.Size, System.Drawing">
+    <value>52, 23</value>
+  </data>
+  <data name="btnCancel.TabIndex" type="System.Int32, mscorlib">
+    <value>3</value>
+  </data>
+  <data name="btnCancel.Text" xml:space="preserve">
+    <value>Cancel</value>
+  </data>
+  <data name="&gt;&gt;btnCancel.Name" xml:space="preserve">
+    <value>btnCancel</value>
+  </data>
+  <data name="&gt;&gt;btnCancel.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Button, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;btnCancel.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;btnCancel.ZOrder" xml:space="preserve">
+    <value>45</value>
+  </data>
+  <data name="tbDCTest.Location" type="System.Drawing.Point, System.Drawing">
+    <value>169, 49</value>
+  </data>
+  <data name="tbDCTest.Size" type="System.Drawing.Size, System.Drawing">
+    <value>380, 21</value>
+  </data>
+  <data name="tbDCTest.TabIndex" type="System.Int32, mscorlib">
+    <value>5</value>
+  </data>
+  <data name="&gt;&gt;tbDCTest.Name" xml:space="preserve">
+    <value>tbDCTest</value>
+  </data>
+  <data name="&gt;&gt;tbDCTest.Type" xml:space="preserve">
+    <value>System.Windows.Forms.TextBox, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;tbDCTest.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;tbDCTest.ZOrder" xml:space="preserve">
+    <value>44</value>
+  </data>
+  <data name="btnOpenDCTest.Location" type="System.Drawing.Point, System.Drawing">
+    <value>555, 47</value>
+  </data>
+  <data name="btnOpenDCTest.Size" type="System.Drawing.Size, System.Drawing">
+    <value>52, 23</value>
+  </data>
+  <data name="btnOpenDCTest.TabIndex" type="System.Int32, mscorlib">
+    <value>6</value>
+  </data>
+  <data name="btnOpenDCTest.Text" xml:space="preserve">
+    <value>...</value>
+  </data>
+  <data name="&gt;&gt;btnOpenDCTest.Name" xml:space="preserve">
+    <value>btnOpenDCTest</value>
+  </data>
+  <data name="&gt;&gt;btnOpenDCTest.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Button, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;btnOpenDCTest.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;btnOpenDCTest.ZOrder" xml:space="preserve">
+    <value>42</value>
+  </data>
+  <data name="btnViewDCTest.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="btnViewDCTest.Location" type="System.Drawing.Point, System.Drawing">
+    <value>613, 47</value>
+  </data>
+  <data name="btnViewDCTest.Size" type="System.Drawing.Size, System.Drawing">
+    <value>52, 23</value>
+  </data>
+  <data name="btnViewDCTest.TabIndex" type="System.Int32, mscorlib">
+    <value>6</value>
+  </data>
+  <data name="btnViewDCTest.Text" xml:space="preserve">
+    <value>查看</value>
+  </data>
+  <data name="&gt;&gt;btnViewDCTest.Name" xml:space="preserve">
+    <value>btnViewDCTest</value>
+  </data>
+  <data name="&gt;&gt;btnViewDCTest.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Button, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;btnViewDCTest.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;btnViewDCTest.ZOrder" xml:space="preserve">
+    <value>38</value>
+  </data>
+  <data name="cbDCTest.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="cbDCTest.Location" type="System.Drawing.Point, System.Drawing">
+    <value>10, 51</value>
+  </data>
+  <data name="cbDCTest.Size" type="System.Drawing.Size, System.Drawing">
+    <value>126, 16</value>
+  </data>
+  <data name="cbDCTest.TabIndex" type="System.Int32, mscorlib">
+    <value>7</value>
+  </data>
+  <data name="cbDCTest.Text" xml:space="preserve">
+    <value>直流电源电压试验:</value>
+  </data>
+  <data name="&gt;&gt;cbDCTest.Name" xml:space="preserve">
+    <value>cbDCTest</value>
+  </data>
+  <data name="&gt;&gt;cbDCTest.Type" xml:space="preserve">
+    <value>System.Windows.Forms.CheckBox, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;cbDCTest.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;cbDCTest.ZOrder" xml:space="preserve">
+    <value>11</value>
+  </data>
+  <data name="btnReport.Location" type="System.Drawing.Point, System.Drawing">
+    <value>13, 453</value>
+  </data>
+  <data name="btnReport.Size" type="System.Drawing.Size, System.Drawing">
+    <value>75, 23</value>
+  </data>
+  <data name="btnReport.TabIndex" type="System.Int32, mscorlib">
+    <value>8</value>
+  </data>
+  <data name="btnReport.Text" xml:space="preserve">
+    <value>报告</value>
+  </data>
+  <data name="&gt;&gt;btnReport.Name" xml:space="preserve">
+    <value>btnReport</value>
+  </data>
+  <data name="&gt;&gt;btnReport.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Button, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;btnReport.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;btnReport.ZOrder" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <data name="tbOverVoltage.Location" type="System.Drawing.Point, System.Drawing">
+    <value>169, 76</value>
+  </data>
+  <data name="tbOverVoltage.Size" type="System.Drawing.Size, System.Drawing">
+    <value>380, 21</value>
+  </data>
+  <data name="tbOverVoltage.TabIndex" type="System.Int32, mscorlib">
+    <value>5</value>
+  </data>
+  <data name="&gt;&gt;tbOverVoltage.Name" xml:space="preserve">
+    <value>tbOverVoltage</value>
+  </data>
+  <data name="&gt;&gt;tbOverVoltage.Type" xml:space="preserve">
+    <value>System.Windows.Forms.TextBox, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;tbOverVoltage.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;tbOverVoltage.ZOrder" xml:space="preserve">
+    <value>43</value>
+  </data>
+  <data name="btnOpenOverVoltage.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="btnOpenOverVoltage.Location" type="System.Drawing.Point, System.Drawing">
+    <value>555, 74</value>
+  </data>
+  <data name="btnOpenOverVoltage.Size" type="System.Drawing.Size, System.Drawing">
+    <value>52, 23</value>
+  </data>
+  <data name="btnOpenOverVoltage.TabIndex" type="System.Int32, mscorlib">
+    <value>6</value>
+  </data>
+  <data name="btnOpenOverVoltage.Text" xml:space="preserve">
+    <value>...</value>
+  </data>
+  <data name="&gt;&gt;btnOpenOverVoltage.Name" xml:space="preserve">
+    <value>btnOpenOverVoltage</value>
+  </data>
+  <data name="&gt;&gt;btnOpenOverVoltage.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Button, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;btnOpenOverVoltage.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;btnOpenOverVoltage.ZOrder" xml:space="preserve">
+    <value>40</value>
+  </data>
+  <data name="btnViewOverVoltage.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="btnViewOverVoltage.Location" type="System.Drawing.Point, System.Drawing">
+    <value>613, 74</value>
+  </data>
+  <data name="btnViewOverVoltage.Size" type="System.Drawing.Size, System.Drawing">
+    <value>52, 23</value>
+  </data>
+  <data name="btnViewOverVoltage.TabIndex" type="System.Int32, mscorlib">
+    <value>6</value>
+  </data>
+  <data name="btnViewOverVoltage.Text" xml:space="preserve">
+    <value>查看</value>
+  </data>
+  <data name="&gt;&gt;btnViewOverVoltage.Name" xml:space="preserve">
+    <value>btnViewOverVoltage</value>
+  </data>
+  <data name="&gt;&gt;btnViewOverVoltage.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Button, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;btnViewOverVoltage.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;btnViewOverVoltage.ZOrder" xml:space="preserve">
+    <value>34</value>
+  </data>
+  <data name="cbOverVoltage.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="cbOverVoltage.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="cbOverVoltage.Location" type="System.Drawing.Point, System.Drawing">
+    <value>10, 78</value>
+  </data>
+  <data name="cbOverVoltage.Size" type="System.Drawing.Size, System.Drawing">
+    <value>90, 16</value>
+  </data>
+  <data name="cbOverVoltage.TabIndex" type="System.Int32, mscorlib">
+    <value>7</value>
+  </data>
+  <data name="cbOverVoltage.Text" xml:space="preserve">
+    <value>过电压试验:</value>
+  </data>
+  <data name="&gt;&gt;cbOverVoltage.Name" xml:space="preserve">
+    <value>cbOverVoltage</value>
+  </data>
+  <data name="&gt;&gt;cbOverVoltage.Type" xml:space="preserve">
+    <value>System.Windows.Forms.CheckBox, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;cbOverVoltage.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;cbOverVoltage.ZOrder" xml:space="preserve">
+    <value>10</value>
+  </data>
+  <data name="tbSuperImposedAC.Location" type="System.Drawing.Point, System.Drawing">
+    <value>169, 105</value>
+  </data>
+  <data name="tbSuperImposedAC.Size" type="System.Drawing.Size, System.Drawing">
+    <value>380, 21</value>
+  </data>
+  <data name="tbSuperImposedAC.TabIndex" type="System.Int32, mscorlib">
+    <value>5</value>
+  </data>
+  <data name="&gt;&gt;tbSuperImposedAC.Name" xml:space="preserve">
+    <value>tbSuperImposedAC</value>
+  </data>
+  <data name="&gt;&gt;tbSuperImposedAC.Type" xml:space="preserve">
+    <value>System.Windows.Forms.TextBox, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;tbSuperImposedAC.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;tbSuperImposedAC.ZOrder" xml:space="preserve">
+    <value>41</value>
+  </data>
+  <data name="btnOpenSuperImposedAC.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="btnOpenSuperImposedAC.Location" type="System.Drawing.Point, System.Drawing">
+    <value>555, 103</value>
+  </data>
+  <data name="btnOpenSuperImposedAC.Size" type="System.Drawing.Size, System.Drawing">
+    <value>52, 23</value>
+  </data>
+  <data name="btnOpenSuperImposedAC.TabIndex" type="System.Int32, mscorlib">
+    <value>6</value>
+  </data>
+  <data name="btnOpenSuperImposedAC.Text" xml:space="preserve">
+    <value>...</value>
+  </data>
+  <data name="&gt;&gt;btnOpenSuperImposedAC.Name" xml:space="preserve">
+    <value>btnOpenSuperImposedAC</value>
+  </data>
+  <data name="&gt;&gt;btnOpenSuperImposedAC.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Button, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;btnOpenSuperImposedAC.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;btnOpenSuperImposedAC.ZOrder" xml:space="preserve">
+    <value>36</value>
+  </data>
+  <data name="btnViewSuperImposedAC.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="btnViewSuperImposedAC.Location" type="System.Drawing.Point, System.Drawing">
+    <value>613, 103</value>
+  </data>
+  <data name="btnViewSuperImposedAC.Size" type="System.Drawing.Size, System.Drawing">
+    <value>52, 23</value>
+  </data>
+  <data name="btnViewSuperImposedAC.TabIndex" type="System.Int32, mscorlib">
+    <value>6</value>
+  </data>
+  <data name="btnViewSuperImposedAC.Text" xml:space="preserve">
+    <value>查看</value>
+  </data>
+  <data name="&gt;&gt;btnViewSuperImposedAC.Name" xml:space="preserve">
+    <value>btnViewSuperImposedAC</value>
+  </data>
+  <data name="&gt;&gt;btnViewSuperImposedAC.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Button, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;btnViewSuperImposedAC.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;btnViewSuperImposedAC.ZOrder" xml:space="preserve">
+    <value>30</value>
+  </data>
+  <data name="cbSuperImposedAC.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="cbSuperImposedAC.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="cbSuperImposedAC.Location" type="System.Drawing.Point, System.Drawing">
+    <value>10, 107</value>
+  </data>
+  <data name="cbSuperImposedAC.Size" type="System.Drawing.Size, System.Drawing">
+    <value>126, 16</value>
+  </data>
+  <data name="cbSuperImposedAC.TabIndex" type="System.Int32, mscorlib">
+    <value>7</value>
+  </data>
+  <data name="cbSuperImposedAC.Text" xml:space="preserve">
+    <value>叠加交流电压试验:</value>
+  </data>
+  <data name="&gt;&gt;cbSuperImposedAC.Name" xml:space="preserve">
+    <value>cbSuperImposedAC</value>
+  </data>
+  <data name="&gt;&gt;cbSuperImposedAC.Type" xml:space="preserve">
+    <value>System.Windows.Forms.CheckBox, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;cbSuperImposedAC.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;cbSuperImposedAC.ZOrder" xml:space="preserve">
+    <value>9</value>
+  </data>
+  <data name="tbSlowIncreaseDecrease.Location" type="System.Drawing.Point, System.Drawing">
+    <value>169, 134</value>
+  </data>
+  <data name="tbSlowIncreaseDecrease.Size" type="System.Drawing.Size, System.Drawing">
+    <value>380, 21</value>
+  </data>
+  <data name="tbSlowIncreaseDecrease.TabIndex" type="System.Int32, mscorlib">
+    <value>5</value>
+  </data>
+  <data name="&gt;&gt;tbSlowIncreaseDecrease.Name" xml:space="preserve">
+    <value>tbSlowIncreaseDecrease</value>
+  </data>
+  <data name="&gt;&gt;tbSlowIncreaseDecrease.Type" xml:space="preserve">
+    <value>System.Windows.Forms.TextBox, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;tbSlowIncreaseDecrease.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;tbSlowIncreaseDecrease.ZOrder" xml:space="preserve">
+    <value>39</value>
+  </data>
+  <data name="btnOpenSlowIncreaseDecrease.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="btnOpenSlowIncreaseDecrease.Location" type="System.Drawing.Point, System.Drawing">
+    <value>555, 132</value>
+  </data>
+  <data name="btnOpenSlowIncreaseDecrease.Size" type="System.Drawing.Size, System.Drawing">
+    <value>52, 23</value>
+  </data>
+  <data name="btnOpenSlowIncreaseDecrease.TabIndex" type="System.Int32, mscorlib">
+    <value>6</value>
+  </data>
+  <data name="btnOpenSlowIncreaseDecrease.Text" xml:space="preserve">
+    <value>...</value>
+  </data>
+  <data name="&gt;&gt;btnOpenSlowIncreaseDecrease.Name" xml:space="preserve">
+    <value>btnOpenSlowIncreaseDecrease</value>
+  </data>
+  <data name="&gt;&gt;btnOpenSlowIncreaseDecrease.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Button, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;btnOpenSlowIncreaseDecrease.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;btnOpenSlowIncreaseDecrease.ZOrder" xml:space="preserve">
+    <value>32</value>
+  </data>
+  <data name="btnViewSlowIncreaseDecrease.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="btnViewSlowIncreaseDecrease.Location" type="System.Drawing.Point, System.Drawing">
+    <value>613, 132</value>
+  </data>
+  <data name="btnViewSlowIncreaseDecrease.Size" type="System.Drawing.Size, System.Drawing">
+    <value>52, 23</value>
+  </data>
+  <data name="btnViewSlowIncreaseDecrease.TabIndex" type="System.Int32, mscorlib">
+    <value>6</value>
+  </data>
+  <data name="btnViewSlowIncreaseDecrease.Text" xml:space="preserve">
+    <value>查看</value>
+  </data>
+  <data name="&gt;&gt;btnViewSlowIncreaseDecrease.Name" xml:space="preserve">
+    <value>btnViewSlowIncreaseDecrease</value>
+  </data>
+  <data name="&gt;&gt;btnViewSlowIncreaseDecrease.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Button, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;btnViewSlowIncreaseDecrease.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;btnViewSlowIncreaseDecrease.ZOrder" xml:space="preserve">
+    <value>25</value>
+  </data>
+  <data name="cbSlowIncreaseDecrease.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="cbSlowIncreaseDecrease.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="cbSlowIncreaseDecrease.Location" type="System.Drawing.Point, System.Drawing">
+    <value>10, 136</value>
+  </data>
+  <data name="cbSlowIncreaseDecrease.Size" type="System.Drawing.Size, System.Drawing">
+    <value>150, 16</value>
+  </data>
+  <data name="cbSlowIncreaseDecrease.TabIndex" type="System.Int32, mscorlib">
+    <value>7</value>
+  </data>
+  <data name="cbSlowIncreaseDecrease.Text" xml:space="preserve">
+    <value>供电电压缓升缓降试验:</value>
+  </data>
+  <data name="&gt;&gt;cbSlowIncreaseDecrease.Name" xml:space="preserve">
+    <value>cbSlowIncreaseDecrease</value>
+  </data>
+  <data name="&gt;&gt;cbSlowIncreaseDecrease.Type" xml:space="preserve">
+    <value>System.Windows.Forms.CheckBox, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;cbSlowIncreaseDecrease.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;cbSlowIncreaseDecrease.ZOrder" xml:space="preserve">
+    <value>8</value>
+  </data>
+  <data name="tbcbMomentaryDrop.Location" type="System.Drawing.Point, System.Drawing">
+    <value>169, 163</value>
+  </data>
+  <data name="tbcbMomentaryDrop.Size" type="System.Drawing.Size, System.Drawing">
+    <value>380, 21</value>
+  </data>
+  <data name="tbcbMomentaryDrop.TabIndex" type="System.Int32, mscorlib">
+    <value>5</value>
+  </data>
+  <data name="&gt;&gt;tbcbMomentaryDrop.Name" xml:space="preserve">
+    <value>tbcbMomentaryDrop</value>
+  </data>
+  <data name="&gt;&gt;tbcbMomentaryDrop.Type" xml:space="preserve">
+    <value>System.Windows.Forms.TextBox, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;tbcbMomentaryDrop.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;tbcbMomentaryDrop.ZOrder" xml:space="preserve">
+    <value>37</value>
+  </data>
+  <data name="btnOpencbMomentaryDrop.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="btnOpencbMomentaryDrop.Location" type="System.Drawing.Point, System.Drawing">
+    <value>555, 161</value>
+  </data>
+  <data name="btnOpencbMomentaryDrop.Size" type="System.Drawing.Size, System.Drawing">
+    <value>52, 23</value>
+  </data>
+  <data name="btnOpencbMomentaryDrop.TabIndex" type="System.Int32, mscorlib">
+    <value>6</value>
+  </data>
+  <data name="btnOpencbMomentaryDrop.Text" xml:space="preserve">
+    <value>...</value>
+  </data>
+  <data name="&gt;&gt;btnOpencbMomentaryDrop.Name" xml:space="preserve">
+    <value>btnOpencbMomentaryDrop</value>
+  </data>
+  <data name="&gt;&gt;btnOpencbMomentaryDrop.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Button, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;btnOpencbMomentaryDrop.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;btnOpencbMomentaryDrop.ZOrder" xml:space="preserve">
+    <value>28</value>
+  </data>
+  <data name="btnViewcbMomentaryDrop.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="btnViewcbMomentaryDrop.Location" type="System.Drawing.Point, System.Drawing">
+    <value>613, 161</value>
+  </data>
+  <data name="btnViewcbMomentaryDrop.Size" type="System.Drawing.Size, System.Drawing">
+    <value>52, 23</value>
+  </data>
+  <data name="btnViewcbMomentaryDrop.TabIndex" type="System.Int32, mscorlib">
+    <value>6</value>
+  </data>
+  <data name="btnViewcbMomentaryDrop.Text" xml:space="preserve">
+    <value>查看</value>
+  </data>
+  <data name="&gt;&gt;btnViewcbMomentaryDrop.Name" xml:space="preserve">
+    <value>btnViewcbMomentaryDrop</value>
+  </data>
+  <data name="&gt;&gt;btnViewcbMomentaryDrop.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Button, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;btnViewcbMomentaryDrop.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;btnViewcbMomentaryDrop.ZOrder" xml:space="preserve">
+    <value>23</value>
+  </data>
+  <data name="cbMomentaryDrop.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="cbMomentaryDrop.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="cbMomentaryDrop.Location" type="System.Drawing.Point, System.Drawing">
+    <value>10, 165</value>
+  </data>
+  <data name="cbMomentaryDrop.Size" type="System.Drawing.Size, System.Drawing">
+    <value>150, 16</value>
+  </data>
+  <data name="cbMomentaryDrop.TabIndex" type="System.Int32, mscorlib">
+    <value>7</value>
+  </data>
+  <data name="cbMomentaryDrop.Text" xml:space="preserve">
+    <value>电源电压瞬间降低试验:</value>
+  </data>
+  <data name="&gt;&gt;cbMomentaryDrop.Name" xml:space="preserve">
+    <value>cbMomentaryDrop</value>
+  </data>
+  <data name="&gt;&gt;cbMomentaryDrop.Type" xml:space="preserve">
+    <value>System.Windows.Forms.CheckBox, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;cbMomentaryDrop.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;cbMomentaryDrop.ZOrder" xml:space="preserve">
+    <value>7</value>
+  </data>
+  <data name="tbVoltageDropReset.Location" type="System.Drawing.Point, System.Drawing">
+    <value>169, 192</value>
+  </data>
+  <data name="tbVoltageDropReset.Size" type="System.Drawing.Size, System.Drawing">
+    <value>380, 21</value>
+  </data>
+  <data name="tbVoltageDropReset.TabIndex" type="System.Int32, mscorlib">
+    <value>5</value>
+  </data>
+  <data name="&gt;&gt;tbVoltageDropReset.Name" xml:space="preserve">
+    <value>tbVoltageDropReset</value>
+  </data>
+  <data name="&gt;&gt;tbVoltageDropReset.Type" xml:space="preserve">
+    <value>System.Windows.Forms.TextBox, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;tbVoltageDropReset.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;tbVoltageDropReset.ZOrder" xml:space="preserve">
+    <value>35</value>
+  </data>
+  <data name="btnOpenVoltageDropReset.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="btnOpenVoltageDropReset.Location" type="System.Drawing.Point, System.Drawing">
+    <value>555, 190</value>
+  </data>
+  <data name="btnOpenVoltageDropReset.Size" type="System.Drawing.Size, System.Drawing">
+    <value>52, 23</value>
+  </data>
+  <data name="btnOpenVoltageDropReset.TabIndex" type="System.Int32, mscorlib">
+    <value>6</value>
+  </data>
+  <data name="btnOpenVoltageDropReset.Text" xml:space="preserve">
+    <value>...</value>
+  </data>
+  <data name="&gt;&gt;btnOpenVoltageDropReset.Name" xml:space="preserve">
+    <value>btnOpenVoltageDropReset</value>
+  </data>
+  <data name="&gt;&gt;btnOpenVoltageDropReset.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Button, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;btnOpenVoltageDropReset.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;btnOpenVoltageDropReset.ZOrder" xml:space="preserve">
+    <value>24</value>
+  </data>
+  <data name="btnViewVoltageDropReset.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="btnViewVoltageDropReset.Location" type="System.Drawing.Point, System.Drawing">
+    <value>613, 190</value>
+  </data>
+  <data name="btnViewVoltageDropReset.Size" type="System.Drawing.Size, System.Drawing">
+    <value>52, 23</value>
+  </data>
+  <data name="btnViewVoltageDropReset.TabIndex" type="System.Int32, mscorlib">
+    <value>6</value>
+  </data>
+  <data name="btnViewVoltageDropReset.Text" xml:space="preserve">
+    <value>查看</value>
+  </data>
+  <data name="&gt;&gt;btnViewVoltageDropReset.Name" xml:space="preserve">
+    <value>btnViewVoltageDropReset</value>
+  </data>
+  <data name="&gt;&gt;btnViewVoltageDropReset.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Button, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;btnViewVoltageDropReset.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;btnViewVoltageDropReset.ZOrder" xml:space="preserve">
+    <value>21</value>
+  </data>
+  <data name="cbVoltageDropReset.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="cbVoltageDropReset.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="cbVoltageDropReset.Location" type="System.Drawing.Point, System.Drawing">
+    <value>10, 194</value>
+  </data>
+  <data name="cbVoltageDropReset.Size" type="System.Drawing.Size, System.Drawing">
+    <value>150, 16</value>
+  </data>
+  <data name="cbVoltageDropReset.TabIndex" type="System.Int32, mscorlib">
+    <value>7</value>
+  </data>
+  <data name="cbVoltageDropReset.Text" xml:space="preserve">
+    <value>电压骤降的复位性试验:</value>
+  </data>
+  <data name="&gt;&gt;cbVoltageDropReset.Name" xml:space="preserve">
+    <value>cbVoltageDropReset</value>
+  </data>
+  <data name="&gt;&gt;cbVoltageDropReset.Type" xml:space="preserve">
+    <value>System.Windows.Forms.CheckBox, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;cbVoltageDropReset.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;cbVoltageDropReset.ZOrder" xml:space="preserve">
+    <value>6</value>
+  </data>
+  <data name="tbStartProfile.Location" type="System.Drawing.Point, System.Drawing">
+    <value>169, 221</value>
+  </data>
+  <data name="tbStartProfile.Size" type="System.Drawing.Size, System.Drawing">
+    <value>380, 21</value>
+  </data>
+  <data name="tbStartProfile.TabIndex" type="System.Int32, mscorlib">
+    <value>5</value>
+  </data>
+  <data name="&gt;&gt;tbStartProfile.Name" xml:space="preserve">
+    <value>tbStartProfile</value>
+  </data>
+  <data name="&gt;&gt;tbStartProfile.Type" xml:space="preserve">
+    <value>System.Windows.Forms.TextBox, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;tbStartProfile.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;tbStartProfile.ZOrder" xml:space="preserve">
+    <value>33</value>
+  </data>
+  <data name="btnOpenStartProfile.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="btnOpenStartProfile.Location" type="System.Drawing.Point, System.Drawing">
+    <value>555, 219</value>
+  </data>
+  <data name="btnOpenStartProfile.Size" type="System.Drawing.Size, System.Drawing">
+    <value>52, 23</value>
+  </data>
+  <data name="btnOpenStartProfile.TabIndex" type="System.Int32, mscorlib">
+    <value>6</value>
+  </data>
+  <data name="btnOpenStartProfile.Text" xml:space="preserve">
+    <value>...</value>
+  </data>
+  <data name="&gt;&gt;btnOpenStartProfile.Name" xml:space="preserve">
+    <value>btnOpenStartProfile</value>
+  </data>
+  <data name="&gt;&gt;btnOpenStartProfile.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Button, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;btnOpenStartProfile.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;btnOpenStartProfile.ZOrder" xml:space="preserve">
+    <value>22</value>
+  </data>
+  <data name="btnViewStartProfile.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="btnViewStartProfile.Location" type="System.Drawing.Point, System.Drawing">
+    <value>613, 219</value>
+  </data>
+  <data name="btnViewStartProfile.Size" type="System.Drawing.Size, System.Drawing">
+    <value>52, 23</value>
+  </data>
+  <data name="btnViewStartProfile.TabIndex" type="System.Int32, mscorlib">
+    <value>6</value>
+  </data>
+  <data name="btnViewStartProfile.Text" xml:space="preserve">
+    <value>查看</value>
+  </data>
+  <data name="&gt;&gt;btnViewStartProfile.Name" xml:space="preserve">
+    <value>btnViewStartProfile</value>
+  </data>
+  <data name="&gt;&gt;btnViewStartProfile.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Button, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;btnViewStartProfile.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;btnViewStartProfile.ZOrder" xml:space="preserve">
+    <value>19</value>
+  </data>
+  <data name="cbStartProfile.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="cbStartProfile.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="cbStartProfile.Location" type="System.Drawing.Point, System.Drawing">
+    <value>10, 223</value>
+  </data>
+  <data name="cbStartProfile.Size" type="System.Drawing.Size, System.Drawing">
+    <value>102, 16</value>
+  </data>
+  <data name="cbStartProfile.TabIndex" type="System.Int32, mscorlib">
+    <value>7</value>
+  </data>
+  <data name="cbStartProfile.Text" xml:space="preserve">
+    <value>启动特性试验:</value>
+  </data>
+  <data name="&gt;&gt;cbStartProfile.Name" xml:space="preserve">
+    <value>cbStartProfile</value>
+  </data>
+  <data name="&gt;&gt;cbStartProfile.Type" xml:space="preserve">
+    <value>System.Windows.Forms.CheckBox, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;cbStartProfile.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;cbStartProfile.ZOrder" xml:space="preserve">
+    <value>5</value>
+  </data>
+  <data name="tbLoadDump.Location" type="System.Drawing.Point, System.Drawing">
+    <value>169, 247</value>
+  </data>
+  <data name="tbLoadDump.Size" type="System.Drawing.Size, System.Drawing">
+    <value>380, 21</value>
+  </data>
+  <data name="tbLoadDump.TabIndex" type="System.Int32, mscorlib">
+    <value>5</value>
+  </data>
+  <data name="&gt;&gt;tbLoadDump.Name" xml:space="preserve">
+    <value>tbLoadDump</value>
+  </data>
+  <data name="&gt;&gt;tbLoadDump.Type" xml:space="preserve">
+    <value>System.Windows.Forms.TextBox, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;tbLoadDump.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;tbLoadDump.ZOrder" xml:space="preserve">
+    <value>31</value>
+  </data>
+  <data name="btnOpenLoadDump.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="btnOpenLoadDump.Location" type="System.Drawing.Point, System.Drawing">
+    <value>555, 248</value>
+  </data>
+  <data name="btnOpenLoadDump.Size" type="System.Drawing.Size, System.Drawing">
+    <value>52, 23</value>
+  </data>
+  <data name="btnOpenLoadDump.TabIndex" type="System.Int32, mscorlib">
+    <value>6</value>
+  </data>
+  <data name="btnOpenLoadDump.Text" xml:space="preserve">
+    <value>...</value>
+  </data>
+  <data name="&gt;&gt;btnOpenLoadDump.Name" xml:space="preserve">
+    <value>btnOpenLoadDump</value>
+  </data>
+  <data name="&gt;&gt;btnOpenLoadDump.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Button, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;btnOpenLoadDump.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;btnOpenLoadDump.ZOrder" xml:space="preserve">
+    <value>20</value>
+  </data>
+  <data name="btnViewLoadDump.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="btnViewLoadDump.Location" type="System.Drawing.Point, System.Drawing">
+    <value>613, 248</value>
+  </data>
+  <data name="btnViewLoadDump.Size" type="System.Drawing.Size, System.Drawing">
+    <value>52, 23</value>
+  </data>
+  <data name="btnViewLoadDump.TabIndex" type="System.Int32, mscorlib">
+    <value>6</value>
+  </data>
+  <data name="btnViewLoadDump.Text" xml:space="preserve">
+    <value>查看</value>
+  </data>
+  <data name="&gt;&gt;btnViewLoadDump.Name" xml:space="preserve">
+    <value>btnViewLoadDump</value>
+  </data>
+  <data name="&gt;&gt;btnViewLoadDump.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Button, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;btnViewLoadDump.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;btnViewLoadDump.ZOrder" xml:space="preserve">
+    <value>16</value>
+  </data>
+  <data name="cbLoadDump.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="cbLoadDump.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="cbLoadDump.Location" type="System.Drawing.Point, System.Drawing">
+    <value>10, 252</value>
+  </data>
+  <data name="cbLoadDump.Size" type="System.Drawing.Size, System.Drawing">
+    <value>90, 16</value>
+  </data>
+  <data name="cbLoadDump.TabIndex" type="System.Int32, mscorlib">
+    <value>7</value>
+  </data>
+  <data name="cbLoadDump.Text" xml:space="preserve">
+    <value>抛负载试验:</value>
+  </data>
+  <data name="&gt;&gt;cbLoadDump.Name" xml:space="preserve">
+    <value>cbLoadDump</value>
+  </data>
+  <data name="&gt;&gt;cbLoadDump.Type" xml:space="preserve">
+    <value>System.Windows.Forms.CheckBox, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;cbLoadDump.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;cbLoadDump.ZOrder" xml:space="preserve">
+    <value>4</value>
+  </data>
+  <data name="tbReverseVoltage.Location" type="System.Drawing.Point, System.Drawing">
+    <value>169, 276</value>
+  </data>
+  <data name="tbReverseVoltage.Size" type="System.Drawing.Size, System.Drawing">
+    <value>380, 21</value>
+  </data>
+  <data name="tbReverseVoltage.TabIndex" type="System.Int32, mscorlib">
+    <value>5</value>
+  </data>
+  <data name="&gt;&gt;tbReverseVoltage.Name" xml:space="preserve">
+    <value>tbReverseVoltage</value>
+  </data>
+  <data name="&gt;&gt;tbReverseVoltage.Type" xml:space="preserve">
+    <value>System.Windows.Forms.TextBox, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;tbReverseVoltage.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;tbReverseVoltage.ZOrder" xml:space="preserve">
+    <value>29</value>
+  </data>
+  <data name="btnOpenReverseVoltage.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="btnOpenReverseVoltage.Location" type="System.Drawing.Point, System.Drawing">
+    <value>555, 277</value>
+  </data>
+  <data name="btnOpenReverseVoltage.Size" type="System.Drawing.Size, System.Drawing">
+    <value>52, 23</value>
+  </data>
+  <data name="btnOpenReverseVoltage.TabIndex" type="System.Int32, mscorlib">
+    <value>6</value>
+  </data>
+  <data name="btnOpenReverseVoltage.Text" xml:space="preserve">
+    <value>...</value>
+  </data>
+  <data name="&gt;&gt;btnOpenReverseVoltage.Name" xml:space="preserve">
+    <value>btnOpenReverseVoltage</value>
+  </data>
+  <data name="&gt;&gt;btnOpenReverseVoltage.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Button, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;btnOpenReverseVoltage.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;btnOpenReverseVoltage.ZOrder" xml:space="preserve">
+    <value>18</value>
+  </data>
+  <data name="btnViewReverseVoltage.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="btnViewReverseVoltage.Location" type="System.Drawing.Point, System.Drawing">
+    <value>613, 277</value>
+  </data>
+  <data name="btnViewReverseVoltage.Size" type="System.Drawing.Size, System.Drawing">
+    <value>52, 23</value>
+  </data>
+  <data name="btnViewReverseVoltage.TabIndex" type="System.Int32, mscorlib">
+    <value>6</value>
+  </data>
+  <data name="btnViewReverseVoltage.Text" xml:space="preserve">
+    <value>查看</value>
+  </data>
+  <data name="&gt;&gt;btnViewReverseVoltage.Name" xml:space="preserve">
+    <value>btnViewReverseVoltage</value>
+  </data>
+  <data name="&gt;&gt;btnViewReverseVoltage.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Button, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;btnViewReverseVoltage.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;btnViewReverseVoltage.ZOrder" xml:space="preserve">
+    <value>14</value>
+  </data>
+  <data name="cbReverseVoltage.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="cbReverseVoltage.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="cbReverseVoltage.Location" type="System.Drawing.Point, System.Drawing">
+    <value>10, 281</value>
+  </data>
+  <data name="cbReverseVoltage.Size" type="System.Drawing.Size, System.Drawing">
+    <value>102, 16</value>
+  </data>
+  <data name="cbReverseVoltage.TabIndex" type="System.Int32, mscorlib">
+    <value>7</value>
+  </data>
+  <data name="cbReverseVoltage.Text" xml:space="preserve">
+    <value>反向电压试验:</value>
+  </data>
+  <data name="&gt;&gt;cbReverseVoltage.Name" xml:space="preserve">
+    <value>cbReverseVoltage</value>
+  </data>
+  <data name="&gt;&gt;cbReverseVoltage.Type" xml:space="preserve">
+    <value>System.Windows.Forms.CheckBox, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;cbReverseVoltage.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;cbReverseVoltage.ZOrder" xml:space="preserve">
+    <value>3</value>
+  </data>
+  <data name="tbDeviation.Location" type="System.Drawing.Point, System.Drawing">
+    <value>178, 305</value>
+  </data>
+  <data name="tbDeviation.Size" type="System.Drawing.Size, System.Drawing">
+    <value>371, 21</value>
+  </data>
+  <data name="tbDeviation.TabIndex" type="System.Int32, mscorlib">
+    <value>5</value>
+  </data>
+  <data name="&gt;&gt;tbDeviation.Name" xml:space="preserve">
+    <value>tbDeviation</value>
+  </data>
+  <data name="&gt;&gt;tbDeviation.Type" xml:space="preserve">
+    <value>System.Windows.Forms.TextBox, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;tbDeviation.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;tbDeviation.ZOrder" xml:space="preserve">
+    <value>26</value>
+  </data>
+  <data name="btnOpenDeviation.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="btnOpenDeviation.Location" type="System.Drawing.Point, System.Drawing">
+    <value>555, 306</value>
+  </data>
+  <data name="btnOpenDeviation.Size" type="System.Drawing.Size, System.Drawing">
+    <value>52, 23</value>
+  </data>
+  <data name="btnOpenDeviation.TabIndex" type="System.Int32, mscorlib">
+    <value>6</value>
+  </data>
+  <data name="btnOpenDeviation.Text" xml:space="preserve">
+    <value>...</value>
+  </data>
+  <data name="&gt;&gt;btnOpenDeviation.Name" xml:space="preserve">
+    <value>btnOpenDeviation</value>
+  </data>
+  <data name="&gt;&gt;btnOpenDeviation.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Button, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;btnOpenDeviation.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;btnOpenDeviation.ZOrder" xml:space="preserve">
+    <value>15</value>
+  </data>
+  <data name="btnViewDeviation.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="btnViewDeviation.Location" type="System.Drawing.Point, System.Drawing">
+    <value>613, 306</value>
+  </data>
+  <data name="btnViewDeviation.Size" type="System.Drawing.Size, System.Drawing">
+    <value>52, 23</value>
+  </data>
+  <data name="btnViewDeviation.TabIndex" type="System.Int32, mscorlib">
+    <value>6</value>
+  </data>
+  <data name="btnViewDeviation.Text" xml:space="preserve">
+    <value>查看</value>
+  </data>
+  <data name="&gt;&gt;btnViewDeviation.Name" xml:space="preserve">
+    <value>btnViewDeviation</value>
+  </data>
+  <data name="&gt;&gt;btnViewDeviation.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Button, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;btnViewDeviation.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;btnViewDeviation.ZOrder" xml:space="preserve">
+    <value>12</value>
+  </data>
+  <data name="cbDeviation.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="cbDeviation.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="cbDeviation.Location" type="System.Drawing.Point, System.Drawing">
+    <value>10, 310</value>
+  </data>
+  <data name="cbDeviation.Size" type="System.Drawing.Size, System.Drawing">
+    <value>162, 16</value>
+  </data>
+  <data name="cbDeviation.TabIndex" type="System.Int32, mscorlib">
+    <value>7</value>
+  </data>
+  <data name="cbDeviation.Text" xml:space="preserve">
+    <value>参考接地和供电偏移试验:</value>
+  </data>
+  <data name="&gt;&gt;cbDeviation.Name" xml:space="preserve">
+    <value>cbDeviation</value>
+  </data>
+  <data name="&gt;&gt;cbDeviation.Type" xml:space="preserve">
+    <value>System.Windows.Forms.CheckBox, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;cbDeviation.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;cbDeviation.ZOrder" xml:space="preserve">
+    <value>1</value>
+  </data>
+  <data name="tbOpenTest.Location" type="System.Drawing.Point, System.Drawing">
+    <value>169, 334</value>
+  </data>
+  <data name="tbOpenTest.Size" type="System.Drawing.Size, System.Drawing">
+    <value>380, 21</value>
+  </data>
+  <data name="tbOpenTest.TabIndex" type="System.Int32, mscorlib">
+    <value>5</value>
+  </data>
+  <data name="&gt;&gt;tbOpenTest.Name" xml:space="preserve">
+    <value>tbOpenTest</value>
+  </data>
+  <data name="&gt;&gt;tbOpenTest.Type" xml:space="preserve">
+    <value>System.Windows.Forms.TextBox, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;tbOpenTest.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;tbOpenTest.ZOrder" xml:space="preserve">
+    <value>27</value>
+  </data>
+  <data name="btnOpenOpenTest.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="btnOpenOpenTest.Location" type="System.Drawing.Point, System.Drawing">
+    <value>555, 335</value>
+  </data>
+  <data name="btnOpenOpenTest.Size" type="System.Drawing.Size, System.Drawing">
+    <value>52, 23</value>
+  </data>
+  <data name="btnOpenOpenTest.TabIndex" type="System.Int32, mscorlib">
+    <value>6</value>
+  </data>
+  <data name="btnOpenOpenTest.Text" xml:space="preserve">
+    <value>...</value>
+  </data>
+  <data name="&gt;&gt;btnOpenOpenTest.Name" xml:space="preserve">
+    <value>btnOpenOpenTest</value>
+  </data>
+  <data name="&gt;&gt;btnOpenOpenTest.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Button, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;btnOpenOpenTest.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;btnOpenOpenTest.ZOrder" xml:space="preserve">
+    <value>17</value>
+  </data>
+  <data name="btnViewOpenTest.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="btnViewOpenTest.Location" type="System.Drawing.Point, System.Drawing">
+    <value>613, 335</value>
+  </data>
+  <data name="btnViewOpenTest.Size" type="System.Drawing.Size, System.Drawing">
+    <value>52, 23</value>
+  </data>
+  <data name="btnViewOpenTest.TabIndex" type="System.Int32, mscorlib">
+    <value>6</value>
+  </data>
+  <data name="btnViewOpenTest.Text" xml:space="preserve">
+    <value>查看</value>
+  </data>
+  <data name="&gt;&gt;btnViewOpenTest.Name" xml:space="preserve">
+    <value>btnViewOpenTest</value>
+  </data>
+  <data name="&gt;&gt;btnViewOpenTest.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Button, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;btnViewOpenTest.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;btnViewOpenTest.ZOrder" xml:space="preserve">
+    <value>13</value>
+  </data>
+  <data name="cbOpenTest.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="cbOpenTest.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="cbOpenTest.Location" type="System.Drawing.Point, System.Drawing">
+    <value>10, 339</value>
+  </data>
+  <data name="cbOpenTest.Size" type="System.Drawing.Size, System.Drawing">
+    <value>78, 16</value>
+  </data>
+  <data name="cbOpenTest.TabIndex" type="System.Int32, mscorlib">
+    <value>7</value>
+  </data>
+  <data name="cbOpenTest.Text" xml:space="preserve">
+    <value>开路试验:</value>
+  </data>
+  <data name="&gt;&gt;cbOpenTest.Name" xml:space="preserve">
+    <value>cbOpenTest</value>
+  </data>
+  <data name="&gt;&gt;cbOpenTest.Type" xml:space="preserve">
+    <value>System.Windows.Forms.CheckBox, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;cbOpenTest.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;cbOpenTest.ZOrder" xml:space="preserve">
+    <value>2</value>
+  </data>
+  <metadata name="$this.Localizable" type="System.Boolean, mscorlib, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>True</value>
+  </metadata>
+  <data name="$this.AutoScaleDimensions" type="System.Drawing.SizeF, System.Drawing">
+    <value>6, 12</value>
+  </data>
+  <data name="$this.ClientSize" type="System.Drawing.Size, System.Drawing">
+    <value>688, 488</value>
+  </data>
+  <data name="$this.Text" xml:space="preserve">
+    <value>ChangChengReportTmpl</value>
+  </data>
+  <data name="&gt;&gt;$this.Name" xml:space="preserve">
+    <value>ChangChengReportTmpl</value>
+  </data>
+  <data name="&gt;&gt;$this.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Form, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+</root>

@@ -1,0 +1,10 @@
+Invalid Hardware layout
+硬件未配置，应检查General页面的硬件配置
+Invalid frequency range
+测量频率范围与硬件配置频率范围不一致， 应检查General页面的频率范围以及硬件配置频率范围
+Invalid Limit frequency range for calibration
+校准限值的频率范围未覆盖测量频率范围，检查校准限值
+Invalid Limit frequency range for test
+测试限值的频率范围未覆盖测量频率范围，检查测试限值
+Invalid Calibration Data
+校准数据无效，检查校准数据

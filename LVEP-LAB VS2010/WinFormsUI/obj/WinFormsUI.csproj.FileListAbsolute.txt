@@ -1,0 +1,1158 @@
+D:\My Documents\Visual Studio 2005\Projects\WinApp1\WinFormsUI\bin\Debug\CS114.WinFormsUI.dll
+D:\My Documents\Visual Studio 2005\Projects\WinApp1\WinFormsUI\bin\Debug\CS114.WinFormsUI.pdb
+D:\My Documents\Visual Studio 2005\Projects\WinApp1\WinFormsUI\bin\Debug\zh-CN\CS114.WinFormsUI.resources.dll
+D:\My Documents\Visual Studio 2005\Projects\WinApp1\WinFormsUI\obj\Debug\ResolveAssemblyReference.cache
+D:\My Documents\Visual Studio 2005\Projects\WinApp1\WinFormsUI\obj\Debug\CS114.WinFormsUI.Resources.DockWindow.AutoHideNo.bmp
+D:\My Documents\Visual Studio 2005\Projects\WinApp1\WinFormsUI\obj\Debug\CS114.WinFormsUI.Resources.DockWindow.AutoHideYes.bmp
+D:\My Documents\Visual Studio 2005\Projects\WinApp1\WinFormsUI\obj\Debug\CS114.WinFormsUI.Resources.DockWindow.CloseDisabled.bmp
+D:\My Documents\Visual Studio 2005\Projects\WinApp1\WinFormsUI\obj\Debug\CS114.WinFormsUI.Resources.DockWindow.CloseEnabled.bmp
+D:\My Documents\Visual Studio 2005\Projects\WinApp1\WinFormsUI\obj\Debug\CS114.WinFormsUI.Resources.DocumentWindow.CloseDisabled.bmp
+D:\My Documents\Visual Studio 2005\Projects\WinApp1\WinFormsUI\obj\Debug\CS114.WinFormsUI.Resources.DocumentWindow.CloseEnabled.bmp
+D:\My Documents\Visual Studio 2005\Projects\WinApp1\WinFormsUI\obj\Debug\CS114.WinFormsUI.Resources.DocumentWindow.ScrollLeftDisabled.bmp
+D:\My Documents\Visual Studio 2005\Projects\WinApp1\WinFormsUI\obj\Debug\CS114.WinFormsUI.Resources.DocumentWindow.ScrollLeftEnabled.bmp
+D:\My Documents\Visual Studio 2005\Projects\WinApp1\WinFormsUI\obj\Debug\CS114.WinFormsUI.Resources.DocumentWindow.ScrollRightDisabled.bmp
+D:\My Documents\Visual Studio 2005\Projects\WinApp1\WinFormsUI\obj\Debug\CS114.WinFormsUI.Resources.DocumentWindow.ScrollRightEnabled.bmp
+D:\My Documents\Visual Studio 2005\Projects\WinApp1\WinFormsUI\obj\Debug\CS114.WinFormsUI.Strings.resources
+D:\My Documents\Visual Studio 2005\Projects\WinApp1\WinFormsUI\obj\Debug\CS114.WinFormsUI.Strings.zh-CN.resources
+D:\My Documents\Visual Studio 2005\Projects\WinApp1\WinFormsUI\obj\Debug\CS114.WinFormsUI.Content.resources
+D:\My Documents\Visual Studio 2005\Projects\WinApp1\WinFormsUI\obj\Debug\CS114.WinFormsUI.DockManager.resources
+D:\My Documents\Visual Studio 2005\Projects\WinApp1\WinFormsUI\obj\Debug\CS114.WinFormsUI.TabWindow.resources
+D:\My Documents\Visual Studio 2005\Projects\WinApp1\WinFormsUI\obj\Debug\WinFormsUI.csproj.GenerateResource.Cache
+D:\My Documents\Visual Studio 2005\Projects\WinApp1\WinFormsUI\obj\Debug\zh-CN\CS114.WinFormsUI.resources.dll
+D:\My Documents\Visual Studio 2005\Projects\WinApp1\WinFormsUI\obj\Debug\CS114.WinFormsUI.dll
+D:\My Documents\Visual Studio 2005\Projects\WinApp1\WinFormsUI\obj\Debug\CS114.WinFormsUI.pdb
+D:\My Documents\Visual Studio 2005\Projects\WinApp1\WinFormsUI\bin\Release\CS114.WinFormsUI.dll
+D:\My Documents\Visual Studio 2005\Projects\WinApp1\WinFormsUI\bin\Release\zh-CN\CS114.WinFormsUI.resources.dll
+D:\My Documents\Visual Studio 2005\Projects\WinApp1\WinFormsUI\obj\Release\ResolveAssemblyReference.cache
+D:\My Documents\Visual Studio 2005\Projects\WinApp1\WinFormsUI\obj\Release\CS114.WinFormsUI.Resources.DockWindow.AutoHideNo.bmp
+D:\My Documents\Visual Studio 2005\Projects\WinApp1\WinFormsUI\obj\Release\CS114.WinFormsUI.Resources.DockWindow.AutoHideYes.bmp
+D:\My Documents\Visual Studio 2005\Projects\WinApp1\WinFormsUI\obj\Release\CS114.WinFormsUI.Resources.DockWindow.CloseDisabled.bmp
+D:\My Documents\Visual Studio 2005\Projects\WinApp1\WinFormsUI\obj\Release\CS114.WinFormsUI.Resources.DockWindow.CloseEnabled.bmp
+D:\My Documents\Visual Studio 2005\Projects\WinApp1\WinFormsUI\obj\Release\CS114.WinFormsUI.Resources.DocumentWindow.CloseDisabled.bmp
+D:\My Documents\Visual Studio 2005\Projects\WinApp1\WinFormsUI\obj\Release\CS114.WinFormsUI.Resources.DocumentWindow.CloseEnabled.bmp
+D:\My Documents\Visual Studio 2005\Projects\WinApp1\WinFormsUI\obj\Release\CS114.WinFormsUI.Resources.DocumentWindow.ScrollLeftDisabled.bmp
+D:\My Documents\Visual Studio 2005\Projects\WinApp1\WinFormsUI\obj\Release\CS114.WinFormsUI.Resources.DocumentWindow.ScrollLeftEnabled.bmp
+D:\My Documents\Visual Studio 2005\Projects\WinApp1\WinFormsUI\obj\Release\CS114.WinFormsUI.Resources.DocumentWindow.ScrollRightDisabled.bmp
+D:\My Documents\Visual Studio 2005\Projects\WinApp1\WinFormsUI\obj\Release\CS114.WinFormsUI.Resources.DocumentWindow.ScrollRightEnabled.bmp
+D:\My Documents\Visual Studio 2005\Projects\WinApp1\WinFormsUI\obj\Release\CS114.WinFormsUI.Strings.resources
+D:\My Documents\Visual Studio 2005\Projects\WinApp1\WinFormsUI\obj\Release\CS114.WinFormsUI.Strings.zh-CN.resources
+D:\My Documents\Visual Studio 2005\Projects\WinApp1\WinFormsUI\obj\Release\CS114.WinFormsUI.Content.resources
+D:\My Documents\Visual Studio 2005\Projects\WinApp1\WinFormsUI\obj\Release\CS114.WinFormsUI.DockManager.resources
+D:\My Documents\Visual Studio 2005\Projects\WinApp1\WinFormsUI\obj\Release\CS114.WinFormsUI.TabWindow.resources
+D:\My Documents\Visual Studio 2005\Projects\WinApp1\WinFormsUI\obj\Release\WinFormsUI.csproj.GenerateResource.Cache
+D:\My Documents\Visual Studio 2005\Projects\WinApp1\WinFormsUI\obj\Release\zh-CN\CS114.WinFormsUI.resources.dll
+D:\My Documents\Visual Studio 2005\Projects\WinApp1\WinFormsUI\obj\Release\CS114.WinFormsUI.dll
+D:\My Documents\Visual Studio 2005\Projects\WinApp3\WinFormsUI\bin\Release\CS114.WinFormsUI.dll
+D:\My Documents\Visual Studio 2005\Projects\WinApp3\WinFormsUI\bin\Release\zh-CN\CS114.WinFormsUI.resources.dll
+D:\My Documents\Visual Studio 2005\Projects\WinApp3\WinFormsUI\obj\Release\ResolveAssemblyReference.cache
+D:\My Documents\Visual Studio 2005\Projects\WinApp3\WinFormsUI\obj\Release\CS114.WinFormsUI.Resources.DockWindow.AutoHideNo.bmp
+D:\My Documents\Visual Studio 2005\Projects\WinApp3\WinFormsUI\obj\Release\CS114.WinFormsUI.Resources.DockWindow.AutoHideYes.bmp
+D:\My Documents\Visual Studio 2005\Projects\WinApp3\WinFormsUI\obj\Release\CS114.WinFormsUI.Resources.DockWindow.CloseDisabled.bmp
+D:\My Documents\Visual Studio 2005\Projects\WinApp3\WinFormsUI\obj\Release\CS114.WinFormsUI.Resources.DockWindow.CloseEnabled.bmp
+D:\My Documents\Visual Studio 2005\Projects\WinApp3\WinFormsUI\obj\Release\CS114.WinFormsUI.Resources.DocumentWindow.CloseDisabled.bmp
+D:\My Documents\Visual Studio 2005\Projects\WinApp3\WinFormsUI\obj\Release\CS114.WinFormsUI.Resources.DocumentWindow.CloseEnabled.bmp
+D:\My Documents\Visual Studio 2005\Projects\WinApp3\WinFormsUI\obj\Release\CS114.WinFormsUI.Resources.DocumentWindow.ScrollLeftDisabled.bmp
+D:\My Documents\Visual Studio 2005\Projects\WinApp3\WinFormsUI\obj\Release\CS114.WinFormsUI.Resources.DocumentWindow.ScrollLeftEnabled.bmp
+D:\My Documents\Visual Studio 2005\Projects\WinApp3\WinFormsUI\obj\Release\CS114.WinFormsUI.Resources.DocumentWindow.ScrollRightDisabled.bmp
+D:\My Documents\Visual Studio 2005\Projects\WinApp3\WinFormsUI\obj\Release\CS114.WinFormsUI.Resources.DocumentWindow.ScrollRightEnabled.bmp
+D:\My Documents\Visual Studio 2005\Projects\WinApp3\WinFormsUI\obj\Release\CS114.WinFormsUI.Strings.resources
+D:\My Documents\Visual Studio 2005\Projects\WinApp3\WinFormsUI\obj\Release\CS114.WinFormsUI.Strings.zh-CN.resources
+D:\My Documents\Visual Studio 2005\Projects\WinApp3\WinFormsUI\obj\Release\CS114.WinFormsUI.Content.resources
+D:\My Documents\Visual Studio 2005\Projects\WinApp3\WinFormsUI\obj\Release\CS114.WinFormsUI.DockManager.resources
+D:\My Documents\Visual Studio 2005\Projects\WinApp3\WinFormsUI\obj\Release\CS114.WinFormsUI.TabWindow.resources
+D:\My Documents\Visual Studio 2005\Projects\WinApp3\WinFormsUI\obj\Release\WinFormsUI.csproj.GenerateResource.Cache
+D:\My Documents\Visual Studio 2005\Projects\WinApp3\WinFormsUI\obj\Release\zh-CN\CS114.WinFormsUI.resources.dll
+D:\My Documents\Visual Studio 2005\Projects\WinApp3\WinFormsUI\obj\Release\CS114.WinFormsUI.dll
+D:\MyDocuments\Visual Studio 2005\Projects\WinApp3\WinFormsUI\bin\Release\CS114.WinFormsUI.dll
+D:\MyDocuments\Visual Studio 2005\Projects\WinApp3\WinFormsUI\bin\Release\zh-CN\CS114.WinFormsUI.resources.dll
+D:\MyDocuments\Visual Studio 2005\Projects\WinApp3\WinFormsUI\obj\Release\ResolveAssemblyReference.cache
+D:\MyDocuments\Visual Studio 2005\Projects\WinApp3\WinFormsUI\obj\Release\CS114.WinFormsUI.Resources.DockWindow.AutoHideNo.bmp
+D:\MyDocuments\Visual Studio 2005\Projects\WinApp3\WinFormsUI\obj\Release\CS114.WinFormsUI.Resources.DockWindow.AutoHideYes.bmp
+D:\MyDocuments\Visual Studio 2005\Projects\WinApp3\WinFormsUI\obj\Release\CS114.WinFormsUI.Resources.DockWindow.CloseDisabled.bmp
+D:\MyDocuments\Visual Studio 2005\Projects\WinApp3\WinFormsUI\obj\Release\CS114.WinFormsUI.Resources.DockWindow.CloseEnabled.bmp
+D:\MyDocuments\Visual Studio 2005\Projects\WinApp3\WinFormsUI\obj\Release\CS114.WinFormsUI.Resources.DocumentWindow.CloseDisabled.bmp
+D:\MyDocuments\Visual Studio 2005\Projects\WinApp3\WinFormsUI\obj\Release\CS114.WinFormsUI.Resources.DocumentWindow.CloseEnabled.bmp
+D:\MyDocuments\Visual Studio 2005\Projects\WinApp3\WinFormsUI\obj\Release\CS114.WinFormsUI.Resources.DocumentWindow.ScrollLeftDisabled.bmp
+D:\MyDocuments\Visual Studio 2005\Projects\WinApp3\WinFormsUI\obj\Release\CS114.WinFormsUI.Resources.DocumentWindow.ScrollLeftEnabled.bmp
+D:\MyDocuments\Visual Studio 2005\Projects\WinApp3\WinFormsUI\obj\Release\CS114.WinFormsUI.Resources.DocumentWindow.ScrollRightDisabled.bmp
+D:\MyDocuments\Visual Studio 2005\Projects\WinApp3\WinFormsUI\obj\Release\CS114.WinFormsUI.Resources.DocumentWindow.ScrollRightEnabled.bmp
+D:\MyDocuments\Visual Studio 2005\Projects\WinApp3\WinFormsUI\obj\Release\CS114.WinFormsUI.Strings.resources
+D:\MyDocuments\Visual Studio 2005\Projects\WinApp3\WinFormsUI\obj\Release\CS114.WinFormsUI.Strings.zh-CN.resources
+D:\MyDocuments\Visual Studio 2005\Projects\WinApp3\WinFormsUI\obj\Release\CS114.WinFormsUI.Content.resources
+D:\MyDocuments\Visual Studio 2005\Projects\WinApp3\WinFormsUI\obj\Release\CS114.WinFormsUI.DockManager.resources
+D:\MyDocuments\Visual Studio 2005\Projects\WinApp3\WinFormsUI\obj\Release\CS114.WinFormsUI.TabWindow.resources
+D:\MyDocuments\Visual Studio 2005\Projects\WinApp3\WinFormsUI\obj\Release\WinFormsUI.csproj.GenerateResource.Cache
+D:\MyDocuments\Visual Studio 2005\Projects\WinApp3\WinFormsUI\obj\Release\zh-CN\CS114.WinFormsUI.resources.dll
+D:\MyDocuments\Visual Studio 2005\Projects\WinApp3\WinFormsUI\obj\Release\CS114.WinFormsUI.dll
+D:\MyDocuments\Visual Studio 2005\Projects\WinApp3\WinFormsUI\bin\Debug\CS114.WinFormsUI.dll
+D:\MyDocuments\Visual Studio 2005\Projects\WinApp3\WinFormsUI\bin\Debug\CS114.WinFormsUI.pdb
+D:\MyDocuments\Visual Studio 2005\Projects\WinApp3\WinFormsUI\bin\Debug\zh-CN\CS114.WinFormsUI.resources.dll
+D:\MyDocuments\Visual Studio 2005\Projects\WinApp3\WinFormsUI\obj\Debug\ResolveAssemblyReference.cache
+D:\MyDocuments\Visual Studio 2005\Projects\WinApp3\WinFormsUI\obj\Debug\CS114.WinFormsUI.Resources.DockWindow.AutoHideNo.bmp
+D:\MyDocuments\Visual Studio 2005\Projects\WinApp3\WinFormsUI\obj\Debug\CS114.WinFormsUI.Resources.DockWindow.AutoHideYes.bmp
+D:\MyDocuments\Visual Studio 2005\Projects\WinApp3\WinFormsUI\obj\Debug\CS114.WinFormsUI.Resources.DockWindow.CloseDisabled.bmp
+D:\MyDocuments\Visual Studio 2005\Projects\WinApp3\WinFormsUI\obj\Debug\CS114.WinFormsUI.Resources.DockWindow.CloseEnabled.bmp
+D:\MyDocuments\Visual Studio 2005\Projects\WinApp3\WinFormsUI\obj\Debug\CS114.WinFormsUI.Resources.DocumentWindow.CloseDisabled.bmp
+D:\MyDocuments\Visual Studio 2005\Projects\WinApp3\WinFormsUI\obj\Debug\CS114.WinFormsUI.Resources.DocumentWindow.CloseEnabled.bmp
+D:\MyDocuments\Visual Studio 2005\Projects\WinApp3\WinFormsUI\obj\Debug\CS114.WinFormsUI.Resources.DocumentWindow.ScrollLeftDisabled.bmp
+D:\MyDocuments\Visual Studio 2005\Projects\WinApp3\WinFormsUI\obj\Debug\CS114.WinFormsUI.Resources.DocumentWindow.ScrollLeftEnabled.bmp
+D:\MyDocuments\Visual Studio 2005\Projects\WinApp3\WinFormsUI\obj\Debug\CS114.WinFormsUI.Resources.DocumentWindow.ScrollRightDisabled.bmp
+D:\MyDocuments\Visual Studio 2005\Projects\WinApp3\WinFormsUI\obj\Debug\CS114.WinFormsUI.Resources.DocumentWindow.ScrollRightEnabled.bmp
+D:\MyDocuments\Visual Studio 2005\Projects\WinApp3\WinFormsUI\obj\Debug\CS114.WinFormsUI.Strings.resources
+D:\MyDocuments\Visual Studio 2005\Projects\WinApp3\WinFormsUI\obj\Debug\CS114.WinFormsUI.Strings.zh-CN.resources
+D:\MyDocuments\Visual Studio 2005\Projects\WinApp3\WinFormsUI\obj\Debug\CS114.WinFormsUI.Content.resources
+D:\MyDocuments\Visual Studio 2005\Projects\WinApp3\WinFormsUI\obj\Debug\CS114.WinFormsUI.DockManager.resources
+D:\MyDocuments\Visual Studio 2005\Projects\WinApp3\WinFormsUI\obj\Debug\CS114.WinFormsUI.TabWindow.resources
+D:\MyDocuments\Visual Studio 2005\Projects\WinApp3\WinFormsUI\obj\Debug\WinFormsUI.csproj.GenerateResource.Cache
+D:\MyDocuments\Visual Studio 2005\Projects\WinApp3\WinFormsUI\obj\Debug\zh-CN\CS114.WinFormsUI.resources.dll
+D:\MyDocuments\Visual Studio 2005\Projects\WinApp3\WinFormsUI\obj\Debug\CS114.WinFormsUI.dll
+D:\MyDocuments\Visual Studio 2005\Projects\WinApp3\WinFormsUI\obj\Debug\CS114.WinFormsUI.pdb
+D:\My Documents\Visual Studio 2005\Projects\WinApp3\WinFormsUI\bin\Debug\CS114.WinFormsUI.dll
+D:\My Documents\Visual Studio 2005\Projects\WinApp3\WinFormsUI\bin\Debug\CS114.WinFormsUI.pdb
+D:\My Documents\Visual Studio 2005\Projects\WinApp3\WinFormsUI\bin\Debug\zh-CN\CS114.WinFormsUI.resources.dll
+D:\My Documents\Visual Studio 2005\Projects\WinApp3\WinFormsUI\obj\Debug\ResolveAssemblyReference.cache
+D:\My Documents\Visual Studio 2005\Projects\WinApp3\WinFormsUI\obj\Debug\CS114.WinFormsUI.Resources.DockWindow.AutoHideNo.bmp
+D:\My Documents\Visual Studio 2005\Projects\WinApp3\WinFormsUI\obj\Debug\CS114.WinFormsUI.Resources.DockWindow.AutoHideYes.bmp
+D:\My Documents\Visual Studio 2005\Projects\WinApp3\WinFormsUI\obj\Debug\CS114.WinFormsUI.Resources.DockWindow.CloseDisabled.bmp
+D:\My Documents\Visual Studio 2005\Projects\WinApp3\WinFormsUI\obj\Debug\CS114.WinFormsUI.Resources.DockWindow.CloseEnabled.bmp
+D:\My Documents\Visual Studio 2005\Projects\WinApp3\WinFormsUI\obj\Debug\CS114.WinFormsUI.Resources.DocumentWindow.CloseDisabled.bmp
+D:\My Documents\Visual Studio 2005\Projects\WinApp3\WinFormsUI\obj\Debug\CS114.WinFormsUI.Resources.DocumentWindow.CloseEnabled.bmp
+D:\My Documents\Visual Studio 2005\Projects\WinApp3\WinFormsUI\obj\Debug\CS114.WinFormsUI.Resources.DocumentWindow.ScrollLeftDisabled.bmp
+D:\My Documents\Visual Studio 2005\Projects\WinApp3\WinFormsUI\obj\Debug\CS114.WinFormsUI.Resources.DocumentWindow.ScrollLeftEnabled.bmp
+D:\My Documents\Visual Studio 2005\Projects\WinApp3\WinFormsUI\obj\Debug\CS114.WinFormsUI.Resources.DocumentWindow.ScrollRightDisabled.bmp
+D:\My Documents\Visual Studio 2005\Projects\WinApp3\WinFormsUI\obj\Debug\CS114.WinFormsUI.Resources.DocumentWindow.ScrollRightEnabled.bmp
+D:\My Documents\Visual Studio 2005\Projects\WinApp3\WinFormsUI\obj\Debug\CS114.WinFormsUI.Strings.resources
+D:\My Documents\Visual Studio 2005\Projects\WinApp3\WinFormsUI\obj\Debug\CS114.WinFormsUI.Strings.zh-CN.resources
+D:\My Documents\Visual Studio 2005\Projects\WinApp3\WinFormsUI\obj\Debug\CS114.WinFormsUI.Content.resources
+D:\My Documents\Visual Studio 2005\Projects\WinApp3\WinFormsUI\obj\Debug\CS114.WinFormsUI.DockManager.resources
+D:\My Documents\Visual Studio 2005\Projects\WinApp3\WinFormsUI\obj\Debug\CS114.WinFormsUI.TabWindow.resources
+D:\My Documents\Visual Studio 2005\Projects\WinApp3\WinFormsUI\obj\Debug\WinFormsUI.csproj.GenerateResource.Cache
+D:\My Documents\Visual Studio 2005\Projects\WinApp3\WinFormsUI\obj\Debug\zh-CN\CS114.WinFormsUI.resources.dll
+D:\My Documents\Visual Studio 2005\Projects\WinApp3\WinFormsUI\obj\Debug\CS114.WinFormsUI.dll
+D:\My Documents\Visual Studio 2005\Projects\WinApp3\WinFormsUI\obj\Debug\CS114.WinFormsUI.pdb
+D:\My Documents\Visual Studio 2005\Projects\WinAppBaoTong\WinFormsUI\bin\Release\CS114.WinFormsUI.dll
+D:\My Documents\Visual Studio 2005\Projects\WinAppBaoTong\WinFormsUI\bin\Release\zh-CN\CS114.WinFormsUI.resources.dll
+D:\My Documents\Visual Studio 2005\Projects\WinAppBaoTong\WinFormsUI\obj\Release\ResolveAssemblyReference.cache
+D:\My Documents\Visual Studio 2005\Projects\WinAppBaoTong\WinFormsUI\obj\Release\CS114.WinFormsUI.Resources.DockWindow.AutoHideNo.bmp
+D:\My Documents\Visual Studio 2005\Projects\WinAppBaoTong\WinFormsUI\obj\Release\CS114.WinFormsUI.Resources.DockWindow.AutoHideYes.bmp
+D:\My Documents\Visual Studio 2005\Projects\WinAppBaoTong\WinFormsUI\obj\Release\CS114.WinFormsUI.Resources.DockWindow.CloseDisabled.bmp
+D:\My Documents\Visual Studio 2005\Projects\WinAppBaoTong\WinFormsUI\obj\Release\CS114.WinFormsUI.Resources.DockWindow.CloseEnabled.bmp
+D:\My Documents\Visual Studio 2005\Projects\WinAppBaoTong\WinFormsUI\obj\Release\CS114.WinFormsUI.Resources.DocumentWindow.CloseDisabled.bmp
+D:\My Documents\Visual Studio 2005\Projects\WinAppBaoTong\WinFormsUI\obj\Release\CS114.WinFormsUI.Resources.DocumentWindow.CloseEnabled.bmp
+D:\My Documents\Visual Studio 2005\Projects\WinAppBaoTong\WinFormsUI\obj\Release\CS114.WinFormsUI.Resources.DocumentWindow.ScrollLeftDisabled.bmp
+D:\My Documents\Visual Studio 2005\Projects\WinAppBaoTong\WinFormsUI\obj\Release\CS114.WinFormsUI.Resources.DocumentWindow.ScrollLeftEnabled.bmp
+D:\My Documents\Visual Studio 2005\Projects\WinAppBaoTong\WinFormsUI\obj\Release\CS114.WinFormsUI.Resources.DocumentWindow.ScrollRightDisabled.bmp
+D:\My Documents\Visual Studio 2005\Projects\WinAppBaoTong\WinFormsUI\obj\Release\CS114.WinFormsUI.Resources.DocumentWindow.ScrollRightEnabled.bmp
+D:\My Documents\Visual Studio 2005\Projects\WinAppBaoTong\WinFormsUI\obj\Release\CS114.WinFormsUI.Strings.resources
+D:\My Documents\Visual Studio 2005\Projects\WinAppBaoTong\WinFormsUI\obj\Release\CS114.WinFormsUI.Strings.zh-CN.resources
+D:\My Documents\Visual Studio 2005\Projects\WinAppBaoTong\WinFormsUI\obj\Release\CS114.WinFormsUI.Content.resources
+D:\My Documents\Visual Studio 2005\Projects\WinAppBaoTong\WinFormsUI\obj\Release\CS114.WinFormsUI.DockManager.resources
+D:\My Documents\Visual Studio 2005\Projects\WinAppBaoTong\WinFormsUI\obj\Release\CS114.WinFormsUI.TabWindow.resources
+D:\My Documents\Visual Studio 2005\Projects\WinAppBaoTong\WinFormsUI\obj\Release\WinFormsUI.csproj.GenerateResource.Cache
+D:\My Documents\Visual Studio 2005\Projects\WinAppBaoTong\WinFormsUI\obj\Release\zh-CN\CS114.WinFormsUI.resources.dll
+D:\My Documents\Visual Studio 2005\Projects\WinAppBaoTong\WinFormsUI\obj\Release\CS114.WinFormsUI.dll
+D:\My Documents\Visual Studio 2005\Projects\WinAppBaoTong\WinFormsUI\bin\Debug\CS114.WinFormsUI.dll
+D:\My Documents\Visual Studio 2005\Projects\WinAppBaoTong\WinFormsUI\bin\Debug\CS114.WinFormsUI.pdb
+D:\My Documents\Visual Studio 2005\Projects\WinAppBaoTong\WinFormsUI\bin\Debug\zh-CN\CS114.WinFormsUI.resources.dll
+D:\My Documents\Visual Studio 2005\Projects\WinAppBaoTong\WinFormsUI\obj\Debug\ResolveAssemblyReference.cache
+D:\My Documents\Visual Studio 2005\Projects\WinAppBaoTong\WinFormsUI\obj\Debug\CS114.WinFormsUI.Resources.DockWindow.AutoHideNo.bmp
+D:\My Documents\Visual Studio 2005\Projects\WinAppBaoTong\WinFormsUI\obj\Debug\CS114.WinFormsUI.Resources.DockWindow.AutoHideYes.bmp
+D:\My Documents\Visual Studio 2005\Projects\WinAppBaoTong\WinFormsUI\obj\Debug\CS114.WinFormsUI.Resources.DockWindow.CloseDisabled.bmp
+D:\My Documents\Visual Studio 2005\Projects\WinAppBaoTong\WinFormsUI\obj\Debug\CS114.WinFormsUI.Resources.DockWindow.CloseEnabled.bmp
+D:\My Documents\Visual Studio 2005\Projects\WinAppBaoTong\WinFormsUI\obj\Debug\CS114.WinFormsUI.Resources.DocumentWindow.CloseDisabled.bmp
+D:\My Documents\Visual Studio 2005\Projects\WinAppBaoTong\WinFormsUI\obj\Debug\CS114.WinFormsUI.Resources.DocumentWindow.CloseEnabled.bmp
+D:\My Documents\Visual Studio 2005\Projects\WinAppBaoTong\WinFormsUI\obj\Debug\CS114.WinFormsUI.Resources.DocumentWindow.ScrollLeftDisabled.bmp
+D:\My Documents\Visual Studio 2005\Projects\WinAppBaoTong\WinFormsUI\obj\Debug\CS114.WinFormsUI.Resources.DocumentWindow.ScrollLeftEnabled.bmp
+D:\My Documents\Visual Studio 2005\Projects\WinAppBaoTong\WinFormsUI\obj\Debug\CS114.WinFormsUI.Resources.DocumentWindow.ScrollRightDisabled.bmp
+D:\My Documents\Visual Studio 2005\Projects\WinAppBaoTong\WinFormsUI\obj\Debug\CS114.WinFormsUI.Resources.DocumentWindow.ScrollRightEnabled.bmp
+D:\My Documents\Visual Studio 2005\Projects\WinAppBaoTong\WinFormsUI\obj\Debug\CS114.WinFormsUI.Strings.resources
+D:\My Documents\Visual Studio 2005\Projects\WinAppBaoTong\WinFormsUI\obj\Debug\CS114.WinFormsUI.Strings.zh-CN.resources
+D:\My Documents\Visual Studio 2005\Projects\WinAppBaoTong\WinFormsUI\obj\Debug\CS114.WinFormsUI.Content.resources
+D:\My Documents\Visual Studio 2005\Projects\WinAppBaoTong\WinFormsUI\obj\Debug\CS114.WinFormsUI.DockManager.resources
+D:\My Documents\Visual Studio 2005\Projects\WinAppBaoTong\WinFormsUI\obj\Debug\CS114.WinFormsUI.TabWindow.resources
+D:\My Documents\Visual Studio 2005\Projects\WinAppBaoTong\WinFormsUI\obj\Debug\WinFormsUI.csproj.GenerateResource.Cache
+D:\My Documents\Visual Studio 2005\Projects\WinAppBaoTong\WinFormsUI\obj\Debug\zh-CN\CS114.WinFormsUI.resources.dll
+D:\My Documents\Visual Studio 2005\Projects\WinAppBaoTong\WinFormsUI\obj\Debug\CS114.WinFormsUI.dll
+D:\My Documents\Visual Studio 2005\Projects\WinAppBaoTong\WinFormsUI\obj\Debug\CS114.WinFormsUI.pdb
+D:\My Documents\Visual Studio 2005\Projects\WinAppDemo\WinFormsUI\bin\Debug\CS114.WinFormsUI.dll
+D:\My Documents\Visual Studio 2005\Projects\WinAppDemo\WinFormsUI\bin\Debug\CS114.WinFormsUI.pdb
+D:\My Documents\Visual Studio 2005\Projects\WinAppDemo\WinFormsUI\bin\Debug\zh-CN\CS114.WinFormsUI.resources.dll
+D:\My Documents\Visual Studio 2005\Projects\WinAppDemo\WinFormsUI\obj\Debug\ResolveAssemblyReference.cache
+D:\My Documents\Visual Studio 2005\Projects\WinAppDemo\WinFormsUI\obj\Debug\CS114.WinFormsUI.Resources.DockWindow.AutoHideNo.bmp
+D:\My Documents\Visual Studio 2005\Projects\WinAppDemo\WinFormsUI\obj\Debug\CS114.WinFormsUI.Resources.DockWindow.AutoHideYes.bmp
+D:\My Documents\Visual Studio 2005\Projects\WinAppDemo\WinFormsUI\obj\Debug\CS114.WinFormsUI.Resources.DockWindow.CloseDisabled.bmp
+D:\My Documents\Visual Studio 2005\Projects\WinAppDemo\WinFormsUI\obj\Debug\CS114.WinFormsUI.Resources.DockWindow.CloseEnabled.bmp
+D:\My Documents\Visual Studio 2005\Projects\WinAppDemo\WinFormsUI\obj\Debug\CS114.WinFormsUI.Resources.DocumentWindow.CloseDisabled.bmp
+D:\My Documents\Visual Studio 2005\Projects\WinAppDemo\WinFormsUI\obj\Debug\CS114.WinFormsUI.Resources.DocumentWindow.CloseEnabled.bmp
+D:\My Documents\Visual Studio 2005\Projects\WinAppDemo\WinFormsUI\obj\Debug\CS114.WinFormsUI.Resources.DocumentWindow.ScrollLeftDisabled.bmp
+D:\My Documents\Visual Studio 2005\Projects\WinAppDemo\WinFormsUI\obj\Debug\CS114.WinFormsUI.Resources.DocumentWindow.ScrollLeftEnabled.bmp
+D:\My Documents\Visual Studio 2005\Projects\WinAppDemo\WinFormsUI\obj\Debug\CS114.WinFormsUI.Resources.DocumentWindow.ScrollRightDisabled.bmp
+D:\My Documents\Visual Studio 2005\Projects\WinAppDemo\WinFormsUI\obj\Debug\CS114.WinFormsUI.Resources.DocumentWindow.ScrollRightEnabled.bmp
+D:\My Documents\Visual Studio 2005\Projects\WinAppDemo\WinFormsUI\obj\Debug\CS114.WinFormsUI.Strings.resources
+D:\My Documents\Visual Studio 2005\Projects\WinAppDemo\WinFormsUI\obj\Debug\CS114.WinFormsUI.Strings.zh-CN.resources
+D:\My Documents\Visual Studio 2005\Projects\WinAppDemo\WinFormsUI\obj\Debug\CS114.WinFormsUI.Content.resources
+D:\My Documents\Visual Studio 2005\Projects\WinAppDemo\WinFormsUI\obj\Debug\CS114.WinFormsUI.DockManager.resources
+D:\My Documents\Visual Studio 2005\Projects\WinAppDemo\WinFormsUI\obj\Debug\CS114.WinFormsUI.TabWindow.resources
+D:\My Documents\Visual Studio 2005\Projects\WinAppDemo\WinFormsUI\obj\Debug\WinFormsUI.csproj.GenerateResource.Cache
+D:\My Documents\Visual Studio 2005\Projects\WinAppDemo\WinFormsUI\obj\Debug\zh-CN\CS114.WinFormsUI.resources.dll
+D:\My Documents\Visual Studio 2005\Projects\WinAppDemo\WinFormsUI\obj\Debug\CS114.WinFormsUI.dll
+D:\My Documents\Visual Studio 2005\Projects\WinAppDemo\WinFormsUI\obj\Debug\CS114.WinFormsUI.pdb
+D:\MyDocuments\Visual Studio 2005\Projects\WinAppDemo\WinFormsUI\bin\Release\CS114.WinFormsUI.dll
+D:\MyDocuments\Visual Studio 2005\Projects\WinAppDemo\WinFormsUI\bin\Release\zh-CN\CS114.WinFormsUI.resources.dll
+D:\MyDocuments\Visual Studio 2005\Projects\WinAppDemo\WinFormsUI\obj\Release\ResolveAssemblyReference.cache
+D:\MyDocuments\Visual Studio 2005\Projects\WinAppDemo\WinFormsUI\obj\Release\CS114.WinFormsUI.Resources.DockWindow.AutoHideNo.bmp
+D:\MyDocuments\Visual Studio 2005\Projects\WinAppDemo\WinFormsUI\obj\Release\CS114.WinFormsUI.Resources.DockWindow.AutoHideYes.bmp
+D:\MyDocuments\Visual Studio 2005\Projects\WinAppDemo\WinFormsUI\obj\Release\CS114.WinFormsUI.Resources.DockWindow.CloseDisabled.bmp
+D:\MyDocuments\Visual Studio 2005\Projects\WinAppDemo\WinFormsUI\obj\Release\CS114.WinFormsUI.Resources.DockWindow.CloseEnabled.bmp
+D:\MyDocuments\Visual Studio 2005\Projects\WinAppDemo\WinFormsUI\obj\Release\CS114.WinFormsUI.Resources.DocumentWindow.CloseDisabled.bmp
+D:\MyDocuments\Visual Studio 2005\Projects\WinAppDemo\WinFormsUI\obj\Release\CS114.WinFormsUI.Resources.DocumentWindow.CloseEnabled.bmp
+D:\MyDocuments\Visual Studio 2005\Projects\WinAppDemo\WinFormsUI\obj\Release\CS114.WinFormsUI.Resources.DocumentWindow.ScrollLeftDisabled.bmp
+D:\MyDocuments\Visual Studio 2005\Projects\WinAppDemo\WinFormsUI\obj\Release\CS114.WinFormsUI.Resources.DocumentWindow.ScrollLeftEnabled.bmp
+D:\MyDocuments\Visual Studio 2005\Projects\WinAppDemo\WinFormsUI\obj\Release\CS114.WinFormsUI.Resources.DocumentWindow.ScrollRightDisabled.bmp
+D:\MyDocuments\Visual Studio 2005\Projects\WinAppDemo\WinFormsUI\obj\Release\CS114.WinFormsUI.Resources.DocumentWindow.ScrollRightEnabled.bmp
+D:\MyDocuments\Visual Studio 2005\Projects\WinAppDemo\WinFormsUI\obj\Release\CS114.WinFormsUI.Strings.resources
+D:\MyDocuments\Visual Studio 2005\Projects\WinAppDemo\WinFormsUI\obj\Release\CS114.WinFormsUI.Strings.zh-CN.resources
+D:\MyDocuments\Visual Studio 2005\Projects\WinAppDemo\WinFormsUI\obj\Release\CS114.WinFormsUI.Content.resources
+D:\MyDocuments\Visual Studio 2005\Projects\WinAppDemo\WinFormsUI\obj\Release\CS114.WinFormsUI.DockManager.resources
+D:\MyDocuments\Visual Studio 2005\Projects\WinAppDemo\WinFormsUI\obj\Release\CS114.WinFormsUI.TabWindow.resources
+D:\MyDocuments\Visual Studio 2005\Projects\WinAppDemo\WinFormsUI\obj\Release\WinFormsUI.csproj.GenerateResource.Cache
+D:\MyDocuments\Visual Studio 2005\Projects\WinAppDemo\WinFormsUI\obj\Release\zh-CN\CS114.WinFormsUI.resources.dll
+D:\MyDocuments\Visual Studio 2005\Projects\WinAppDemo\WinFormsUI\obj\Release\CS114.WinFormsUI.dll
+D:\My Documents\Visual Studio 2005\Projects\WinAppDemo\WinFormsUI\bin\Release\CS114.WinFormsUI.dll
+D:\My Documents\Visual Studio 2005\Projects\WinAppDemo\WinFormsUI\bin\Release\zh-CN\CS114.WinFormsUI.resources.dll
+D:\My Documents\Visual Studio 2005\Projects\WinAppDemo\WinFormsUI\obj\Release\ResolveAssemblyReference.cache
+D:\My Documents\Visual Studio 2005\Projects\WinAppDemo\WinFormsUI\obj\Release\CS114.WinFormsUI.Resources.DockWindow.AutoHideNo.bmp
+D:\My Documents\Visual Studio 2005\Projects\WinAppDemo\WinFormsUI\obj\Release\CS114.WinFormsUI.Resources.DockWindow.AutoHideYes.bmp
+D:\My Documents\Visual Studio 2005\Projects\WinAppDemo\WinFormsUI\obj\Release\CS114.WinFormsUI.Resources.DockWindow.CloseDisabled.bmp
+D:\My Documents\Visual Studio 2005\Projects\WinAppDemo\WinFormsUI\obj\Release\CS114.WinFormsUI.Resources.DockWindow.CloseEnabled.bmp
+D:\My Documents\Visual Studio 2005\Projects\WinAppDemo\WinFormsUI\obj\Release\CS114.WinFormsUI.Resources.DocumentWindow.CloseDisabled.bmp
+D:\My Documents\Visual Studio 2005\Projects\WinAppDemo\WinFormsUI\obj\Release\CS114.WinFormsUI.Resources.DocumentWindow.CloseEnabled.bmp
+D:\My Documents\Visual Studio 2005\Projects\WinAppDemo\WinFormsUI\obj\Release\CS114.WinFormsUI.Resources.DocumentWindow.ScrollLeftDisabled.bmp
+D:\My Documents\Visual Studio 2005\Projects\WinAppDemo\WinFormsUI\obj\Release\CS114.WinFormsUI.Resources.DocumentWindow.ScrollLeftEnabled.bmp
+D:\My Documents\Visual Studio 2005\Projects\WinAppDemo\WinFormsUI\obj\Release\CS114.WinFormsUI.Resources.DocumentWindow.ScrollRightDisabled.bmp
+D:\My Documents\Visual Studio 2005\Projects\WinAppDemo\WinFormsUI\obj\Release\CS114.WinFormsUI.Resources.DocumentWindow.ScrollRightEnabled.bmp
+D:\My Documents\Visual Studio 2005\Projects\WinAppDemo\WinFormsUI\obj\Release\CS114.WinFormsUI.Strings.resources
+D:\My Documents\Visual Studio 2005\Projects\WinAppDemo\WinFormsUI\obj\Release\CS114.WinFormsUI.Strings.zh-CN.resources
+D:\My Documents\Visual Studio 2005\Projects\WinAppDemo\WinFormsUI\obj\Release\CS114.WinFormsUI.Content.resources
+D:\My Documents\Visual Studio 2005\Projects\WinAppDemo\WinFormsUI\obj\Release\CS114.WinFormsUI.DockManager.resources
+D:\My Documents\Visual Studio 2005\Projects\WinAppDemo\WinFormsUI\obj\Release\CS114.WinFormsUI.TabWindow.resources
+D:\My Documents\Visual Studio 2005\Projects\WinAppDemo\WinFormsUI\obj\Release\WinFormsUI.csproj.GenerateResource.Cache
+D:\My Documents\Visual Studio 2005\Projects\WinAppDemo\WinFormsUI\obj\Release\zh-CN\CS114.WinFormsUI.resources.dll
+D:\My Documents\Visual Studio 2005\Projects\WinAppDemo\WinFormsUI\obj\Release\CS114.WinFormsUI.dll
+D:\MyDocuments\Visual Studio 2005\Projects\WinAppDemo\WinFormsUI\bin\Debug\CS114.WinFormsUI.dll
+D:\MyDocuments\Visual Studio 2005\Projects\WinAppDemo\WinFormsUI\bin\Debug\CS114.WinFormsUI.pdb
+D:\MyDocuments\Visual Studio 2005\Projects\WinAppDemo\WinFormsUI\bin\Debug\zh-CN\CS114.WinFormsUI.resources.dll
+D:\MyDocuments\Visual Studio 2005\Projects\WinAppDemo\WinFormsUI\obj\Debug\ResolveAssemblyReference.cache
+D:\MyDocuments\Visual Studio 2005\Projects\WinAppDemo\WinFormsUI\obj\Debug\CS114.WinFormsUI.Resources.DockWindow.AutoHideNo.bmp
+D:\MyDocuments\Visual Studio 2005\Projects\WinAppDemo\WinFormsUI\obj\Debug\CS114.WinFormsUI.Resources.DockWindow.AutoHideYes.bmp
+D:\MyDocuments\Visual Studio 2005\Projects\WinAppDemo\WinFormsUI\obj\Debug\CS114.WinFormsUI.Resources.DockWindow.CloseDisabled.bmp
+D:\MyDocuments\Visual Studio 2005\Projects\WinAppDemo\WinFormsUI\obj\Debug\CS114.WinFormsUI.Resources.DockWindow.CloseEnabled.bmp
+D:\MyDocuments\Visual Studio 2005\Projects\WinAppDemo\WinFormsUI\obj\Debug\CS114.WinFormsUI.Resources.DocumentWindow.CloseDisabled.bmp
+D:\MyDocuments\Visual Studio 2005\Projects\WinAppDemo\WinFormsUI\obj\Debug\CS114.WinFormsUI.Resources.DocumentWindow.CloseEnabled.bmp
+D:\MyDocuments\Visual Studio 2005\Projects\WinAppDemo\WinFormsUI\obj\Debug\CS114.WinFormsUI.Resources.DocumentWindow.ScrollLeftDisabled.bmp
+D:\MyDocuments\Visual Studio 2005\Projects\WinAppDemo\WinFormsUI\obj\Debug\CS114.WinFormsUI.Resources.DocumentWindow.ScrollLeftEnabled.bmp
+D:\MyDocuments\Visual Studio 2005\Projects\WinAppDemo\WinFormsUI\obj\Debug\CS114.WinFormsUI.Resources.DocumentWindow.ScrollRightDisabled.bmp
+D:\MyDocuments\Visual Studio 2005\Projects\WinAppDemo\WinFormsUI\obj\Debug\CS114.WinFormsUI.Resources.DocumentWindow.ScrollRightEnabled.bmp
+D:\MyDocuments\Visual Studio 2005\Projects\WinAppDemo\WinFormsUI\obj\Debug\CS114.WinFormsUI.Strings.resources
+D:\MyDocuments\Visual Studio 2005\Projects\WinAppDemo\WinFormsUI\obj\Debug\CS114.WinFormsUI.Strings.zh-CN.resources
+D:\MyDocuments\Visual Studio 2005\Projects\WinAppDemo\WinFormsUI\obj\Debug\CS114.WinFormsUI.Content.resources
+D:\MyDocuments\Visual Studio 2005\Projects\WinAppDemo\WinFormsUI\obj\Debug\CS114.WinFormsUI.DockManager.resources
+D:\MyDocuments\Visual Studio 2005\Projects\WinAppDemo\WinFormsUI\obj\Debug\CS114.WinFormsUI.TabWindow.resources
+D:\MyDocuments\Visual Studio 2005\Projects\WinAppDemo\WinFormsUI\obj\Debug\WinFormsUI.csproj.GenerateResource.Cache
+D:\MyDocuments\Visual Studio 2005\Projects\WinAppDemo\WinFormsUI\obj\Debug\zh-CN\CS114.WinFormsUI.resources.dll
+D:\MyDocuments\Visual Studio 2005\Projects\WinAppDemo\WinFormsUI\obj\Debug\CS114.WinFormsUI.dll
+D:\MyDocuments\Visual Studio 2005\Projects\WinAppDemo\WinFormsUI\obj\Debug\CS114.WinFormsUI.pdb
+D:\MyDocuments\Visual Studio 2005\Projects\WinAppDemo_DB_Measure\WinFormsUI\bin\Debug\CS114.WinFormsUI.dll
+D:\MyDocuments\Visual Studio 2005\Projects\WinAppDemo_DB_Measure\WinFormsUI\bin\Debug\CS114.WinFormsUI.pdb
+D:\MyDocuments\Visual Studio 2005\Projects\WinAppDemo_DB_Measure\WinFormsUI\bin\Debug\zh-CN\CS114.WinFormsUI.resources.dll
+D:\MyDocuments\Visual Studio 2005\Projects\WinAppDemo_DB_Measure\WinFormsUI\obj\Debug\ResolveAssemblyReference.cache
+D:\MyDocuments\Visual Studio 2005\Projects\WinAppDemo_DB_Measure\WinFormsUI\obj\Debug\CS114.WinFormsUI.Resources.DockWindow.AutoHideNo.bmp
+D:\MyDocuments\Visual Studio 2005\Projects\WinAppDemo_DB_Measure\WinFormsUI\obj\Debug\CS114.WinFormsUI.Resources.DockWindow.AutoHideYes.bmp
+D:\MyDocuments\Visual Studio 2005\Projects\WinAppDemo_DB_Measure\WinFormsUI\obj\Debug\CS114.WinFormsUI.Resources.DockWindow.CloseDisabled.bmp
+D:\MyDocuments\Visual Studio 2005\Projects\WinAppDemo_DB_Measure\WinFormsUI\obj\Debug\CS114.WinFormsUI.Resources.DockWindow.CloseEnabled.bmp
+D:\MyDocuments\Visual Studio 2005\Projects\WinAppDemo_DB_Measure\WinFormsUI\obj\Debug\CS114.WinFormsUI.Resources.DocumentWindow.CloseDisabled.bmp
+D:\MyDocuments\Visual Studio 2005\Projects\WinAppDemo_DB_Measure\WinFormsUI\obj\Debug\CS114.WinFormsUI.Resources.DocumentWindow.CloseEnabled.bmp
+D:\MyDocuments\Visual Studio 2005\Projects\WinAppDemo_DB_Measure\WinFormsUI\obj\Debug\CS114.WinFormsUI.Resources.DocumentWindow.ScrollLeftDisabled.bmp
+D:\MyDocuments\Visual Studio 2005\Projects\WinAppDemo_DB_Measure\WinFormsUI\obj\Debug\CS114.WinFormsUI.Resources.DocumentWindow.ScrollLeftEnabled.bmp
+D:\MyDocuments\Visual Studio 2005\Projects\WinAppDemo_DB_Measure\WinFormsUI\obj\Debug\CS114.WinFormsUI.Resources.DocumentWindow.ScrollRightDisabled.bmp
+D:\MyDocuments\Visual Studio 2005\Projects\WinAppDemo_DB_Measure\WinFormsUI\obj\Debug\CS114.WinFormsUI.Resources.DocumentWindow.ScrollRightEnabled.bmp
+D:\MyDocuments\Visual Studio 2005\Projects\WinAppDemo_DB_Measure\WinFormsUI\obj\Debug\CS114.WinFormsUI.Strings.resources
+D:\MyDocuments\Visual Studio 2005\Projects\WinAppDemo_DB_Measure\WinFormsUI\obj\Debug\CS114.WinFormsUI.Strings.zh-CN.resources
+D:\MyDocuments\Visual Studio 2005\Projects\WinAppDemo_DB_Measure\WinFormsUI\obj\Debug\CS114.WinFormsUI.Content.resources
+D:\MyDocuments\Visual Studio 2005\Projects\WinAppDemo_DB_Measure\WinFormsUI\obj\Debug\CS114.WinFormsUI.DockManager.resources
+D:\MyDocuments\Visual Studio 2005\Projects\WinAppDemo_DB_Measure\WinFormsUI\obj\Debug\CS114.WinFormsUI.TabWindow.resources
+D:\MyDocuments\Visual Studio 2005\Projects\WinAppDemo_DB_Measure\WinFormsUI\obj\Debug\WinFormsUI.csproj.GenerateResource.Cache
+D:\MyDocuments\Visual Studio 2005\Projects\WinAppDemo_DB_Measure\WinFormsUI\obj\Debug\zh-CN\CS114.WinFormsUI.resources.dll
+D:\MyDocuments\Visual Studio 2005\Projects\WinAppDemo_DB_Measure\WinFormsUI\obj\Debug\CS114.WinFormsUI.dll
+D:\MyDocuments\Visual Studio 2005\Projects\WinAppDemo_DB_Measure\WinFormsUI\obj\Debug\CS114.WinFormsUI.pdb
+D:\MyDocuments\Visual Studio 2005\Projects\WinAppDemo_DB_Measure\WinFormsUI\bin\Release\CS114.WinFormsUI.dll
+D:\MyDocuments\Visual Studio 2005\Projects\WinAppDemo_DB_Measure\WinFormsUI\bin\Release\zh-CN\CS114.WinFormsUI.resources.dll
+D:\MyDocuments\Visual Studio 2005\Projects\WinAppDemo_DB_Measure\WinFormsUI\obj\Release\ResolveAssemblyReference.cache
+D:\MyDocuments\Visual Studio 2005\Projects\WinAppDemo_DB_Measure\WinFormsUI\obj\Release\CS114.WinFormsUI.Resources.DockWindow.AutoHideNo.bmp
+D:\MyDocuments\Visual Studio 2005\Projects\WinAppDemo_DB_Measure\WinFormsUI\obj\Release\CS114.WinFormsUI.Resources.DockWindow.AutoHideYes.bmp
+D:\MyDocuments\Visual Studio 2005\Projects\WinAppDemo_DB_Measure\WinFormsUI\obj\Release\CS114.WinFormsUI.Resources.DockWindow.CloseDisabled.bmp
+D:\MyDocuments\Visual Studio 2005\Projects\WinAppDemo_DB_Measure\WinFormsUI\obj\Release\CS114.WinFormsUI.Resources.DockWindow.CloseEnabled.bmp
+D:\MyDocuments\Visual Studio 2005\Projects\WinAppDemo_DB_Measure\WinFormsUI\obj\Release\CS114.WinFormsUI.Resources.DocumentWindow.CloseDisabled.bmp
+D:\MyDocuments\Visual Studio 2005\Projects\WinAppDemo_DB_Measure\WinFormsUI\obj\Release\CS114.WinFormsUI.Resources.DocumentWindow.CloseEnabled.bmp
+D:\MyDocuments\Visual Studio 2005\Projects\WinAppDemo_DB_Measure\WinFormsUI\obj\Release\CS114.WinFormsUI.Resources.DocumentWindow.ScrollLeftDisabled.bmp
+D:\MyDocuments\Visual Studio 2005\Projects\WinAppDemo_DB_Measure\WinFormsUI\obj\Release\CS114.WinFormsUI.Resources.DocumentWindow.ScrollLeftEnabled.bmp
+D:\MyDocuments\Visual Studio 2005\Projects\WinAppDemo_DB_Measure\WinFormsUI\obj\Release\CS114.WinFormsUI.Resources.DocumentWindow.ScrollRightDisabled.bmp
+D:\MyDocuments\Visual Studio 2005\Projects\WinAppDemo_DB_Measure\WinFormsUI\obj\Release\CS114.WinFormsUI.Resources.DocumentWindow.ScrollRightEnabled.bmp
+D:\MyDocuments\Visual Studio 2005\Projects\WinAppDemo_DB_Measure\WinFormsUI\obj\Release\CS114.WinFormsUI.Strings.resources
+D:\MyDocuments\Visual Studio 2005\Projects\WinAppDemo_DB_Measure\WinFormsUI\obj\Release\CS114.WinFormsUI.Strings.zh-CN.resources
+D:\MyDocuments\Visual Studio 2005\Projects\WinAppDemo_DB_Measure\WinFormsUI\obj\Release\CS114.WinFormsUI.Content.resources
+D:\MyDocuments\Visual Studio 2005\Projects\WinAppDemo_DB_Measure\WinFormsUI\obj\Release\CS114.WinFormsUI.DockManager.resources
+D:\MyDocuments\Visual Studio 2005\Projects\WinAppDemo_DB_Measure\WinFormsUI\obj\Release\CS114.WinFormsUI.TabWindow.resources
+D:\MyDocuments\Visual Studio 2005\Projects\WinAppDemo_DB_Measure\WinFormsUI\obj\Release\WinFormsUI.csproj.GenerateResource.Cache
+D:\MyDocuments\Visual Studio 2005\Projects\WinAppDemo_DB_Measure\WinFormsUI\obj\Release\zh-CN\CS114.WinFormsUI.resources.dll
+D:\MyDocuments\Visual Studio 2005\Projects\WinAppDemo_DB_Measure\WinFormsUI\obj\Release\CS114.WinFormsUI.dll
+D:\MyDocuments\Visual Studio 2005\Projects\WinAppDemo_4Bu\WinFormsUI\bin\Release\CS114.WinFormsUI.dll
+D:\MyDocuments\Visual Studio 2005\Projects\WinAppDemo_4Bu\WinFormsUI\bin\Release\zh-CN\CS114.WinFormsUI.resources.dll
+D:\MyDocuments\Visual Studio 2005\Projects\WinAppDemo_4Bu\WinFormsUI\obj\Release\ResolveAssemblyReference.cache
+D:\MyDocuments\Visual Studio 2005\Projects\WinAppDemo_4Bu\WinFormsUI\obj\Release\CS114.WinFormsUI.Resources.DockWindow.AutoHideNo.bmp
+D:\MyDocuments\Visual Studio 2005\Projects\WinAppDemo_4Bu\WinFormsUI\obj\Release\CS114.WinFormsUI.Resources.DockWindow.AutoHideYes.bmp
+D:\MyDocuments\Visual Studio 2005\Projects\WinAppDemo_4Bu\WinFormsUI\obj\Release\CS114.WinFormsUI.Resources.DockWindow.CloseDisabled.bmp
+D:\MyDocuments\Visual Studio 2005\Projects\WinAppDemo_4Bu\WinFormsUI\obj\Release\CS114.WinFormsUI.Resources.DockWindow.CloseEnabled.bmp
+D:\MyDocuments\Visual Studio 2005\Projects\WinAppDemo_4Bu\WinFormsUI\obj\Release\CS114.WinFormsUI.Resources.DocumentWindow.CloseDisabled.bmp
+D:\MyDocuments\Visual Studio 2005\Projects\WinAppDemo_4Bu\WinFormsUI\obj\Release\CS114.WinFormsUI.Resources.DocumentWindow.CloseEnabled.bmp
+D:\MyDocuments\Visual Studio 2005\Projects\WinAppDemo_4Bu\WinFormsUI\obj\Release\CS114.WinFormsUI.Resources.DocumentWindow.ScrollLeftDisabled.bmp
+D:\MyDocuments\Visual Studio 2005\Projects\WinAppDemo_4Bu\WinFormsUI\obj\Release\CS114.WinFormsUI.Resources.DocumentWindow.ScrollLeftEnabled.bmp
+D:\MyDocuments\Visual Studio 2005\Projects\WinAppDemo_4Bu\WinFormsUI\obj\Release\CS114.WinFormsUI.Resources.DocumentWindow.ScrollRightDisabled.bmp
+D:\MyDocuments\Visual Studio 2005\Projects\WinAppDemo_4Bu\WinFormsUI\obj\Release\CS114.WinFormsUI.Resources.DocumentWindow.ScrollRightEnabled.bmp
+D:\MyDocuments\Visual Studio 2005\Projects\WinAppDemo_4Bu\WinFormsUI\obj\Release\CS114.WinFormsUI.Strings.resources
+D:\MyDocuments\Visual Studio 2005\Projects\WinAppDemo_4Bu\WinFormsUI\obj\Release\CS114.WinFormsUI.Strings.zh-CN.resources
+D:\MyDocuments\Visual Studio 2005\Projects\WinAppDemo_4Bu\WinFormsUI\obj\Release\CS114.WinFormsUI.Content.resources
+D:\MyDocuments\Visual Studio 2005\Projects\WinAppDemo_4Bu\WinFormsUI\obj\Release\CS114.WinFormsUI.DockManager.resources
+D:\MyDocuments\Visual Studio 2005\Projects\WinAppDemo_4Bu\WinFormsUI\obj\Release\CS114.WinFormsUI.TabWindow.resources
+D:\MyDocuments\Visual Studio 2005\Projects\WinAppDemo_4Bu\WinFormsUI\obj\Release\WinFormsUI.csproj.GenerateResource.Cache
+D:\MyDocuments\Visual Studio 2005\Projects\WinAppDemo_4Bu\WinFormsUI\obj\Release\zh-CN\CS114.WinFormsUI.resources.dll
+D:\MyDocuments\Visual Studio 2005\Projects\WinAppDemo_4Bu\WinFormsUI\obj\Release\CS114.WinFormsUI.dll
+D:\MyDocuments\Visual Studio 2005\Projects\WinAppDemo_4Bu\WinFormsUI\bin\Debug\CS114.WinFormsUI.dll
+D:\MyDocuments\Visual Studio 2005\Projects\WinAppDemo_4Bu\WinFormsUI\bin\Debug\CS114.WinFormsUI.pdb
+D:\MyDocuments\Visual Studio 2005\Projects\WinAppDemo_4Bu\WinFormsUI\bin\Debug\zh-CN\CS114.WinFormsUI.resources.dll
+D:\MyDocuments\Visual Studio 2005\Projects\WinAppDemo_4Bu\WinFormsUI\obj\Debug\ResolveAssemblyReference.cache
+D:\MyDocuments\Visual Studio 2005\Projects\WinAppDemo_4Bu\WinFormsUI\obj\Debug\CS114.WinFormsUI.Resources.DockWindow.AutoHideNo.bmp
+D:\MyDocuments\Visual Studio 2005\Projects\WinAppDemo_4Bu\WinFormsUI\obj\Debug\CS114.WinFormsUI.Resources.DockWindow.AutoHideYes.bmp
+D:\MyDocuments\Visual Studio 2005\Projects\WinAppDemo_4Bu\WinFormsUI\obj\Debug\CS114.WinFormsUI.Resources.DockWindow.CloseDisabled.bmp
+D:\MyDocuments\Visual Studio 2005\Projects\WinAppDemo_4Bu\WinFormsUI\obj\Debug\CS114.WinFormsUI.Resources.DockWindow.CloseEnabled.bmp
+D:\MyDocuments\Visual Studio 2005\Projects\WinAppDemo_4Bu\WinFormsUI\obj\Debug\CS114.WinFormsUI.Resources.DocumentWindow.CloseDisabled.bmp
+D:\MyDocuments\Visual Studio 2005\Projects\WinAppDemo_4Bu\WinFormsUI\obj\Debug\CS114.WinFormsUI.Resources.DocumentWindow.CloseEnabled.bmp
+D:\MyDocuments\Visual Studio 2005\Projects\WinAppDemo_4Bu\WinFormsUI\obj\Debug\CS114.WinFormsUI.Resources.DocumentWindow.ScrollLeftDisabled.bmp
+D:\MyDocuments\Visual Studio 2005\Projects\WinAppDemo_4Bu\WinFormsUI\obj\Debug\CS114.WinFormsUI.Resources.DocumentWindow.ScrollLeftEnabled.bmp
+D:\MyDocuments\Visual Studio 2005\Projects\WinAppDemo_4Bu\WinFormsUI\obj\Debug\CS114.WinFormsUI.Resources.DocumentWindow.ScrollRightDisabled.bmp
+D:\MyDocuments\Visual Studio 2005\Projects\WinAppDemo_4Bu\WinFormsUI\obj\Debug\CS114.WinFormsUI.Resources.DocumentWindow.ScrollRightEnabled.bmp
+D:\MyDocuments\Visual Studio 2005\Projects\WinAppDemo_4Bu\WinFormsUI\obj\Debug\CS114.WinFormsUI.Strings.resources
+D:\MyDocuments\Visual Studio 2005\Projects\WinAppDemo_4Bu\WinFormsUI\obj\Debug\CS114.WinFormsUI.Strings.zh-CN.resources
+D:\MyDocuments\Visual Studio 2005\Projects\WinAppDemo_4Bu\WinFormsUI\obj\Debug\CS114.WinFormsUI.Content.resources
+D:\MyDocuments\Visual Studio 2005\Projects\WinAppDemo_4Bu\WinFormsUI\obj\Debug\CS114.WinFormsUI.DockManager.resources
+D:\MyDocuments\Visual Studio 2005\Projects\WinAppDemo_4Bu\WinFormsUI\obj\Debug\CS114.WinFormsUI.TabWindow.resources
+D:\MyDocuments\Visual Studio 2005\Projects\WinAppDemo_4Bu\WinFormsUI\obj\Debug\WinFormsUI.csproj.GenerateResource.Cache
+D:\MyDocuments\Visual Studio 2005\Projects\WinAppDemo_4Bu\WinFormsUI\obj\Debug\zh-CN\CS114.WinFormsUI.resources.dll
+D:\MyDocuments\Visual Studio 2005\Projects\WinAppDemo_4Bu\WinFormsUI\obj\Debug\CS114.WinFormsUI.dll
+D:\MyDocuments\Visual Studio 2005\Projects\WinAppDemo_4Bu\WinFormsUI\obj\Debug\CS114.WinFormsUI.pdb
+D:\My Documents\Visual Studio 2005\Projects\WinAppDemo_207\WinFormsUI\bin\Release\CS114.WinFormsUI.dll
+D:\My Documents\Visual Studio 2005\Projects\WinAppDemo_207\WinFormsUI\bin\Release\zh-CN\CS114.WinFormsUI.resources.dll
+D:\My Documents\Visual Studio 2005\Projects\WinAppDemo_207\WinFormsUI\obj\Release\ResolveAssemblyReference.cache
+D:\My Documents\Visual Studio 2005\Projects\WinAppDemo_207\WinFormsUI\obj\Release\CS114.WinFormsUI.Resources.DockWindow.AutoHideNo.bmp
+D:\My Documents\Visual Studio 2005\Projects\WinAppDemo_207\WinFormsUI\obj\Release\CS114.WinFormsUI.Resources.DockWindow.AutoHideYes.bmp
+D:\My Documents\Visual Studio 2005\Projects\WinAppDemo_207\WinFormsUI\obj\Release\CS114.WinFormsUI.Resources.DockWindow.CloseDisabled.bmp
+D:\My Documents\Visual Studio 2005\Projects\WinAppDemo_207\WinFormsUI\obj\Release\CS114.WinFormsUI.Resources.DockWindow.CloseEnabled.bmp
+D:\My Documents\Visual Studio 2005\Projects\WinAppDemo_207\WinFormsUI\obj\Release\CS114.WinFormsUI.Resources.DocumentWindow.CloseDisabled.bmp
+D:\My Documents\Visual Studio 2005\Projects\WinAppDemo_207\WinFormsUI\obj\Release\CS114.WinFormsUI.Resources.DocumentWindow.CloseEnabled.bmp
+D:\My Documents\Visual Studio 2005\Projects\WinAppDemo_207\WinFormsUI\obj\Release\CS114.WinFormsUI.Resources.DocumentWindow.ScrollLeftDisabled.bmp
+D:\My Documents\Visual Studio 2005\Projects\WinAppDemo_207\WinFormsUI\obj\Release\CS114.WinFormsUI.Resources.DocumentWindow.ScrollLeftEnabled.bmp
+D:\My Documents\Visual Studio 2005\Projects\WinAppDemo_207\WinFormsUI\obj\Release\CS114.WinFormsUI.Resources.DocumentWindow.ScrollRightDisabled.bmp
+D:\My Documents\Visual Studio 2005\Projects\WinAppDemo_207\WinFormsUI\obj\Release\CS114.WinFormsUI.Resources.DocumentWindow.ScrollRightEnabled.bmp
+D:\My Documents\Visual Studio 2005\Projects\WinAppDemo_207\WinFormsUI\obj\Release\CS114.WinFormsUI.Strings.resources
+D:\My Documents\Visual Studio 2005\Projects\WinAppDemo_207\WinFormsUI\obj\Release\CS114.WinFormsUI.Strings.zh-CN.resources
+D:\My Documents\Visual Studio 2005\Projects\WinAppDemo_207\WinFormsUI\obj\Release\CS114.WinFormsUI.Content.resources
+D:\My Documents\Visual Studio 2005\Projects\WinAppDemo_207\WinFormsUI\obj\Release\CS114.WinFormsUI.DockManager.resources
+D:\My Documents\Visual Studio 2005\Projects\WinAppDemo_207\WinFormsUI\obj\Release\CS114.WinFormsUI.TabWindow.resources
+D:\My Documents\Visual Studio 2005\Projects\WinAppDemo_207\WinFormsUI\obj\Release\WinFormsUI.csproj.GenerateResource.Cache
+D:\My Documents\Visual Studio 2005\Projects\WinAppDemo_207\WinFormsUI\obj\Release\zh-CN\CS114.WinFormsUI.resources.dll
+D:\My Documents\Visual Studio 2005\Projects\WinAppDemo_207\WinFormsUI\obj\Release\CS114.WinFormsUI.dll
+D:\My Documents\Visual Studio 2005\Projects\WinAppDemo_207\WinFormsUI\bin\Debug\CS114.WinFormsUI.dll
+D:\My Documents\Visual Studio 2005\Projects\WinAppDemo_207\WinFormsUI\bin\Debug\CS114.WinFormsUI.pdb
+D:\My Documents\Visual Studio 2005\Projects\WinAppDemo_207\WinFormsUI\bin\Debug\zh-CN\CS114.WinFormsUI.resources.dll
+D:\My Documents\Visual Studio 2005\Projects\WinAppDemo_207\WinFormsUI\obj\Debug\ResolveAssemblyReference.cache
+D:\My Documents\Visual Studio 2005\Projects\WinAppDemo_207\WinFormsUI\obj\Debug\CS114.WinFormsUI.Resources.DockWindow.AutoHideNo.bmp
+D:\My Documents\Visual Studio 2005\Projects\WinAppDemo_207\WinFormsUI\obj\Debug\CS114.WinFormsUI.Resources.DockWindow.AutoHideYes.bmp
+D:\My Documents\Visual Studio 2005\Projects\WinAppDemo_207\WinFormsUI\obj\Debug\CS114.WinFormsUI.Resources.DockWindow.CloseDisabled.bmp
+D:\My Documents\Visual Studio 2005\Projects\WinAppDemo_207\WinFormsUI\obj\Debug\CS114.WinFormsUI.Resources.DockWindow.CloseEnabled.bmp
+D:\My Documents\Visual Studio 2005\Projects\WinAppDemo_207\WinFormsUI\obj\Debug\CS114.WinFormsUI.Resources.DocumentWindow.CloseDisabled.bmp
+D:\My Documents\Visual Studio 2005\Projects\WinAppDemo_207\WinFormsUI\obj\Debug\CS114.WinFormsUI.Resources.DocumentWindow.CloseEnabled.bmp
+D:\My Documents\Visual Studio 2005\Projects\WinAppDemo_207\WinFormsUI\obj\Debug\CS114.WinFormsUI.Resources.DocumentWindow.ScrollLeftDisabled.bmp
+D:\My Documents\Visual Studio 2005\Projects\WinAppDemo_207\WinFormsUI\obj\Debug\CS114.WinFormsUI.Resources.DocumentWindow.ScrollLeftEnabled.bmp
+D:\My Documents\Visual Studio 2005\Projects\WinAppDemo_207\WinFormsUI\obj\Debug\CS114.WinFormsUI.Resources.DocumentWindow.ScrollRightDisabled.bmp
+D:\My Documents\Visual Studio 2005\Projects\WinAppDemo_207\WinFormsUI\obj\Debug\CS114.WinFormsUI.Resources.DocumentWindow.ScrollRightEnabled.bmp
+D:\My Documents\Visual Studio 2005\Projects\WinAppDemo_207\WinFormsUI\obj\Debug\CS114.WinFormsUI.Strings.resources
+D:\My Documents\Visual Studio 2005\Projects\WinAppDemo_207\WinFormsUI\obj\Debug\CS114.WinFormsUI.Strings.zh-CN.resources
+D:\My Documents\Visual Studio 2005\Projects\WinAppDemo_207\WinFormsUI\obj\Debug\CS114.WinFormsUI.Content.resources
+D:\My Documents\Visual Studio 2005\Projects\WinAppDemo_207\WinFormsUI\obj\Debug\CS114.WinFormsUI.DockManager.resources
+D:\My Documents\Visual Studio 2005\Projects\WinAppDemo_207\WinFormsUI\obj\Debug\CS114.WinFormsUI.TabWindow.resources
+D:\My Documents\Visual Studio 2005\Projects\WinAppDemo_207\WinFormsUI\obj\Debug\WinFormsUI.csproj.GenerateResource.Cache
+D:\My Documents\Visual Studio 2005\Projects\WinAppDemo_207\WinFormsUI\obj\Debug\zh-CN\CS114.WinFormsUI.resources.dll
+D:\My Documents\Visual Studio 2005\Projects\WinAppDemo_207\WinFormsUI\obj\Debug\CS114.WinFormsUI.dll
+D:\My Documents\Visual Studio 2005\Projects\WinAppDemo_207\WinFormsUI\obj\Debug\CS114.WinFormsUI.pdb
+D:\MyDocuments\Visual Studio 2005\Projects\WinAppDemo_207\WinFormsUI\bin\Release\CS114.WinFormsUI.dll
+D:\MyDocuments\Visual Studio 2005\Projects\WinAppDemo_207\WinFormsUI\bin\Release\zh-CN\CS114.WinFormsUI.resources.dll
+D:\MyDocuments\Visual Studio 2005\Projects\WinAppDemo_207\WinFormsUI\obj\Release\ResolveAssemblyReference.cache
+D:\MyDocuments\Visual Studio 2005\Projects\WinAppDemo_207\WinFormsUI\obj\Release\CS114.WinFormsUI.Resources.DockWindow.AutoHideNo.bmp
+D:\MyDocuments\Visual Studio 2005\Projects\WinAppDemo_207\WinFormsUI\obj\Release\CS114.WinFormsUI.Resources.DockWindow.AutoHideYes.bmp
+D:\MyDocuments\Visual Studio 2005\Projects\WinAppDemo_207\WinFormsUI\obj\Release\CS114.WinFormsUI.Resources.DockWindow.CloseDisabled.bmp
+D:\MyDocuments\Visual Studio 2005\Projects\WinAppDemo_207\WinFormsUI\obj\Release\CS114.WinFormsUI.Resources.DockWindow.CloseEnabled.bmp
+D:\MyDocuments\Visual Studio 2005\Projects\WinAppDemo_207\WinFormsUI\obj\Release\CS114.WinFormsUI.Resources.DocumentWindow.CloseDisabled.bmp
+D:\MyDocuments\Visual Studio 2005\Projects\WinAppDemo_207\WinFormsUI\obj\Release\CS114.WinFormsUI.Resources.DocumentWindow.CloseEnabled.bmp
+D:\MyDocuments\Visual Studio 2005\Projects\WinAppDemo_207\WinFormsUI\obj\Release\CS114.WinFormsUI.Resources.DocumentWindow.ScrollLeftDisabled.bmp
+D:\MyDocuments\Visual Studio 2005\Projects\WinAppDemo_207\WinFormsUI\obj\Release\CS114.WinFormsUI.Resources.DocumentWindow.ScrollLeftEnabled.bmp
+D:\MyDocuments\Visual Studio 2005\Projects\WinAppDemo_207\WinFormsUI\obj\Release\CS114.WinFormsUI.Resources.DocumentWindow.ScrollRightDisabled.bmp
+D:\MyDocuments\Visual Studio 2005\Projects\WinAppDemo_207\WinFormsUI\obj\Release\CS114.WinFormsUI.Resources.DocumentWindow.ScrollRightEnabled.bmp
+D:\MyDocuments\Visual Studio 2005\Projects\WinAppDemo_207\WinFormsUI\obj\Release\CS114.WinFormsUI.Strings.resources
+D:\MyDocuments\Visual Studio 2005\Projects\WinAppDemo_207\WinFormsUI\obj\Release\CS114.WinFormsUI.Strings.zh-CN.resources
+D:\MyDocuments\Visual Studio 2005\Projects\WinAppDemo_207\WinFormsUI\obj\Release\CS114.WinFormsUI.Content.resources
+D:\MyDocuments\Visual Studio 2005\Projects\WinAppDemo_207\WinFormsUI\obj\Release\CS114.WinFormsUI.DockManager.resources
+D:\MyDocuments\Visual Studio 2005\Projects\WinAppDemo_207\WinFormsUI\obj\Release\CS114.WinFormsUI.TabWindow.resources
+D:\MyDocuments\Visual Studio 2005\Projects\WinAppDemo_207\WinFormsUI\obj\Release\WinFormsUI.csproj.GenerateResource.Cache
+D:\MyDocuments\Visual Studio 2005\Projects\WinAppDemo_207\WinFormsUI\obj\Release\zh-CN\CS114.WinFormsUI.resources.dll
+D:\MyDocuments\Visual Studio 2005\Projects\WinAppDemo_207\WinFormsUI\obj\Release\CS114.WinFormsUI.dll
+D:\MyDocuments\Visual Studio 2005\Projects\WinAppDemo_207\WinFormsUI\bin\Debug\CS114.WinFormsUI.dll
+D:\MyDocuments\Visual Studio 2005\Projects\WinAppDemo_207\WinFormsUI\bin\Debug\CS114.WinFormsUI.pdb
+D:\MyDocuments\Visual Studio 2005\Projects\WinAppDemo_207\WinFormsUI\bin\Debug\zh-CN\CS114.WinFormsUI.resources.dll
+D:\MyDocuments\Visual Studio 2005\Projects\WinAppDemo_207\WinFormsUI\obj\Debug\ResolveAssemblyReference.cache
+D:\MyDocuments\Visual Studio 2005\Projects\WinAppDemo_207\WinFormsUI\obj\Debug\CS114.WinFormsUI.Resources.DockWindow.AutoHideNo.bmp
+D:\MyDocuments\Visual Studio 2005\Projects\WinAppDemo_207\WinFormsUI\obj\Debug\CS114.WinFormsUI.Resources.DockWindow.AutoHideYes.bmp
+D:\MyDocuments\Visual Studio 2005\Projects\WinAppDemo_207\WinFormsUI\obj\Debug\CS114.WinFormsUI.Resources.DockWindow.CloseDisabled.bmp
+D:\MyDocuments\Visual Studio 2005\Projects\WinAppDemo_207\WinFormsUI\obj\Debug\CS114.WinFormsUI.Resources.DockWindow.CloseEnabled.bmp
+D:\MyDocuments\Visual Studio 2005\Projects\WinAppDemo_207\WinFormsUI\obj\Debug\CS114.WinFormsUI.Resources.DocumentWindow.CloseDisabled.bmp
+D:\MyDocuments\Visual Studio 2005\Projects\WinAppDemo_207\WinFormsUI\obj\Debug\CS114.WinFormsUI.Resources.DocumentWindow.CloseEnabled.bmp
+D:\MyDocuments\Visual Studio 2005\Projects\WinAppDemo_207\WinFormsUI\obj\Debug\CS114.WinFormsUI.Resources.DocumentWindow.ScrollLeftDisabled.bmp
+D:\MyDocuments\Visual Studio 2005\Projects\WinAppDemo_207\WinFormsUI\obj\Debug\CS114.WinFormsUI.Resources.DocumentWindow.ScrollLeftEnabled.bmp
+D:\MyDocuments\Visual Studio 2005\Projects\WinAppDemo_207\WinFormsUI\obj\Debug\CS114.WinFormsUI.Resources.DocumentWindow.ScrollRightDisabled.bmp
+D:\MyDocuments\Visual Studio 2005\Projects\WinAppDemo_207\WinFormsUI\obj\Debug\CS114.WinFormsUI.Resources.DocumentWindow.ScrollRightEnabled.bmp
+D:\MyDocuments\Visual Studio 2005\Projects\WinAppDemo_207\WinFormsUI\obj\Debug\CS114.WinFormsUI.Strings.resources
+D:\MyDocuments\Visual Studio 2005\Projects\WinAppDemo_207\WinFormsUI\obj\Debug\CS114.WinFormsUI.Strings.zh-CN.resources
+D:\MyDocuments\Visual Studio 2005\Projects\WinAppDemo_207\WinFormsUI\obj\Debug\CS114.WinFormsUI.Content.resources
+D:\MyDocuments\Visual Studio 2005\Projects\WinAppDemo_207\WinFormsUI\obj\Debug\CS114.WinFormsUI.DockManager.resources
+D:\MyDocuments\Visual Studio 2005\Projects\WinAppDemo_207\WinFormsUI\obj\Debug\CS114.WinFormsUI.TabWindow.resources
+D:\MyDocuments\Visual Studio 2005\Projects\WinAppDemo_207\WinFormsUI\obj\Debug\WinFormsUI.csproj.GenerateResource.Cache
+D:\MyDocuments\Visual Studio 2005\Projects\WinAppDemo_207\WinFormsUI\obj\Debug\zh-CN\CS114.WinFormsUI.resources.dll
+D:\MyDocuments\Visual Studio 2005\Projects\WinAppDemo_207\WinFormsUI\obj\Debug\CS114.WinFormsUI.dll
+D:\MyDocuments\Visual Studio 2005\Projects\WinAppDemo_207\WinFormsUI\obj\Debug\CS114.WinFormsUI.pdb
+D:\My Documents\Visual Studio 2005\Projects\WinAppDemo_CIT\WinFormsUI\bin\Release\CS114.WinFormsUI.dll
+D:\My Documents\Visual Studio 2005\Projects\WinAppDemo_CIT\WinFormsUI\bin\Release\zh-CN\CS114.WinFormsUI.resources.dll
+D:\My Documents\Visual Studio 2005\Projects\WinAppDemo_CIT\WinFormsUI\obj\Release\ResolveAssemblyReference.cache
+D:\My Documents\Visual Studio 2005\Projects\WinAppDemo_CIT\WinFormsUI\obj\Release\CS114.WinFormsUI.Resources.DockWindow.AutoHideNo.bmp
+D:\My Documents\Visual Studio 2005\Projects\WinAppDemo_CIT\WinFormsUI\obj\Release\CS114.WinFormsUI.Resources.DockWindow.AutoHideYes.bmp
+D:\My Documents\Visual Studio 2005\Projects\WinAppDemo_CIT\WinFormsUI\obj\Release\CS114.WinFormsUI.Resources.DockWindow.CloseDisabled.bmp
+D:\My Documents\Visual Studio 2005\Projects\WinAppDemo_CIT\WinFormsUI\obj\Release\CS114.WinFormsUI.Resources.DockWindow.CloseEnabled.bmp
+D:\My Documents\Visual Studio 2005\Projects\WinAppDemo_CIT\WinFormsUI\obj\Release\CS114.WinFormsUI.Resources.DocumentWindow.CloseDisabled.bmp
+D:\My Documents\Visual Studio 2005\Projects\WinAppDemo_CIT\WinFormsUI\obj\Release\CS114.WinFormsUI.Resources.DocumentWindow.CloseEnabled.bmp
+D:\My Documents\Visual Studio 2005\Projects\WinAppDemo_CIT\WinFormsUI\obj\Release\CS114.WinFormsUI.Resources.DocumentWindow.ScrollLeftDisabled.bmp
+D:\My Documents\Visual Studio 2005\Projects\WinAppDemo_CIT\WinFormsUI\obj\Release\CS114.WinFormsUI.Resources.DocumentWindow.ScrollLeftEnabled.bmp
+D:\My Documents\Visual Studio 2005\Projects\WinAppDemo_CIT\WinFormsUI\obj\Release\CS114.WinFormsUI.Resources.DocumentWindow.ScrollRightDisabled.bmp
+D:\My Documents\Visual Studio 2005\Projects\WinAppDemo_CIT\WinFormsUI\obj\Release\CS114.WinFormsUI.Resources.DocumentWindow.ScrollRightEnabled.bmp
+D:\My Documents\Visual Studio 2005\Projects\WinAppDemo_CIT\WinFormsUI\obj\Release\CS114.WinFormsUI.Strings.resources
+D:\My Documents\Visual Studio 2005\Projects\WinAppDemo_CIT\WinFormsUI\obj\Release\CS114.WinFormsUI.Strings.zh-CN.resources
+D:\My Documents\Visual Studio 2005\Projects\WinAppDemo_CIT\WinFormsUI\obj\Release\CS114.WinFormsUI.Content.resources
+D:\My Documents\Visual Studio 2005\Projects\WinAppDemo_CIT\WinFormsUI\obj\Release\CS114.WinFormsUI.DockManager.resources
+D:\My Documents\Visual Studio 2005\Projects\WinAppDemo_CIT\WinFormsUI\obj\Release\CS114.WinFormsUI.TabWindow.resources
+D:\My Documents\Visual Studio 2005\Projects\WinAppDemo_CIT\WinFormsUI\obj\Release\WinFormsUI.csproj.GenerateResource.Cache
+D:\My Documents\Visual Studio 2005\Projects\WinAppDemo_CIT\WinFormsUI\obj\Release\zh-CN\CS114.WinFormsUI.resources.dll
+D:\My Documents\Visual Studio 2005\Projects\WinAppDemo_CIT\WinFormsUI\obj\Release\CS114.WinFormsUI.dll
+D:\My Documents\Visual Studio 2005\Projects\WinAppDemo_CIT\WinFormsUI\bin\Debug\CS114.WinFormsUI.dll
+D:\My Documents\Visual Studio 2005\Projects\WinAppDemo_CIT\WinFormsUI\bin\Debug\CS114.WinFormsUI.pdb
+D:\My Documents\Visual Studio 2005\Projects\WinAppDemo_CIT\WinFormsUI\bin\Debug\zh-CN\CS114.WinFormsUI.resources.dll
+D:\My Documents\Visual Studio 2005\Projects\WinAppDemo_CIT\WinFormsUI\obj\Debug\ResolveAssemblyReference.cache
+D:\My Documents\Visual Studio 2005\Projects\WinAppDemo_CIT\WinFormsUI\obj\Debug\CS114.WinFormsUI.Resources.DockWindow.AutoHideNo.bmp
+D:\My Documents\Visual Studio 2005\Projects\WinAppDemo_CIT\WinFormsUI\obj\Debug\CS114.WinFormsUI.Resources.DockWindow.AutoHideYes.bmp
+D:\My Documents\Visual Studio 2005\Projects\WinAppDemo_CIT\WinFormsUI\obj\Debug\CS114.WinFormsUI.Resources.DockWindow.CloseDisabled.bmp
+D:\My Documents\Visual Studio 2005\Projects\WinAppDemo_CIT\WinFormsUI\obj\Debug\CS114.WinFormsUI.Resources.DockWindow.CloseEnabled.bmp
+D:\My Documents\Visual Studio 2005\Projects\WinAppDemo_CIT\WinFormsUI\obj\Debug\CS114.WinFormsUI.Resources.DocumentWindow.CloseDisabled.bmp
+D:\My Documents\Visual Studio 2005\Projects\WinAppDemo_CIT\WinFormsUI\obj\Debug\CS114.WinFormsUI.Resources.DocumentWindow.CloseEnabled.bmp
+D:\My Documents\Visual Studio 2005\Projects\WinAppDemo_CIT\WinFormsUI\obj\Debug\CS114.WinFormsUI.Resources.DocumentWindow.ScrollLeftDisabled.bmp
+D:\My Documents\Visual Studio 2005\Projects\WinAppDemo_CIT\WinFormsUI\obj\Debug\CS114.WinFormsUI.Resources.DocumentWindow.ScrollLeftEnabled.bmp
+D:\My Documents\Visual Studio 2005\Projects\WinAppDemo_CIT\WinFormsUI\obj\Debug\CS114.WinFormsUI.Resources.DocumentWindow.ScrollRightDisabled.bmp
+D:\My Documents\Visual Studio 2005\Projects\WinAppDemo_CIT\WinFormsUI\obj\Debug\CS114.WinFormsUI.Resources.DocumentWindow.ScrollRightEnabled.bmp
+D:\My Documents\Visual Studio 2005\Projects\WinAppDemo_CIT\WinFormsUI\obj\Debug\CS114.WinFormsUI.Strings.resources
+D:\My Documents\Visual Studio 2005\Projects\WinAppDemo_CIT\WinFormsUI\obj\Debug\CS114.WinFormsUI.Strings.zh-CN.resources
+D:\My Documents\Visual Studio 2005\Projects\WinAppDemo_CIT\WinFormsUI\obj\Debug\CS114.WinFormsUI.Content.resources
+D:\My Documents\Visual Studio 2005\Projects\WinAppDemo_CIT\WinFormsUI\obj\Debug\CS114.WinFormsUI.DockManager.resources
+D:\My Documents\Visual Studio 2005\Projects\WinAppDemo_CIT\WinFormsUI\obj\Debug\CS114.WinFormsUI.TabWindow.resources
+D:\My Documents\Visual Studio 2005\Projects\WinAppDemo_CIT\WinFormsUI\obj\Debug\WinFormsUI.csproj.GenerateResource.Cache
+D:\My Documents\Visual Studio 2005\Projects\WinAppDemo_CIT\WinFormsUI\obj\Debug\zh-CN\CS114.WinFormsUI.resources.dll
+D:\My Documents\Visual Studio 2005\Projects\WinAppDemo_CIT\WinFormsUI\obj\Debug\CS114.WinFormsUI.dll
+D:\My Documents\Visual Studio 2005\Projects\WinAppDemo_CIT\WinFormsUI\obj\Debug\CS114.WinFormsUI.pdb
+D:\MyDocuments\Visual Studio 2005\Projects\WinAppDemo_CIT\WinFormsUI\bin\Release\CS114.WinFormsUI.dll
+D:\MyDocuments\Visual Studio 2005\Projects\WinAppDemo_CIT\WinFormsUI\bin\Release\zh-CN\CS114.WinFormsUI.resources.dll
+D:\MyDocuments\Visual Studio 2005\Projects\WinAppDemo_CIT\WinFormsUI\obj\Release\ResolveAssemblyReference.cache
+D:\MyDocuments\Visual Studio 2005\Projects\WinAppDemo_CIT\WinFormsUI\obj\Release\CS114.WinFormsUI.Resources.DockWindow.AutoHideNo.bmp
+D:\MyDocuments\Visual Studio 2005\Projects\WinAppDemo_CIT\WinFormsUI\obj\Release\CS114.WinFormsUI.Resources.DockWindow.AutoHideYes.bmp
+D:\MyDocuments\Visual Studio 2005\Projects\WinAppDemo_CIT\WinFormsUI\obj\Release\CS114.WinFormsUI.Resources.DockWindow.CloseDisabled.bmp
+D:\MyDocuments\Visual Studio 2005\Projects\WinAppDemo_CIT\WinFormsUI\obj\Release\CS114.WinFormsUI.Resources.DockWindow.CloseEnabled.bmp
+D:\MyDocuments\Visual Studio 2005\Projects\WinAppDemo_CIT\WinFormsUI\obj\Release\CS114.WinFormsUI.Resources.DocumentWindow.CloseDisabled.bmp
+D:\MyDocuments\Visual Studio 2005\Projects\WinAppDemo_CIT\WinFormsUI\obj\Release\CS114.WinFormsUI.Resources.DocumentWindow.CloseEnabled.bmp
+D:\MyDocuments\Visual Studio 2005\Projects\WinAppDemo_CIT\WinFormsUI\obj\Release\CS114.WinFormsUI.Resources.DocumentWindow.ScrollLeftDisabled.bmp
+D:\MyDocuments\Visual Studio 2005\Projects\WinAppDemo_CIT\WinFormsUI\obj\Release\CS114.WinFormsUI.Resources.DocumentWindow.ScrollLeftEnabled.bmp
+D:\MyDocuments\Visual Studio 2005\Projects\WinAppDemo_CIT\WinFormsUI\obj\Release\CS114.WinFormsUI.Resources.DocumentWindow.ScrollRightDisabled.bmp
+D:\MyDocuments\Visual Studio 2005\Projects\WinAppDemo_CIT\WinFormsUI\obj\Release\CS114.WinFormsUI.Resources.DocumentWindow.ScrollRightEnabled.bmp
+D:\MyDocuments\Visual Studio 2005\Projects\WinAppDemo_CIT\WinFormsUI\obj\Release\CS114.WinFormsUI.Strings.resources
+D:\MyDocuments\Visual Studio 2005\Projects\WinAppDemo_CIT\WinFormsUI\obj\Release\CS114.WinFormsUI.Strings.zh-CN.resources
+D:\MyDocuments\Visual Studio 2005\Projects\WinAppDemo_CIT\WinFormsUI\obj\Release\CS114.WinFormsUI.Content.resources
+D:\MyDocuments\Visual Studio 2005\Projects\WinAppDemo_CIT\WinFormsUI\obj\Release\CS114.WinFormsUI.DockManager.resources
+D:\MyDocuments\Visual Studio 2005\Projects\WinAppDemo_CIT\WinFormsUI\obj\Release\CS114.WinFormsUI.TabWindow.resources
+D:\MyDocuments\Visual Studio 2005\Projects\WinAppDemo_CIT\WinFormsUI\obj\Release\WinFormsUI.csproj.GenerateResource.Cache
+D:\MyDocuments\Visual Studio 2005\Projects\WinAppDemo_CIT\WinFormsUI\obj\Release\zh-CN\CS114.WinFormsUI.resources.dll
+D:\MyDocuments\Visual Studio 2005\Projects\WinAppDemo_CIT\WinFormsUI\obj\Release\CS114.WinFormsUI.dll
+D:\MyDocuments\Visual Studio 2005\Projects\WinAppDemo_CIT\WinFormsUI\bin\Debug\CS114.WinFormsUI.dll
+D:\MyDocuments\Visual Studio 2005\Projects\WinAppDemo_CIT\WinFormsUI\bin\Debug\CS114.WinFormsUI.pdb
+D:\MyDocuments\Visual Studio 2005\Projects\WinAppDemo_CIT\WinFormsUI\bin\Debug\zh-CN\CS114.WinFormsUI.resources.dll
+D:\MyDocuments\Visual Studio 2005\Projects\WinAppDemo_CIT\WinFormsUI\obj\Debug\ResolveAssemblyReference.cache
+D:\MyDocuments\Visual Studio 2005\Projects\WinAppDemo_CIT\WinFormsUI\obj\Debug\CS114.WinFormsUI.Resources.DockWindow.AutoHideNo.bmp
+D:\MyDocuments\Visual Studio 2005\Projects\WinAppDemo_CIT\WinFormsUI\obj\Debug\CS114.WinFormsUI.Resources.DockWindow.AutoHideYes.bmp
+D:\MyDocuments\Visual Studio 2005\Projects\WinAppDemo_CIT\WinFormsUI\obj\Debug\CS114.WinFormsUI.Resources.DockWindow.CloseDisabled.bmp
+D:\MyDocuments\Visual Studio 2005\Projects\WinAppDemo_CIT\WinFormsUI\obj\Debug\CS114.WinFormsUI.Resources.DockWindow.CloseEnabled.bmp
+D:\MyDocuments\Visual Studio 2005\Projects\WinAppDemo_CIT\WinFormsUI\obj\Debug\CS114.WinFormsUI.Resources.DocumentWindow.CloseDisabled.bmp
+D:\MyDocuments\Visual Studio 2005\Projects\WinAppDemo_CIT\WinFormsUI\obj\Debug\CS114.WinFormsUI.Resources.DocumentWindow.CloseEnabled.bmp
+D:\MyDocuments\Visual Studio 2005\Projects\WinAppDemo_CIT\WinFormsUI\obj\Debug\CS114.WinFormsUI.Resources.DocumentWindow.ScrollLeftDisabled.bmp
+D:\MyDocuments\Visual Studio 2005\Projects\WinAppDemo_CIT\WinFormsUI\obj\Debug\CS114.WinFormsUI.Resources.DocumentWindow.ScrollLeftEnabled.bmp
+D:\MyDocuments\Visual Studio 2005\Projects\WinAppDemo_CIT\WinFormsUI\obj\Debug\CS114.WinFormsUI.Resources.DocumentWindow.ScrollRightDisabled.bmp
+D:\MyDocuments\Visual Studio 2005\Projects\WinAppDemo_CIT\WinFormsUI\obj\Debug\CS114.WinFormsUI.Resources.DocumentWindow.ScrollRightEnabled.bmp
+D:\MyDocuments\Visual Studio 2005\Projects\WinAppDemo_CIT\WinFormsUI\obj\Debug\CS114.WinFormsUI.Strings.resources
+D:\MyDocuments\Visual Studio 2005\Projects\WinAppDemo_CIT\WinFormsUI\obj\Debug\CS114.WinFormsUI.Strings.zh-CN.resources
+D:\MyDocuments\Visual Studio 2005\Projects\WinAppDemo_CIT\WinFormsUI\obj\Debug\CS114.WinFormsUI.Content.resources
+D:\MyDocuments\Visual Studio 2005\Projects\WinAppDemo_CIT\WinFormsUI\obj\Debug\CS114.WinFormsUI.DockManager.resources
+D:\MyDocuments\Visual Studio 2005\Projects\WinAppDemo_CIT\WinFormsUI\obj\Debug\CS114.WinFormsUI.TabWindow.resources
+D:\MyDocuments\Visual Studio 2005\Projects\WinAppDemo_CIT\WinFormsUI\obj\Debug\WinFormsUI.csproj.GenerateResource.Cache
+D:\MyDocuments\Visual Studio 2005\Projects\WinAppDemo_CIT\WinFormsUI\obj\Debug\zh-CN\CS114.WinFormsUI.resources.dll
+D:\MyDocuments\Visual Studio 2005\Projects\WinAppDemo_CIT\WinFormsUI\obj\Debug\CS114.WinFormsUI.dll
+D:\MyDocuments\Visual Studio 2005\Projects\WinAppDemo_CIT\WinFormsUI\obj\Debug\CS114.WinFormsUI.pdb
+D:\My Documents\Visual Studio 2005\Projects\WinAppDemo_CIT_BYD\WinFormsUI\bin\Debug\CS114.WinFormsUI.dll
+D:\My Documents\Visual Studio 2005\Projects\WinAppDemo_CIT_BYD\WinFormsUI\bin\Debug\CS114.WinFormsUI.pdb
+D:\My Documents\Visual Studio 2005\Projects\WinAppDemo_CIT_BYD\WinFormsUI\bin\Debug\zh-CN\CS114.WinFormsUI.resources.dll
+D:\My Documents\Visual Studio 2005\Projects\WinAppDemo_CIT_BYD\WinFormsUI\obj\Debug\ResolveAssemblyReference.cache
+D:\My Documents\Visual Studio 2005\Projects\WinAppDemo_CIT_BYD\WinFormsUI\obj\Debug\CS114.WinFormsUI.Resources.DockWindow.AutoHideNo.bmp
+D:\My Documents\Visual Studio 2005\Projects\WinAppDemo_CIT_BYD\WinFormsUI\obj\Debug\CS114.WinFormsUI.Resources.DockWindow.AutoHideYes.bmp
+D:\My Documents\Visual Studio 2005\Projects\WinAppDemo_CIT_BYD\WinFormsUI\obj\Debug\CS114.WinFormsUI.Resources.DockWindow.CloseDisabled.bmp
+D:\My Documents\Visual Studio 2005\Projects\WinAppDemo_CIT_BYD\WinFormsUI\obj\Debug\CS114.WinFormsUI.Resources.DockWindow.CloseEnabled.bmp
+D:\My Documents\Visual Studio 2005\Projects\WinAppDemo_CIT_BYD\WinFormsUI\obj\Debug\CS114.WinFormsUI.Resources.DocumentWindow.CloseDisabled.bmp
+D:\My Documents\Visual Studio 2005\Projects\WinAppDemo_CIT_BYD\WinFormsUI\obj\Debug\CS114.WinFormsUI.Resources.DocumentWindow.CloseEnabled.bmp
+D:\My Documents\Visual Studio 2005\Projects\WinAppDemo_CIT_BYD\WinFormsUI\obj\Debug\CS114.WinFormsUI.Resources.DocumentWindow.ScrollLeftDisabled.bmp
+D:\My Documents\Visual Studio 2005\Projects\WinAppDemo_CIT_BYD\WinFormsUI\obj\Debug\CS114.WinFormsUI.Resources.DocumentWindow.ScrollLeftEnabled.bmp
+D:\My Documents\Visual Studio 2005\Projects\WinAppDemo_CIT_BYD\WinFormsUI\obj\Debug\CS114.WinFormsUI.Resources.DocumentWindow.ScrollRightDisabled.bmp
+D:\My Documents\Visual Studio 2005\Projects\WinAppDemo_CIT_BYD\WinFormsUI\obj\Debug\CS114.WinFormsUI.Resources.DocumentWindow.ScrollRightEnabled.bmp
+D:\My Documents\Visual Studio 2005\Projects\WinAppDemo_CIT_BYD\WinFormsUI\obj\Debug\CS114.WinFormsUI.Strings.resources
+D:\My Documents\Visual Studio 2005\Projects\WinAppDemo_CIT_BYD\WinFormsUI\obj\Debug\CS114.WinFormsUI.Strings.zh-CN.resources
+D:\My Documents\Visual Studio 2005\Projects\WinAppDemo_CIT_BYD\WinFormsUI\obj\Debug\CS114.WinFormsUI.Content.resources
+D:\My Documents\Visual Studio 2005\Projects\WinAppDemo_CIT_BYD\WinFormsUI\obj\Debug\CS114.WinFormsUI.DockManager.resources
+D:\My Documents\Visual Studio 2005\Projects\WinAppDemo_CIT_BYD\WinFormsUI\obj\Debug\CS114.WinFormsUI.TabWindow.resources
+D:\My Documents\Visual Studio 2005\Projects\WinAppDemo_CIT_BYD\WinFormsUI\obj\Debug\WinFormsUI.csproj.GenerateResource.Cache
+D:\My Documents\Visual Studio 2005\Projects\WinAppDemo_CIT_BYD\WinFormsUI\obj\Debug\zh-CN\CS114.WinFormsUI.resources.dll
+D:\My Documents\Visual Studio 2005\Projects\WinAppDemo_CIT_BYD\WinFormsUI\obj\Debug\CS114.WinFormsUI.dll
+D:\My Documents\Visual Studio 2005\Projects\WinAppDemo_CIT_BYD\WinFormsUI\obj\Debug\CS114.WinFormsUI.pdb
+D:\My Documents\Visual Studio 2005\Projects\WinAppDemo_CIT_BYD\WinFormsUI\bin\Release\CS114.WinFormsUI.dll
+D:\My Documents\Visual Studio 2005\Projects\WinAppDemo_CIT_BYD\WinFormsUI\bin\Release\zh-CN\CS114.WinFormsUI.resources.dll
+D:\My Documents\Visual Studio 2005\Projects\WinAppDemo_CIT_BYD\WinFormsUI\obj\Release\ResolveAssemblyReference.cache
+D:\My Documents\Visual Studio 2005\Projects\WinAppDemo_CIT_BYD\WinFormsUI\obj\Release\CS114.WinFormsUI.Resources.DockWindow.AutoHideNo.bmp
+D:\My Documents\Visual Studio 2005\Projects\WinAppDemo_CIT_BYD\WinFormsUI\obj\Release\CS114.WinFormsUI.Resources.DockWindow.AutoHideYes.bmp
+D:\My Documents\Visual Studio 2005\Projects\WinAppDemo_CIT_BYD\WinFormsUI\obj\Release\CS114.WinFormsUI.Resources.DockWindow.CloseDisabled.bmp
+D:\My Documents\Visual Studio 2005\Projects\WinAppDemo_CIT_BYD\WinFormsUI\obj\Release\CS114.WinFormsUI.Resources.DockWindow.CloseEnabled.bmp
+D:\My Documents\Visual Studio 2005\Projects\WinAppDemo_CIT_BYD\WinFormsUI\obj\Release\CS114.WinFormsUI.Resources.DocumentWindow.CloseDisabled.bmp
+D:\My Documents\Visual Studio 2005\Projects\WinAppDemo_CIT_BYD\WinFormsUI\obj\Release\CS114.WinFormsUI.Resources.DocumentWindow.CloseEnabled.bmp
+D:\My Documents\Visual Studio 2005\Projects\WinAppDemo_CIT_BYD\WinFormsUI\obj\Release\CS114.WinFormsUI.Resources.DocumentWindow.ScrollLeftDisabled.bmp
+D:\My Documents\Visual Studio 2005\Projects\WinAppDemo_CIT_BYD\WinFormsUI\obj\Release\CS114.WinFormsUI.Resources.DocumentWindow.ScrollLeftEnabled.bmp
+D:\My Documents\Visual Studio 2005\Projects\WinAppDemo_CIT_BYD\WinFormsUI\obj\Release\CS114.WinFormsUI.Resources.DocumentWindow.ScrollRightDisabled.bmp
+D:\My Documents\Visual Studio 2005\Projects\WinAppDemo_CIT_BYD\WinFormsUI\obj\Release\CS114.WinFormsUI.Resources.DocumentWindow.ScrollRightEnabled.bmp
+D:\My Documents\Visual Studio 2005\Projects\WinAppDemo_CIT_BYD\WinFormsUI\obj\Release\CS114.WinFormsUI.Strings.resources
+D:\My Documents\Visual Studio 2005\Projects\WinAppDemo_CIT_BYD\WinFormsUI\obj\Release\CS114.WinFormsUI.Strings.zh-CN.resources
+D:\My Documents\Visual Studio 2005\Projects\WinAppDemo_CIT_BYD\WinFormsUI\obj\Release\CS114.WinFormsUI.Content.resources
+D:\My Documents\Visual Studio 2005\Projects\WinAppDemo_CIT_BYD\WinFormsUI\obj\Release\CS114.WinFormsUI.DockManager.resources
+D:\My Documents\Visual Studio 2005\Projects\WinAppDemo_CIT_BYD\WinFormsUI\obj\Release\CS114.WinFormsUI.TabWindow.resources
+D:\My Documents\Visual Studio 2005\Projects\WinAppDemo_CIT_BYD\WinFormsUI\obj\Release\WinFormsUI.csproj.GenerateResource.Cache
+D:\My Documents\Visual Studio 2005\Projects\WinAppDemo_CIT_BYD\WinFormsUI\obj\Release\zh-CN\CS114.WinFormsUI.resources.dll
+D:\My Documents\Visual Studio 2005\Projects\WinAppDemo_CIT_BYD\WinFormsUI\obj\Release\CS114.WinFormsUI.dll
+D:\MyDocuments\Visual Studio 2005\Projects\WinAppDemo_CIT_BYD\WinFormsUI\bin\Debug\CS114.WinFormsUI.dll
+D:\MyDocuments\Visual Studio 2005\Projects\WinAppDemo_CIT_BYD\WinFormsUI\bin\Debug\CS114.WinFormsUI.pdb
+D:\MyDocuments\Visual Studio 2005\Projects\WinAppDemo_CIT_BYD\WinFormsUI\bin\Debug\zh-CN\CS114.WinFormsUI.resources.dll
+D:\MyDocuments\Visual Studio 2005\Projects\WinAppDemo_CIT_BYD\WinFormsUI\obj\Debug\ResolveAssemblyReference.cache
+D:\MyDocuments\Visual Studio 2005\Projects\WinAppDemo_CIT_BYD\WinFormsUI\obj\Debug\CS114.WinFormsUI.Resources.DockWindow.AutoHideNo.bmp
+D:\MyDocuments\Visual Studio 2005\Projects\WinAppDemo_CIT_BYD\WinFormsUI\obj\Debug\CS114.WinFormsUI.Resources.DockWindow.AutoHideYes.bmp
+D:\MyDocuments\Visual Studio 2005\Projects\WinAppDemo_CIT_BYD\WinFormsUI\obj\Debug\CS114.WinFormsUI.Resources.DockWindow.CloseDisabled.bmp
+D:\MyDocuments\Visual Studio 2005\Projects\WinAppDemo_CIT_BYD\WinFormsUI\obj\Debug\CS114.WinFormsUI.Resources.DockWindow.CloseEnabled.bmp
+D:\MyDocuments\Visual Studio 2005\Projects\WinAppDemo_CIT_BYD\WinFormsUI\obj\Debug\CS114.WinFormsUI.Resources.DocumentWindow.CloseDisabled.bmp
+D:\MyDocuments\Visual Studio 2005\Projects\WinAppDemo_CIT_BYD\WinFormsUI\obj\Debug\CS114.WinFormsUI.Resources.DocumentWindow.CloseEnabled.bmp
+D:\MyDocuments\Visual Studio 2005\Projects\WinAppDemo_CIT_BYD\WinFormsUI\obj\Debug\CS114.WinFormsUI.Resources.DocumentWindow.ScrollLeftDisabled.bmp
+D:\MyDocuments\Visual Studio 2005\Projects\WinAppDemo_CIT_BYD\WinFormsUI\obj\Debug\CS114.WinFormsUI.Resources.DocumentWindow.ScrollLeftEnabled.bmp
+D:\MyDocuments\Visual Studio 2005\Projects\WinAppDemo_CIT_BYD\WinFormsUI\obj\Debug\CS114.WinFormsUI.Resources.DocumentWindow.ScrollRightDisabled.bmp
+D:\MyDocuments\Visual Studio 2005\Projects\WinAppDemo_CIT_BYD\WinFormsUI\obj\Debug\CS114.WinFormsUI.Resources.DocumentWindow.ScrollRightEnabled.bmp
+D:\MyDocuments\Visual Studio 2005\Projects\WinAppDemo_CIT_BYD\WinFormsUI\obj\Debug\CS114.WinFormsUI.Strings.resources
+D:\MyDocuments\Visual Studio 2005\Projects\WinAppDemo_CIT_BYD\WinFormsUI\obj\Debug\CS114.WinFormsUI.Strings.zh-CN.resources
+D:\MyDocuments\Visual Studio 2005\Projects\WinAppDemo_CIT_BYD\WinFormsUI\obj\Debug\CS114.WinFormsUI.Content.resources
+D:\MyDocuments\Visual Studio 2005\Projects\WinAppDemo_CIT_BYD\WinFormsUI\obj\Debug\CS114.WinFormsUI.DockManager.resources
+D:\MyDocuments\Visual Studio 2005\Projects\WinAppDemo_CIT_BYD\WinFormsUI\obj\Debug\CS114.WinFormsUI.TabWindow.resources
+D:\MyDocuments\Visual Studio 2005\Projects\WinAppDemo_CIT_BYD\WinFormsUI\obj\Debug\WinFormsUI.csproj.GenerateResource.Cache
+D:\MyDocuments\Visual Studio 2005\Projects\WinAppDemo_CIT_BYD\WinFormsUI\obj\Debug\zh-CN\CS114.WinFormsUI.resources.dll
+D:\MyDocuments\Visual Studio 2005\Projects\WinAppDemo_CIT_BYD\WinFormsUI\obj\Debug\CS114.WinFormsUI.dll
+D:\MyDocuments\Visual Studio 2005\Projects\WinAppDemo_CIT_BYD\WinFormsUI\obj\Debug\CS114.WinFormsUI.pdb
+D:\MyDocuments\Visual Studio 2005\Projects\WinAppDemo_CIT_BYD\WinFormsUI\bin\Release\CS114.WinFormsUI.dll
+D:\MyDocuments\Visual Studio 2005\Projects\WinAppDemo_CIT_BYD\WinFormsUI\bin\Release\zh-CN\CS114.WinFormsUI.resources.dll
+D:\MyDocuments\Visual Studio 2005\Projects\WinAppDemo_CIT_BYD\WinFormsUI\obj\Release\ResolveAssemblyReference.cache
+D:\MyDocuments\Visual Studio 2005\Projects\WinAppDemo_CIT_BYD\WinFormsUI\obj\Release\CS114.WinFormsUI.Resources.DockWindow.AutoHideNo.bmp
+D:\MyDocuments\Visual Studio 2005\Projects\WinAppDemo_CIT_BYD\WinFormsUI\obj\Release\CS114.WinFormsUI.Resources.DockWindow.AutoHideYes.bmp
+D:\MyDocuments\Visual Studio 2005\Projects\WinAppDemo_CIT_BYD\WinFormsUI\obj\Release\CS114.WinFormsUI.Resources.DockWindow.CloseDisabled.bmp
+D:\MyDocuments\Visual Studio 2005\Projects\WinAppDemo_CIT_BYD\WinFormsUI\obj\Release\CS114.WinFormsUI.Resources.DockWindow.CloseEnabled.bmp
+D:\MyDocuments\Visual Studio 2005\Projects\WinAppDemo_CIT_BYD\WinFormsUI\obj\Release\CS114.WinFormsUI.Resources.DocumentWindow.CloseDisabled.bmp
+D:\MyDocuments\Visual Studio 2005\Projects\WinAppDemo_CIT_BYD\WinFormsUI\obj\Release\CS114.WinFormsUI.Resources.DocumentWindow.CloseEnabled.bmp
+D:\MyDocuments\Visual Studio 2005\Projects\WinAppDemo_CIT_BYD\WinFormsUI\obj\Release\CS114.WinFormsUI.Resources.DocumentWindow.ScrollLeftDisabled.bmp
+D:\MyDocuments\Visual Studio 2005\Projects\WinAppDemo_CIT_BYD\WinFormsUI\obj\Release\CS114.WinFormsUI.Resources.DocumentWindow.ScrollLeftEnabled.bmp
+D:\MyDocuments\Visual Studio 2005\Projects\WinAppDemo_CIT_BYD\WinFormsUI\obj\Release\CS114.WinFormsUI.Resources.DocumentWindow.ScrollRightDisabled.bmp
+D:\MyDocuments\Visual Studio 2005\Projects\WinAppDemo_CIT_BYD\WinFormsUI\obj\Release\CS114.WinFormsUI.Resources.DocumentWindow.ScrollRightEnabled.bmp
+D:\MyDocuments\Visual Studio 2005\Projects\WinAppDemo_CIT_BYD\WinFormsUI\obj\Release\CS114.WinFormsUI.Strings.resources
+D:\MyDocuments\Visual Studio 2005\Projects\WinAppDemo_CIT_BYD\WinFormsUI\obj\Release\CS114.WinFormsUI.Strings.zh-CN.resources
+D:\MyDocuments\Visual Studio 2005\Projects\WinAppDemo_CIT_BYD\WinFormsUI\obj\Release\CS114.WinFormsUI.Content.resources
+D:\MyDocuments\Visual Studio 2005\Projects\WinAppDemo_CIT_BYD\WinFormsUI\obj\Release\CS114.WinFormsUI.DockManager.resources
+D:\MyDocuments\Visual Studio 2005\Projects\WinAppDemo_CIT_BYD\WinFormsUI\obj\Release\CS114.WinFormsUI.TabWindow.resources
+D:\MyDocuments\Visual Studio 2005\Projects\WinAppDemo_CIT_BYD\WinFormsUI\obj\Release\WinFormsUI.csproj.GenerateResource.Cache
+D:\MyDocuments\Visual Studio 2005\Projects\WinAppDemo_CIT_BYD\WinFormsUI\obj\Release\zh-CN\CS114.WinFormsUI.resources.dll
+D:\MyDocuments\Visual Studio 2005\Projects\WinAppDemo_CIT_BYD\WinFormsUI\obj\Release\CS114.WinFormsUI.dll
+D:\My Documents\Visual Studio 2005\Projects\CS101\WinFormsUI\obj\Release\ResolveAssemblyReference.cache
+D:\My Documents\Visual Studio 2005\Projects\CS101\WinFormsUI\obj\Release\EMILAB.WinFormsUI.Content.resources
+D:\My Documents\Visual Studio 2005\Projects\CS101\WinFormsUI\obj\Release\EMILAB.WinFormsUI.DockManager.resources
+D:\My Documents\Visual Studio 2005\Projects\CS101\WinFormsUI\obj\Release\EMILAB.WinFormsUI.TabWindow.resources
+D:\My Documents\Visual Studio 2005\Projects\CS101\WinFormsUI\obj\Release\WinFormsUI.csproj.GenerateResource.Cache
+D:\My Documents\Visual Studio 2005\Projects\CS101\WinFormsUI\bin\Release\EMILAB.WinFormsUI.dll
+D:\My Documents\Visual Studio 2005\Projects\CS101\WinFormsUI\bin\Release\zh-CN\EMILAB.WinFormsUI.resources.dll
+D:\My Documents\Visual Studio 2005\Projects\CS101\WinFormsUI\obj\Release\EMILAB.WinFormsUI.Resources.DockWindow.AutoHideNo.bmp
+D:\My Documents\Visual Studio 2005\Projects\CS101\WinFormsUI\obj\Release\EMILAB.WinFormsUI.Resources.DockWindow.AutoHideYes.bmp
+D:\My Documents\Visual Studio 2005\Projects\CS101\WinFormsUI\obj\Release\EMILAB.WinFormsUI.Resources.DockWindow.CloseDisabled.bmp
+D:\My Documents\Visual Studio 2005\Projects\CS101\WinFormsUI\obj\Release\EMILAB.WinFormsUI.Resources.DockWindow.CloseEnabled.bmp
+D:\My Documents\Visual Studio 2005\Projects\CS101\WinFormsUI\obj\Release\EMILAB.WinFormsUI.Resources.DocumentWindow.CloseDisabled.bmp
+D:\My Documents\Visual Studio 2005\Projects\CS101\WinFormsUI\obj\Release\EMILAB.WinFormsUI.Resources.DocumentWindow.CloseEnabled.bmp
+D:\My Documents\Visual Studio 2005\Projects\CS101\WinFormsUI\obj\Release\EMILAB.WinFormsUI.Resources.DocumentWindow.ScrollLeftDisabled.bmp
+D:\My Documents\Visual Studio 2005\Projects\CS101\WinFormsUI\obj\Release\EMILAB.WinFormsUI.Resources.DocumentWindow.ScrollLeftEnabled.bmp
+D:\My Documents\Visual Studio 2005\Projects\CS101\WinFormsUI\obj\Release\EMILAB.WinFormsUI.Resources.DocumentWindow.ScrollRightDisabled.bmp
+D:\My Documents\Visual Studio 2005\Projects\CS101\WinFormsUI\obj\Release\EMILAB.WinFormsUI.Resources.DocumentWindow.ScrollRightEnabled.bmp
+D:\My Documents\Visual Studio 2005\Projects\CS101\WinFormsUI\obj\Release\EMILAB.WinFormsUI.Strings.resources
+D:\My Documents\Visual Studio 2005\Projects\CS101\WinFormsUI\obj\Release\EMILAB.WinFormsUI.Strings.zh-CN.resources
+D:\My Documents\Visual Studio 2005\Projects\CS101\WinFormsUI\obj\Release\zh-CN\EMILAB.WinFormsUI.resources.dll
+D:\My Documents\Visual Studio 2005\Projects\CS101\WinFormsUI\obj\Release\EMILAB.WinFormsUI.dll
+D:\My Documents\Visual Studio 2005\Projects\CS101\WinFormsUI\obj\Debug\ResolveAssemblyReference.cache
+D:\My Documents\Visual Studio 2005\Projects\CS101\WinFormsUI\obj\Debug\EMILAB.WinFormsUI.Resources.DockWindow.AutoHideNo.bmp
+D:\My Documents\Visual Studio 2005\Projects\CS101\WinFormsUI\obj\Debug\EMILAB.WinFormsUI.Resources.DockWindow.AutoHideYes.bmp
+D:\My Documents\Visual Studio 2005\Projects\CS101\WinFormsUI\obj\Debug\EMILAB.WinFormsUI.Resources.DockWindow.CloseDisabled.bmp
+D:\My Documents\Visual Studio 2005\Projects\CS101\WinFormsUI\obj\Debug\EMILAB.WinFormsUI.Resources.DockWindow.CloseEnabled.bmp
+D:\My Documents\Visual Studio 2005\Projects\CS101\WinFormsUI\obj\Debug\EMILAB.WinFormsUI.Resources.DocumentWindow.CloseDisabled.bmp
+D:\My Documents\Visual Studio 2005\Projects\CS101\WinFormsUI\obj\Debug\EMILAB.WinFormsUI.Resources.DocumentWindow.CloseEnabled.bmp
+D:\My Documents\Visual Studio 2005\Projects\CS101\WinFormsUI\obj\Debug\EMILAB.WinFormsUI.Resources.DocumentWindow.ScrollLeftDisabled.bmp
+D:\My Documents\Visual Studio 2005\Projects\CS101\WinFormsUI\obj\Debug\EMILAB.WinFormsUI.Resources.DocumentWindow.ScrollLeftEnabled.bmp
+D:\My Documents\Visual Studio 2005\Projects\CS101\WinFormsUI\obj\Debug\EMILAB.WinFormsUI.Resources.DocumentWindow.ScrollRightDisabled.bmp
+D:\My Documents\Visual Studio 2005\Projects\CS101\WinFormsUI\obj\Debug\EMILAB.WinFormsUI.Resources.DocumentWindow.ScrollRightEnabled.bmp
+D:\My Documents\Visual Studio 2005\Projects\CS101\WinFormsUI\obj\Debug\EMILAB.WinFormsUI.Strings.resources
+D:\My Documents\Visual Studio 2005\Projects\CS101\WinFormsUI\obj\Debug\EMILAB.WinFormsUI.Strings.zh-CN.resources
+D:\My Documents\Visual Studio 2005\Projects\CS101\WinFormsUI\obj\Debug\CS101.WinFormsUI.Content.resources
+D:\My Documents\Visual Studio 2005\Projects\CS101\WinFormsUI\obj\Debug\CS101.WinFormsUI.DockManager.resources
+D:\My Documents\Visual Studio 2005\Projects\CS101\WinFormsUI\obj\Debug\CS101.WinFormsUI.TabWindow.resources
+D:\My Documents\Visual Studio 2005\Projects\CS101\WinFormsUI\obj\Debug\WinFormsUI.csproj.GenerateResource.Cache
+D:\My Documents\Visual Studio 2005\Projects\CS101\WinFormsUI\bin\Debug\EMILAB.WinFormsUI.dll
+D:\My Documents\Visual Studio 2005\Projects\CS101\WinFormsUI\bin\Debug\EMILAB.WinFormsUI.pdb
+D:\My Documents\Visual Studio 2005\Projects\CS101\WinFormsUI\bin\Debug\zh-CN\EMILAB.WinFormsUI.resources.dll
+D:\My Documents\Visual Studio 2005\Projects\CS101\WinFormsUI\obj\Debug\zh-CN\EMILAB.WinFormsUI.resources.dll
+D:\My Documents\Visual Studio 2005\Projects\CS101\WinFormsUI\obj\Debug\EMILAB.WinFormsUI.dll
+D:\My Documents\Visual Studio 2005\Projects\CS101\WinFormsUI\obj\Debug\EMILAB.WinFormsUI.pdb
+D:\My Documents\Visual Studio 2005\Projects\EMILAB\WinFormsUI\obj\Debug\ResolveAssemblyReference.cache
+D:\My Documents\Visual Studio 2005\Projects\EMILAB\WinFormsUI\obj\Debug\EMILAB.WinFormsUI.Resources.DockWindow.AutoHideNo.bmp
+D:\My Documents\Visual Studio 2005\Projects\EMILAB\WinFormsUI\obj\Debug\EMILAB.WinFormsUI.Resources.DockWindow.AutoHideYes.bmp
+D:\My Documents\Visual Studio 2005\Projects\EMILAB\WinFormsUI\obj\Debug\EMILAB.WinFormsUI.Resources.DockWindow.CloseDisabled.bmp
+D:\My Documents\Visual Studio 2005\Projects\EMILAB\WinFormsUI\obj\Debug\EMILAB.WinFormsUI.Resources.DockWindow.CloseEnabled.bmp
+D:\My Documents\Visual Studio 2005\Projects\EMILAB\WinFormsUI\obj\Debug\EMILAB.WinFormsUI.Resources.DocumentWindow.CloseDisabled.bmp
+D:\My Documents\Visual Studio 2005\Projects\EMILAB\WinFormsUI\obj\Debug\EMILAB.WinFormsUI.Resources.DocumentWindow.CloseEnabled.bmp
+D:\My Documents\Visual Studio 2005\Projects\EMILAB\WinFormsUI\obj\Debug\EMILAB.WinFormsUI.Resources.DocumentWindow.ScrollLeftDisabled.bmp
+D:\My Documents\Visual Studio 2005\Projects\EMILAB\WinFormsUI\obj\Debug\EMILAB.WinFormsUI.Resources.DocumentWindow.ScrollLeftEnabled.bmp
+D:\My Documents\Visual Studio 2005\Projects\EMILAB\WinFormsUI\obj\Debug\EMILAB.WinFormsUI.Resources.DocumentWindow.ScrollRightDisabled.bmp
+D:\My Documents\Visual Studio 2005\Projects\EMILAB\WinFormsUI\obj\Debug\EMILAB.WinFormsUI.Resources.DocumentWindow.ScrollRightEnabled.bmp
+D:\My Documents\Visual Studio 2005\Projects\EMILAB\WinFormsUI\obj\Debug\EMILAB.WinFormsUI.Strings.resources
+D:\My Documents\Visual Studio 2005\Projects\EMILAB\WinFormsUI\obj\Debug\EMILAB.WinFormsUI.Strings.zh-CN.resources
+D:\My Documents\Visual Studio 2005\Projects\EMILAB\WinFormsUI\obj\Debug\EMILAB.WinFormsUI.Content.resources
+D:\My Documents\Visual Studio 2005\Projects\EMILAB\WinFormsUI\obj\Debug\EMILAB.WinFormsUI.DockManager.resources
+D:\My Documents\Visual Studio 2005\Projects\EMILAB\WinFormsUI\obj\Debug\EMILAB.WinFormsUI.TabWindow.resources
+D:\My Documents\Visual Studio 2005\Projects\EMILAB\WinFormsUI\obj\Debug\WinFormsUI.csproj.GenerateResource.Cache
+D:\My Documents\Visual Studio 2005\Projects\EMILAB\WinFormsUI\obj\Debug\EMILAB.WinFormsUI.dll
+D:\My Documents\Visual Studio 2005\Projects\EMILAB\WinFormsUI\obj\Debug\EMILAB.WinFormsUI.pdb
+D:\My Documents\Visual Studio 2005\Projects\EMILAB\WinFormsUI\bin\Debug\EMILAB.WinFormsUI.dll
+D:\My Documents\Visual Studio 2005\Projects\EMILAB\WinFormsUI\bin\Debug\EMILAB.WinFormsUI.pdb
+D:\My Documents\Visual Studio 2005\Projects\EMILAB\WinFormsUI\bin\Debug\zh-CN\EMILAB.WinFormsUI.resources.dll
+D:\My Documents\Visual Studio 2005\Projects\EMILAB\WinFormsUI\obj\Debug\zh-CN\EMILAB.WinFormsUI.resources.dll
+D:\My Documents\Visual Studio 2005\Projects\EMILAB\WinFormsUI\bin\Release\EMILAB.WinFormsUI.dll
+D:\My Documents\Visual Studio 2005\Projects\EMILAB\WinFormsUI\bin\Release\zh-CN\EMILAB.WinFormsUI.resources.dll
+D:\My Documents\Visual Studio 2005\Projects\EMILAB\WinFormsUI\obj\Release\ResolveAssemblyReference.cache
+D:\My Documents\Visual Studio 2005\Projects\EMILAB\WinFormsUI\obj\Release\EMILAB.WinFormsUI.Resources.DockWindow.AutoHideNo.bmp
+D:\My Documents\Visual Studio 2005\Projects\EMILAB\WinFormsUI\obj\Release\EMILAB.WinFormsUI.Resources.DockWindow.AutoHideYes.bmp
+D:\My Documents\Visual Studio 2005\Projects\EMILAB\WinFormsUI\obj\Release\EMILAB.WinFormsUI.Resources.DockWindow.CloseDisabled.bmp
+D:\My Documents\Visual Studio 2005\Projects\EMILAB\WinFormsUI\obj\Release\EMILAB.WinFormsUI.Resources.DockWindow.CloseEnabled.bmp
+D:\My Documents\Visual Studio 2005\Projects\EMILAB\WinFormsUI\obj\Release\EMILAB.WinFormsUI.Resources.DocumentWindow.CloseDisabled.bmp
+D:\My Documents\Visual Studio 2005\Projects\EMILAB\WinFormsUI\obj\Release\EMILAB.WinFormsUI.Resources.DocumentWindow.CloseEnabled.bmp
+D:\My Documents\Visual Studio 2005\Projects\EMILAB\WinFormsUI\obj\Release\EMILAB.WinFormsUI.Resources.DocumentWindow.ScrollLeftDisabled.bmp
+D:\My Documents\Visual Studio 2005\Projects\EMILAB\WinFormsUI\obj\Release\EMILAB.WinFormsUI.Resources.DocumentWindow.ScrollLeftEnabled.bmp
+D:\My Documents\Visual Studio 2005\Projects\EMILAB\WinFormsUI\obj\Release\EMILAB.WinFormsUI.Resources.DocumentWindow.ScrollRightDisabled.bmp
+D:\My Documents\Visual Studio 2005\Projects\EMILAB\WinFormsUI\obj\Release\EMILAB.WinFormsUI.Resources.DocumentWindow.ScrollRightEnabled.bmp
+D:\My Documents\Visual Studio 2005\Projects\EMILAB\WinFormsUI\obj\Release\EMILAB.WinFormsUI.Strings.resources
+D:\My Documents\Visual Studio 2005\Projects\EMILAB\WinFormsUI\obj\Release\EMILAB.WinFormsUI.Strings.zh-CN.resources
+D:\My Documents\Visual Studio 2005\Projects\EMILAB\WinFormsUI\obj\Release\EMILAB.WinFormsUI.Content.resources
+D:\My Documents\Visual Studio 2005\Projects\EMILAB\WinFormsUI\obj\Release\EMILAB.WinFormsUI.DockManager.resources
+D:\My Documents\Visual Studio 2005\Projects\EMILAB\WinFormsUI\obj\Release\EMILAB.WinFormsUI.TabWindow.resources
+D:\My Documents\Visual Studio 2005\Projects\EMILAB\WinFormsUI\obj\Release\WinFormsUI.csproj.GenerateResource.Cache
+D:\My Documents\Visual Studio 2005\Projects\EMILAB\WinFormsUI\obj\Release\zh-CN\EMILAB.WinFormsUI.resources.dll
+D:\My Documents\Visual Studio 2005\Projects\EMILAB\WinFormsUI\obj\Release\EMILAB.WinFormsUI.dll
+D:\My Documents\Visual Studio 2005\Projects\EMILAB-Auto\WinFormsUI\bin\Debug\EMILAB.WinFormsUI.dll
+D:\My Documents\Visual Studio 2005\Projects\EMILAB-Auto\WinFormsUI\bin\Debug\EMILAB.WinFormsUI.pdb
+D:\My Documents\Visual Studio 2005\Projects\EMILAB-Auto\WinFormsUI\bin\Debug\zh-CN\EMILAB.WinFormsUI.resources.dll
+D:\My Documents\Visual Studio 2005\Projects\EMILAB-Auto\WinFormsUI\obj\Debug\ResolveAssemblyReference.cache
+D:\My Documents\Visual Studio 2005\Projects\EMILAB-Auto\WinFormsUI\obj\Debug\EMILAB.WinFormsUI.Resources.DockWindow.AutoHideNo.bmp
+D:\My Documents\Visual Studio 2005\Projects\EMILAB-Auto\WinFormsUI\obj\Debug\EMILAB.WinFormsUI.Resources.DockWindow.AutoHideYes.bmp
+D:\My Documents\Visual Studio 2005\Projects\EMILAB-Auto\WinFormsUI\obj\Debug\EMILAB.WinFormsUI.Resources.DockWindow.CloseDisabled.bmp
+D:\My Documents\Visual Studio 2005\Projects\EMILAB-Auto\WinFormsUI\obj\Debug\EMILAB.WinFormsUI.Resources.DockWindow.CloseEnabled.bmp
+D:\My Documents\Visual Studio 2005\Projects\EMILAB-Auto\WinFormsUI\obj\Debug\EMILAB.WinFormsUI.Resources.DocumentWindow.CloseDisabled.bmp
+D:\My Documents\Visual Studio 2005\Projects\EMILAB-Auto\WinFormsUI\obj\Debug\EMILAB.WinFormsUI.Resources.DocumentWindow.CloseEnabled.bmp
+D:\My Documents\Visual Studio 2005\Projects\EMILAB-Auto\WinFormsUI\obj\Debug\EMILAB.WinFormsUI.Resources.DocumentWindow.ScrollLeftDisabled.bmp
+D:\My Documents\Visual Studio 2005\Projects\EMILAB-Auto\WinFormsUI\obj\Debug\EMILAB.WinFormsUI.Resources.DocumentWindow.ScrollLeftEnabled.bmp
+D:\My Documents\Visual Studio 2005\Projects\EMILAB-Auto\WinFormsUI\obj\Debug\EMILAB.WinFormsUI.Resources.DocumentWindow.ScrollRightDisabled.bmp
+D:\My Documents\Visual Studio 2005\Projects\EMILAB-Auto\WinFormsUI\obj\Debug\EMILAB.WinFormsUI.Resources.DocumentWindow.ScrollRightEnabled.bmp
+D:\My Documents\Visual Studio 2005\Projects\EMILAB-Auto\WinFormsUI\obj\Debug\EMILAB.WinFormsUI.Strings.resources
+D:\My Documents\Visual Studio 2005\Projects\EMILAB-Auto\WinFormsUI\obj\Debug\EMILAB.WinFormsUI.Strings.zh-CN.resources
+D:\My Documents\Visual Studio 2005\Projects\EMILAB-Auto\WinFormsUI\obj\Debug\EMILAB.WinFormsUI.Content.resources
+D:\My Documents\Visual Studio 2005\Projects\EMILAB-Auto\WinFormsUI\obj\Debug\EMILAB.WinFormsUI.DockManager.resources
+D:\My Documents\Visual Studio 2005\Projects\EMILAB-Auto\WinFormsUI\obj\Debug\EMILAB.WinFormsUI.TabWindow.resources
+D:\My Documents\Visual Studio 2005\Projects\EMILAB-Auto\WinFormsUI\obj\Debug\WinFormsUI.csproj.GenerateResource.Cache
+D:\My Documents\Visual Studio 2005\Projects\EMILAB-Auto\WinFormsUI\obj\Debug\zh-CN\EMILAB.WinFormsUI.resources.dll
+D:\My Documents\Visual Studio 2005\Projects\EMILAB-Auto\WinFormsUI\obj\Debug\EMILAB.WinFormsUI.dll
+D:\My Documents\Visual Studio 2005\Projects\EMILAB-Auto\WinFormsUI\obj\Debug\EMILAB.WinFormsUI.pdb
+D:\MyDocuments\Visual Studio 2005\Projects\EMILAB\WinFormsUI\bin\Release\EMILAB.WinFormsUI.dll
+D:\MyDocuments\Visual Studio 2005\Projects\EMILAB\WinFormsUI\bin\Release\zh-CN\EMILAB.WinFormsUI.resources.dll
+D:\MyDocuments\Visual Studio 2005\Projects\EMILAB\WinFormsUI\obj\Release\ResolveAssemblyReference.cache
+D:\MyDocuments\Visual Studio 2005\Projects\EMILAB\WinFormsUI\obj\Release\EMILAB.WinFormsUI.Resources.DockWindow.AutoHideNo.bmp
+D:\MyDocuments\Visual Studio 2005\Projects\EMILAB\WinFormsUI\obj\Release\EMILAB.WinFormsUI.Resources.DockWindow.AutoHideYes.bmp
+D:\MyDocuments\Visual Studio 2005\Projects\EMILAB\WinFormsUI\obj\Release\EMILAB.WinFormsUI.Resources.DockWindow.CloseDisabled.bmp
+D:\MyDocuments\Visual Studio 2005\Projects\EMILAB\WinFormsUI\obj\Release\EMILAB.WinFormsUI.Resources.DockWindow.CloseEnabled.bmp
+D:\MyDocuments\Visual Studio 2005\Projects\EMILAB\WinFormsUI\obj\Release\EMILAB.WinFormsUI.Resources.DocumentWindow.CloseDisabled.bmp
+D:\MyDocuments\Visual Studio 2005\Projects\EMILAB\WinFormsUI\obj\Release\EMILAB.WinFormsUI.Resources.DocumentWindow.CloseEnabled.bmp
+D:\MyDocuments\Visual Studio 2005\Projects\EMILAB\WinFormsUI\obj\Release\EMILAB.WinFormsUI.Resources.DocumentWindow.ScrollLeftDisabled.bmp
+D:\MyDocuments\Visual Studio 2005\Projects\EMILAB\WinFormsUI\obj\Release\EMILAB.WinFormsUI.Resources.DocumentWindow.ScrollLeftEnabled.bmp
+D:\MyDocuments\Visual Studio 2005\Projects\EMILAB\WinFormsUI\obj\Release\EMILAB.WinFormsUI.Resources.DocumentWindow.ScrollRightDisabled.bmp
+D:\MyDocuments\Visual Studio 2005\Projects\EMILAB\WinFormsUI\obj\Release\EMILAB.WinFormsUI.Resources.DocumentWindow.ScrollRightEnabled.bmp
+D:\MyDocuments\Visual Studio 2005\Projects\EMILAB\WinFormsUI\obj\Release\EMILAB.WinFormsUI.Strings.resources
+D:\MyDocuments\Visual Studio 2005\Projects\EMILAB\WinFormsUI\obj\Release\EMILAB.WinFormsUI.Strings.zh-CN.resources
+D:\MyDocuments\Visual Studio 2005\Projects\EMILAB\WinFormsUI\obj\Release\EMILAB.WinFormsUI.Content.resources
+D:\MyDocuments\Visual Studio 2005\Projects\EMILAB\WinFormsUI\obj\Release\EMILAB.WinFormsUI.DockManager.resources
+D:\MyDocuments\Visual Studio 2005\Projects\EMILAB\WinFormsUI\obj\Release\EMILAB.WinFormsUI.TabWindow.resources
+D:\MyDocuments\Visual Studio 2005\Projects\EMILAB\WinFormsUI\obj\Release\WinFormsUI.csproj.GenerateResource.Cache
+D:\MyDocuments\Visual Studio 2005\Projects\EMILAB\WinFormsUI\obj\Release\zh-CN\EMILAB.WinFormsUI.resources.dll
+D:\MyDocuments\Visual Studio 2005\Projects\EMILAB\WinFormsUI\obj\Release\EMILAB.WinFormsUI.dll
+D:\My Documents\Visual Studio 2005\Projects\EMILAB_DG_KS\WinFormsUI\bin\Release\EMILAB.WinFormsUI.dll
+D:\My Documents\Visual Studio 2005\Projects\EMILAB_DG_KS\WinFormsUI\bin\Release\zh-CN\EMILAB.WinFormsUI.resources.dll
+D:\My Documents\Visual Studio 2005\Projects\EMILAB_DG_KS\WinFormsUI\obj\Release\ResolveAssemblyReference.cache
+D:\My Documents\Visual Studio 2005\Projects\EMILAB_DG_KS\WinFormsUI\obj\Release\EMILAB.WinFormsUI.Resources.DockWindow.AutoHideNo.bmp
+D:\My Documents\Visual Studio 2005\Projects\EMILAB_DG_KS\WinFormsUI\obj\Release\EMILAB.WinFormsUI.Resources.DockWindow.AutoHideYes.bmp
+D:\My Documents\Visual Studio 2005\Projects\EMILAB_DG_KS\WinFormsUI\obj\Release\EMILAB.WinFormsUI.Resources.DockWindow.CloseDisabled.bmp
+D:\My Documents\Visual Studio 2005\Projects\EMILAB_DG_KS\WinFormsUI\obj\Release\EMILAB.WinFormsUI.Resources.DockWindow.CloseEnabled.bmp
+D:\My Documents\Visual Studio 2005\Projects\EMILAB_DG_KS\WinFormsUI\obj\Release\EMILAB.WinFormsUI.Resources.DocumentWindow.CloseDisabled.bmp
+D:\My Documents\Visual Studio 2005\Projects\EMILAB_DG_KS\WinFormsUI\obj\Release\EMILAB.WinFormsUI.Resources.DocumentWindow.CloseEnabled.bmp
+D:\My Documents\Visual Studio 2005\Projects\EMILAB_DG_KS\WinFormsUI\obj\Release\EMILAB.WinFormsUI.Resources.DocumentWindow.ScrollLeftDisabled.bmp
+D:\My Documents\Visual Studio 2005\Projects\EMILAB_DG_KS\WinFormsUI\obj\Release\EMILAB.WinFormsUI.Resources.DocumentWindow.ScrollLeftEnabled.bmp
+D:\My Documents\Visual Studio 2005\Projects\EMILAB_DG_KS\WinFormsUI\obj\Release\EMILAB.WinFormsUI.Resources.DocumentWindow.ScrollRightDisabled.bmp
+D:\My Documents\Visual Studio 2005\Projects\EMILAB_DG_KS\WinFormsUI\obj\Release\EMILAB.WinFormsUI.Resources.DocumentWindow.ScrollRightEnabled.bmp
+D:\My Documents\Visual Studio 2005\Projects\EMILAB_DG_KS\WinFormsUI\obj\Release\EMILAB.WinFormsUI.Strings.resources
+D:\My Documents\Visual Studio 2005\Projects\EMILAB_DG_KS\WinFormsUI\obj\Release\EMILAB.WinFormsUI.Strings.zh-CN.resources
+D:\My Documents\Visual Studio 2005\Projects\EMILAB_DG_KS\WinFormsUI\obj\Release\EMILAB.WinFormsUI.Content.resources
+D:\My Documents\Visual Studio 2005\Projects\EMILAB_DG_KS\WinFormsUI\obj\Release\EMILAB.WinFormsUI.DockManager.resources
+D:\My Documents\Visual Studio 2005\Projects\EMILAB_DG_KS\WinFormsUI\obj\Release\EMILAB.WinFormsUI.TabWindow.resources
+D:\My Documents\Visual Studio 2005\Projects\EMILAB_DG_KS\WinFormsUI\obj\Release\WinFormsUI.csproj.GenerateResource.Cache
+D:\My Documents\Visual Studio 2005\Projects\EMILAB_DG_KS\WinFormsUI\obj\Release\zh-CN\EMILAB.WinFormsUI.resources.dll
+D:\My Documents\Visual Studio 2005\Projects\EMILAB_DG_KS\WinFormsUI\obj\Release\EMILAB.WinFormsUI.dll
+D:\My Documents\Visual Studio 2005\Projects\EMILAB_NJ_YY\WinFormsUI\bin\Release\EMILAB.WinFormsUI.dll
+D:\My Documents\Visual Studio 2005\Projects\EMILAB_NJ_YY\WinFormsUI\bin\Release\zh-CN\EMILAB.WinFormsUI.resources.dll
+D:\My Documents\Visual Studio 2005\Projects\EMILAB_NJ_YY\WinFormsUI\obj\Release\ResolveAssemblyReference.cache
+D:\My Documents\Visual Studio 2005\Projects\EMILAB_NJ_YY\WinFormsUI\obj\Release\EMILAB.WinFormsUI.Resources.DockWindow.AutoHideNo.bmp
+D:\My Documents\Visual Studio 2005\Projects\EMILAB_NJ_YY\WinFormsUI\obj\Release\EMILAB.WinFormsUI.Resources.DockWindow.AutoHideYes.bmp
+D:\My Documents\Visual Studio 2005\Projects\EMILAB_NJ_YY\WinFormsUI\obj\Release\EMILAB.WinFormsUI.Resources.DockWindow.CloseDisabled.bmp
+D:\My Documents\Visual Studio 2005\Projects\EMILAB_NJ_YY\WinFormsUI\obj\Release\EMILAB.WinFormsUI.Resources.DockWindow.CloseEnabled.bmp
+D:\My Documents\Visual Studio 2005\Projects\EMILAB_NJ_YY\WinFormsUI\obj\Release\EMILAB.WinFormsUI.Resources.DocumentWindow.CloseDisabled.bmp
+D:\My Documents\Visual Studio 2005\Projects\EMILAB_NJ_YY\WinFormsUI\obj\Release\EMILAB.WinFormsUI.Resources.DocumentWindow.CloseEnabled.bmp
+D:\My Documents\Visual Studio 2005\Projects\EMILAB_NJ_YY\WinFormsUI\obj\Release\EMILAB.WinFormsUI.Resources.DocumentWindow.ScrollLeftDisabled.bmp
+D:\My Documents\Visual Studio 2005\Projects\EMILAB_NJ_YY\WinFormsUI\obj\Release\EMILAB.WinFormsUI.Resources.DocumentWindow.ScrollLeftEnabled.bmp
+D:\My Documents\Visual Studio 2005\Projects\EMILAB_NJ_YY\WinFormsUI\obj\Release\EMILAB.WinFormsUI.Resources.DocumentWindow.ScrollRightDisabled.bmp
+D:\My Documents\Visual Studio 2005\Projects\EMILAB_NJ_YY\WinFormsUI\obj\Release\EMILAB.WinFormsUI.Resources.DocumentWindow.ScrollRightEnabled.bmp
+D:\My Documents\Visual Studio 2005\Projects\EMILAB_NJ_YY\WinFormsUI\obj\Release\EMILAB.WinFormsUI.Strings.resources
+D:\My Documents\Visual Studio 2005\Projects\EMILAB_NJ_YY\WinFormsUI\obj\Release\EMILAB.WinFormsUI.Strings.zh-CN.resources
+D:\My Documents\Visual Studio 2005\Projects\EMILAB_NJ_YY\WinFormsUI\obj\Release\EMILAB.WinFormsUI.Content.resources
+D:\My Documents\Visual Studio 2005\Projects\EMILAB_NJ_YY\WinFormsUI\obj\Release\EMILAB.WinFormsUI.DockManager.resources
+D:\My Documents\Visual Studio 2005\Projects\EMILAB_NJ_YY\WinFormsUI\obj\Release\EMILAB.WinFormsUI.TabWindow.resources
+D:\My Documents\Visual Studio 2005\Projects\EMILAB_NJ_YY\WinFormsUI\obj\Release\WinFormsUI.csproj.GenerateResource.Cache
+D:\My Documents\Visual Studio 2005\Projects\EMILAB_NJ_YY\WinFormsUI\obj\Release\zh-CN\EMILAB.WinFormsUI.resources.dll
+D:\My Documents\Visual Studio 2005\Projects\EMILAB_NJ_YY\WinFormsUI\obj\Release\EMILAB.WinFormsUI.dll
+D:\My Documents\Visual Studio 2005\Projects\EMILAB_ZJ_CIQ\WinFormsUI\bin\Release\EMILAB.WinFormsUI.dll
+D:\My Documents\Visual Studio 2005\Projects\EMILAB_ZJ_CIQ\WinFormsUI\bin\Release\zh-CN\EMILAB.WinFormsUI.resources.dll
+D:\My Documents\Visual Studio 2005\Projects\EMILAB_ZJ_CIQ\WinFormsUI\obj\Release\ResolveAssemblyReference.cache
+D:\My Documents\Visual Studio 2005\Projects\EMILAB_ZJ_CIQ\WinFormsUI\obj\Release\EMILAB.WinFormsUI.Resources.DockWindow.AutoHideNo.bmp
+D:\My Documents\Visual Studio 2005\Projects\EMILAB_ZJ_CIQ\WinFormsUI\obj\Release\EMILAB.WinFormsUI.Resources.DockWindow.AutoHideYes.bmp
+D:\My Documents\Visual Studio 2005\Projects\EMILAB_ZJ_CIQ\WinFormsUI\obj\Release\EMILAB.WinFormsUI.Resources.DockWindow.CloseDisabled.bmp
+D:\My Documents\Visual Studio 2005\Projects\EMILAB_ZJ_CIQ\WinFormsUI\obj\Release\EMILAB.WinFormsUI.Resources.DockWindow.CloseEnabled.bmp
+D:\My Documents\Visual Studio 2005\Projects\EMILAB_ZJ_CIQ\WinFormsUI\obj\Release\EMILAB.WinFormsUI.Resources.DocumentWindow.CloseDisabled.bmp
+D:\My Documents\Visual Studio 2005\Projects\EMILAB_ZJ_CIQ\WinFormsUI\obj\Release\EMILAB.WinFormsUI.Resources.DocumentWindow.CloseEnabled.bmp
+D:\My Documents\Visual Studio 2005\Projects\EMILAB_ZJ_CIQ\WinFormsUI\obj\Release\EMILAB.WinFormsUI.Resources.DocumentWindow.ScrollLeftDisabled.bmp
+D:\My Documents\Visual Studio 2005\Projects\EMILAB_ZJ_CIQ\WinFormsUI\obj\Release\EMILAB.WinFormsUI.Resources.DocumentWindow.ScrollLeftEnabled.bmp
+D:\My Documents\Visual Studio 2005\Projects\EMILAB_ZJ_CIQ\WinFormsUI\obj\Release\EMILAB.WinFormsUI.Resources.DocumentWindow.ScrollRightDisabled.bmp
+D:\My Documents\Visual Studio 2005\Projects\EMILAB_ZJ_CIQ\WinFormsUI\obj\Release\EMILAB.WinFormsUI.Resources.DocumentWindow.ScrollRightEnabled.bmp
+D:\My Documents\Visual Studio 2005\Projects\EMILAB_ZJ_CIQ\WinFormsUI\obj\Release\EMILAB.WinFormsUI.Strings.resources
+D:\My Documents\Visual Studio 2005\Projects\EMILAB_ZJ_CIQ\WinFormsUI\obj\Release\EMILAB.WinFormsUI.Strings.zh-CN.resources
+D:\My Documents\Visual Studio 2005\Projects\EMILAB_ZJ_CIQ\WinFormsUI\obj\Release\EMILAB.WinFormsUI.Content.resources
+D:\My Documents\Visual Studio 2005\Projects\EMILAB_ZJ_CIQ\WinFormsUI\obj\Release\EMILAB.WinFormsUI.DockManager.resources
+D:\My Documents\Visual Studio 2005\Projects\EMILAB_ZJ_CIQ\WinFormsUI\obj\Release\EMILAB.WinFormsUI.TabWindow.resources
+D:\My Documents\Visual Studio 2005\Projects\EMILAB_ZJ_CIQ\WinFormsUI\obj\Release\WinFormsUI.csproj.GenerateResource.Cache
+D:\My Documents\Visual Studio 2005\Projects\EMILAB_ZJ_CIQ\WinFormsUI\obj\Release\zh-CN\EMILAB.WinFormsUI.resources.dll
+D:\My Documents\Visual Studio 2005\Projects\EMILAB_ZJ_CIQ\WinFormsUI\obj\Release\EMILAB.WinFormsUI.dll
+D:\My Documents\Visual Studio 2005\Projects\EMILAB_ZJ_CIQ\WinFormsUI\bin\Debug\EMILAB.WinFormsUI.dll
+D:\My Documents\Visual Studio 2005\Projects\EMILAB_ZJ_CIQ\WinFormsUI\bin\Debug\EMILAB.WinFormsUI.pdb
+D:\My Documents\Visual Studio 2005\Projects\EMILAB_ZJ_CIQ\WinFormsUI\bin\Debug\zh-CN\EMILAB.WinFormsUI.resources.dll
+D:\My Documents\Visual Studio 2005\Projects\EMILAB_ZJ_CIQ\WinFormsUI\obj\Debug\ResolveAssemblyReference.cache
+D:\My Documents\Visual Studio 2005\Projects\EMILAB_ZJ_CIQ\WinFormsUI\obj\Debug\EMILAB.WinFormsUI.Resources.DockWindow.AutoHideNo.bmp
+D:\My Documents\Visual Studio 2005\Projects\EMILAB_ZJ_CIQ\WinFormsUI\obj\Debug\EMILAB.WinFormsUI.Resources.DockWindow.AutoHideYes.bmp
+D:\My Documents\Visual Studio 2005\Projects\EMILAB_ZJ_CIQ\WinFormsUI\obj\Debug\EMILAB.WinFormsUI.Resources.DockWindow.CloseDisabled.bmp
+D:\My Documents\Visual Studio 2005\Projects\EMILAB_ZJ_CIQ\WinFormsUI\obj\Debug\EMILAB.WinFormsUI.Resources.DockWindow.CloseEnabled.bmp
+D:\My Documents\Visual Studio 2005\Projects\EMILAB_ZJ_CIQ\WinFormsUI\obj\Debug\EMILAB.WinFormsUI.Resources.DocumentWindow.CloseDisabled.bmp
+D:\My Documents\Visual Studio 2005\Projects\EMILAB_ZJ_CIQ\WinFormsUI\obj\Debug\EMILAB.WinFormsUI.Resources.DocumentWindow.CloseEnabled.bmp
+D:\My Documents\Visual Studio 2005\Projects\EMILAB_ZJ_CIQ\WinFormsUI\obj\Debug\EMILAB.WinFormsUI.Resources.DocumentWindow.ScrollLeftDisabled.bmp
+D:\My Documents\Visual Studio 2005\Projects\EMILAB_ZJ_CIQ\WinFormsUI\obj\Debug\EMILAB.WinFormsUI.Resources.DocumentWindow.ScrollLeftEnabled.bmp
+D:\My Documents\Visual Studio 2005\Projects\EMILAB_ZJ_CIQ\WinFormsUI\obj\Debug\EMILAB.WinFormsUI.Resources.DocumentWindow.ScrollRightDisabled.bmp
+D:\My Documents\Visual Studio 2005\Projects\EMILAB_ZJ_CIQ\WinFormsUI\obj\Debug\EMILAB.WinFormsUI.Resources.DocumentWindow.ScrollRightEnabled.bmp
+D:\My Documents\Visual Studio 2005\Projects\EMILAB_ZJ_CIQ\WinFormsUI\obj\Debug\EMILAB.WinFormsUI.Strings.resources
+D:\My Documents\Visual Studio 2005\Projects\EMILAB_ZJ_CIQ\WinFormsUI\obj\Debug\EMILAB.WinFormsUI.Strings.zh-CN.resources
+D:\My Documents\Visual Studio 2005\Projects\EMILAB_ZJ_CIQ\WinFormsUI\obj\Debug\EMILAB.WinFormsUI.Content.resources
+D:\My Documents\Visual Studio 2005\Projects\EMILAB_ZJ_CIQ\WinFormsUI\obj\Debug\EMILAB.WinFormsUI.DockManager.resources
+D:\My Documents\Visual Studio 2005\Projects\EMILAB_ZJ_CIQ\WinFormsUI\obj\Debug\EMILAB.WinFormsUI.TabWindow.resources
+D:\My Documents\Visual Studio 2005\Projects\EMILAB_ZJ_CIQ\WinFormsUI\obj\Debug\WinFormsUI.csproj.GenerateResource.Cache
+D:\My Documents\Visual Studio 2005\Projects\EMILAB_ZJ_CIQ\WinFormsUI\obj\Debug\zh-CN\EMILAB.WinFormsUI.resources.dll
+D:\My Documents\Visual Studio 2005\Projects\EMILAB_ZJ_CIQ\WinFormsUI\obj\Debug\EMILAB.WinFormsUI.dll
+D:\My Documents\Visual Studio 2005\Projects\EMILAB_ZJ_CIQ\WinFormsUI\obj\Debug\EMILAB.WinFormsUI.pdb
+D:\MyDocuments\Visual Studio 2005\Projects\EMILAB_ZJ_CIQ\WinFormsUI\bin\Debug\EMILAB.WinFormsUI.dll
+D:\MyDocuments\Visual Studio 2005\Projects\EMILAB_ZJ_CIQ\WinFormsUI\bin\Debug\EMILAB.WinFormsUI.pdb
+D:\MyDocuments\Visual Studio 2005\Projects\EMILAB_ZJ_CIQ\WinFormsUI\bin\Debug\zh-CN\EMILAB.WinFormsUI.resources.dll
+D:\MyDocuments\Visual Studio 2005\Projects\EMILAB_ZJ_CIQ\WinFormsUI\obj\Debug\ResolveAssemblyReference.cache
+D:\MyDocuments\Visual Studio 2005\Projects\EMILAB_ZJ_CIQ\WinFormsUI\obj\Debug\EMILAB.WinFormsUI.Resources.DockWindow.AutoHideNo.bmp
+D:\MyDocuments\Visual Studio 2005\Projects\EMILAB_ZJ_CIQ\WinFormsUI\obj\Debug\EMILAB.WinFormsUI.Resources.DockWindow.AutoHideYes.bmp
+D:\MyDocuments\Visual Studio 2005\Projects\EMILAB_ZJ_CIQ\WinFormsUI\obj\Debug\EMILAB.WinFormsUI.Resources.DockWindow.CloseDisabled.bmp
+D:\MyDocuments\Visual Studio 2005\Projects\EMILAB_ZJ_CIQ\WinFormsUI\obj\Debug\EMILAB.WinFormsUI.Resources.DockWindow.CloseEnabled.bmp
+D:\MyDocuments\Visual Studio 2005\Projects\EMILAB_ZJ_CIQ\WinFormsUI\obj\Debug\EMILAB.WinFormsUI.Resources.DocumentWindow.CloseDisabled.bmp
+D:\MyDocuments\Visual Studio 2005\Projects\EMILAB_ZJ_CIQ\WinFormsUI\obj\Debug\EMILAB.WinFormsUI.Resources.DocumentWindow.CloseEnabled.bmp
+D:\MyDocuments\Visual Studio 2005\Projects\EMILAB_ZJ_CIQ\WinFormsUI\obj\Debug\EMILAB.WinFormsUI.Resources.DocumentWindow.ScrollLeftDisabled.bmp
+D:\MyDocuments\Visual Studio 2005\Projects\EMILAB_ZJ_CIQ\WinFormsUI\obj\Debug\EMILAB.WinFormsUI.Resources.DocumentWindow.ScrollLeftEnabled.bmp
+D:\MyDocuments\Visual Studio 2005\Projects\EMILAB_ZJ_CIQ\WinFormsUI\obj\Debug\EMILAB.WinFormsUI.Resources.DocumentWindow.ScrollRightDisabled.bmp
+D:\MyDocuments\Visual Studio 2005\Projects\EMILAB_ZJ_CIQ\WinFormsUI\obj\Debug\EMILAB.WinFormsUI.Resources.DocumentWindow.ScrollRightEnabled.bmp
+D:\MyDocuments\Visual Studio 2005\Projects\EMILAB_ZJ_CIQ\WinFormsUI\obj\Debug\EMILAB.WinFormsUI.Strings.resources
+D:\MyDocuments\Visual Studio 2005\Projects\EMILAB_ZJ_CIQ\WinFormsUI\obj\Debug\EMILAB.WinFormsUI.Strings.zh-CN.resources
+D:\MyDocuments\Visual Studio 2005\Projects\EMILAB_ZJ_CIQ\WinFormsUI\obj\Debug\EMILAB.WinFormsUI.Content.resources
+D:\MyDocuments\Visual Studio 2005\Projects\EMILAB_ZJ_CIQ\WinFormsUI\obj\Debug\EMILAB.WinFormsUI.DockManager.resources
+D:\MyDocuments\Visual Studio 2005\Projects\EMILAB_ZJ_CIQ\WinFormsUI\obj\Debug\EMILAB.WinFormsUI.TabWindow.resources
+D:\MyDocuments\Visual Studio 2005\Projects\EMILAB_ZJ_CIQ\WinFormsUI\obj\Debug\WinFormsUI.csproj.GenerateResource.Cache
+D:\MyDocuments\Visual Studio 2005\Projects\EMILAB_ZJ_CIQ\WinFormsUI\obj\Debug\zh-CN\EMILAB.WinFormsUI.resources.dll
+D:\MyDocuments\Visual Studio 2005\Projects\EMILAB_ZJ_CIQ\WinFormsUI\obj\Debug\EMILAB.WinFormsUI.dll
+D:\MyDocuments\Visual Studio 2005\Projects\EMILAB_ZJ_CIQ\WinFormsUI\obj\Debug\EMILAB.WinFormsUI.pdb
+D:\MyDocuments\Visual Studio 2005\Projects\EMILAB_ZJ_CIQ\WinFormsUI\bin\Release\EMILAB.WinFormsUI.dll
+D:\MyDocuments\Visual Studio 2005\Projects\EMILAB_ZJ_CIQ\WinFormsUI\bin\Release\zh-CN\EMILAB.WinFormsUI.resources.dll
+D:\MyDocuments\Visual Studio 2005\Projects\EMILAB_ZJ_CIQ\WinFormsUI\obj\Release\ResolveAssemblyReference.cache
+D:\MyDocuments\Visual Studio 2005\Projects\EMILAB_ZJ_CIQ\WinFormsUI\obj\Release\EMILAB.WinFormsUI.Resources.DockWindow.AutoHideNo.bmp
+D:\MyDocuments\Visual Studio 2005\Projects\EMILAB_ZJ_CIQ\WinFormsUI\obj\Release\EMILAB.WinFormsUI.Resources.DockWindow.AutoHideYes.bmp
+D:\MyDocuments\Visual Studio 2005\Projects\EMILAB_ZJ_CIQ\WinFormsUI\obj\Release\EMILAB.WinFormsUI.Resources.DockWindow.CloseDisabled.bmp
+D:\MyDocuments\Visual Studio 2005\Projects\EMILAB_ZJ_CIQ\WinFormsUI\obj\Release\EMILAB.WinFormsUI.Resources.DockWindow.CloseEnabled.bmp
+D:\MyDocuments\Visual Studio 2005\Projects\EMILAB_ZJ_CIQ\WinFormsUI\obj\Release\EMILAB.WinFormsUI.Resources.DocumentWindow.CloseDisabled.bmp
+D:\MyDocuments\Visual Studio 2005\Projects\EMILAB_ZJ_CIQ\WinFormsUI\obj\Release\EMILAB.WinFormsUI.Resources.DocumentWindow.CloseEnabled.bmp
+D:\MyDocuments\Visual Studio 2005\Projects\EMILAB_ZJ_CIQ\WinFormsUI\obj\Release\EMILAB.WinFormsUI.Resources.DocumentWindow.ScrollLeftDisabled.bmp
+D:\MyDocuments\Visual Studio 2005\Projects\EMILAB_ZJ_CIQ\WinFormsUI\obj\Release\EMILAB.WinFormsUI.Resources.DocumentWindow.ScrollLeftEnabled.bmp
+D:\MyDocuments\Visual Studio 2005\Projects\EMILAB_ZJ_CIQ\WinFormsUI\obj\Release\EMILAB.WinFormsUI.Resources.DocumentWindow.ScrollRightDisabled.bmp
+D:\MyDocuments\Visual Studio 2005\Projects\EMILAB_ZJ_CIQ\WinFormsUI\obj\Release\EMILAB.WinFormsUI.Resources.DocumentWindow.ScrollRightEnabled.bmp
+D:\MyDocuments\Visual Studio 2005\Projects\EMILAB_ZJ_CIQ\WinFormsUI\obj\Release\EMILAB.WinFormsUI.Strings.resources
+D:\MyDocuments\Visual Studio 2005\Projects\EMILAB_ZJ_CIQ\WinFormsUI\obj\Release\EMILAB.WinFormsUI.Strings.zh-CN.resources
+D:\MyDocuments\Visual Studio 2005\Projects\EMILAB_ZJ_CIQ\WinFormsUI\obj\Release\EMILAB.WinFormsUI.Content.resources
+D:\MyDocuments\Visual Studio 2005\Projects\EMILAB_ZJ_CIQ\WinFormsUI\obj\Release\EMILAB.WinFormsUI.DockManager.resources
+D:\MyDocuments\Visual Studio 2005\Projects\EMILAB_ZJ_CIQ\WinFormsUI\obj\Release\EMILAB.WinFormsUI.TabWindow.resources
+D:\MyDocuments\Visual Studio 2005\Projects\EMILAB_ZJ_CIQ\WinFormsUI\obj\Release\WinFormsUI.csproj.GenerateResource.Cache
+D:\MyDocuments\Visual Studio 2005\Projects\EMILAB_ZJ_CIQ\WinFormsUI\obj\Release\zh-CN\EMILAB.WinFormsUI.resources.dll
+D:\MyDocuments\Visual Studio 2005\Projects\EMILAB_ZJ_CIQ\WinFormsUI\obj\Release\EMILAB.WinFormsUI.dll
+D:\MyDocuments\Visual Studio 2005\Projects\EMILAB_MEDIA\WinFormsUI\bin\Release\EMILAB.WinFormsUI.dll
+D:\MyDocuments\Visual Studio 2005\Projects\EMILAB_MEDIA\WinFormsUI\bin\Release\zh-CN\EMILAB.WinFormsUI.resources.dll
+D:\MyDocuments\Visual Studio 2005\Projects\EMILAB_MEDIA\WinFormsUI\obj\Release\ResolveAssemblyReference.cache
+D:\MyDocuments\Visual Studio 2005\Projects\EMILAB_MEDIA\WinFormsUI\obj\Release\EMILAB.WinFormsUI.Resources.DockWindow.AutoHideNo.bmp
+D:\MyDocuments\Visual Studio 2005\Projects\EMILAB_MEDIA\WinFormsUI\obj\Release\EMILAB.WinFormsUI.Resources.DockWindow.AutoHideYes.bmp
+D:\MyDocuments\Visual Studio 2005\Projects\EMILAB_MEDIA\WinFormsUI\obj\Release\EMILAB.WinFormsUI.Resources.DockWindow.CloseDisabled.bmp
+D:\MyDocuments\Visual Studio 2005\Projects\EMILAB_MEDIA\WinFormsUI\obj\Release\EMILAB.WinFormsUI.Resources.DockWindow.CloseEnabled.bmp
+D:\MyDocuments\Visual Studio 2005\Projects\EMILAB_MEDIA\WinFormsUI\obj\Release\EMILAB.WinFormsUI.Resources.DocumentWindow.CloseDisabled.bmp
+D:\MyDocuments\Visual Studio 2005\Projects\EMILAB_MEDIA\WinFormsUI\obj\Release\EMILAB.WinFormsUI.Resources.DocumentWindow.CloseEnabled.bmp
+D:\MyDocuments\Visual Studio 2005\Projects\EMILAB_MEDIA\WinFormsUI\obj\Release\EMILAB.WinFormsUI.Resources.DocumentWindow.ScrollLeftDisabled.bmp
+D:\MyDocuments\Visual Studio 2005\Projects\EMILAB_MEDIA\WinFormsUI\obj\Release\EMILAB.WinFormsUI.Resources.DocumentWindow.ScrollLeftEnabled.bmp
+D:\MyDocuments\Visual Studio 2005\Projects\EMILAB_MEDIA\WinFormsUI\obj\Release\EMILAB.WinFormsUI.Resources.DocumentWindow.ScrollRightDisabled.bmp
+D:\MyDocuments\Visual Studio 2005\Projects\EMILAB_MEDIA\WinFormsUI\obj\Release\EMILAB.WinFormsUI.Resources.DocumentWindow.ScrollRightEnabled.bmp
+D:\MyDocuments\Visual Studio 2005\Projects\EMILAB_MEDIA\WinFormsUI\obj\Release\EMILAB.WinFormsUI.Strings.resources
+D:\MyDocuments\Visual Studio 2005\Projects\EMILAB_MEDIA\WinFormsUI\obj\Release\EMILAB.WinFormsUI.Strings.zh-CN.resources
+D:\MyDocuments\Visual Studio 2005\Projects\EMILAB_MEDIA\WinFormsUI\obj\Release\EMILAB.WinFormsUI.Content.resources
+D:\MyDocuments\Visual Studio 2005\Projects\EMILAB_MEDIA\WinFormsUI\obj\Release\EMILAB.WinFormsUI.DockManager.resources
+D:\MyDocuments\Visual Studio 2005\Projects\EMILAB_MEDIA\WinFormsUI\obj\Release\EMILAB.WinFormsUI.TabWindow.resources
+D:\MyDocuments\Visual Studio 2005\Projects\EMILAB_MEDIA\WinFormsUI\obj\Release\WinFormsUI.csproj.GenerateResource.Cache
+D:\MyDocuments\Visual Studio 2005\Projects\EMILAB_MEDIA\WinFormsUI\obj\Release\zh-CN\EMILAB.WinFormsUI.resources.dll
+D:\MyDocuments\Visual Studio 2005\Projects\EMILAB_MEDIA\WinFormsUI\obj\Release\EMILAB.WinFormsUI.dll
+D:\My Documents\Visual Studio 2005\Projects\EMILAB_JinKaiBo\WinFormsUI\bin\Debug\EMILAB.WinFormsUI.dll
+D:\My Documents\Visual Studio 2005\Projects\EMILAB_JinKaiBo\WinFormsUI\bin\Debug\EMILAB.WinFormsUI.pdb
+D:\My Documents\Visual Studio 2005\Projects\EMILAB_JinKaiBo\WinFormsUI\bin\Debug\zh-CN\EMILAB.WinFormsUI.resources.dll
+D:\My Documents\Visual Studio 2005\Projects\EMILAB_JinKaiBo\WinFormsUI\obj\Debug\ResolveAssemblyReference.cache
+D:\My Documents\Visual Studio 2005\Projects\EMILAB_JinKaiBo\WinFormsUI\obj\Debug\EMILAB.WinFormsUI.Resources.DockWindow.AutoHideNo.bmp
+D:\My Documents\Visual Studio 2005\Projects\EMILAB_JinKaiBo\WinFormsUI\obj\Debug\EMILAB.WinFormsUI.Resources.DockWindow.AutoHideYes.bmp
+D:\My Documents\Visual Studio 2005\Projects\EMILAB_JinKaiBo\WinFormsUI\obj\Debug\EMILAB.WinFormsUI.Resources.DockWindow.CloseDisabled.bmp
+D:\My Documents\Visual Studio 2005\Projects\EMILAB_JinKaiBo\WinFormsUI\obj\Debug\EMILAB.WinFormsUI.Resources.DockWindow.CloseEnabled.bmp
+D:\My Documents\Visual Studio 2005\Projects\EMILAB_JinKaiBo\WinFormsUI\obj\Debug\EMILAB.WinFormsUI.Resources.DocumentWindow.CloseDisabled.bmp
+D:\My Documents\Visual Studio 2005\Projects\EMILAB_JinKaiBo\WinFormsUI\obj\Debug\EMILAB.WinFormsUI.Resources.DocumentWindow.CloseEnabled.bmp
+D:\My Documents\Visual Studio 2005\Projects\EMILAB_JinKaiBo\WinFormsUI\obj\Debug\EMILAB.WinFormsUI.Resources.DocumentWindow.ScrollLeftDisabled.bmp
+D:\My Documents\Visual Studio 2005\Projects\EMILAB_JinKaiBo\WinFormsUI\obj\Debug\EMILAB.WinFormsUI.Resources.DocumentWindow.ScrollLeftEnabled.bmp
+D:\My Documents\Visual Studio 2005\Projects\EMILAB_JinKaiBo\WinFormsUI\obj\Debug\EMILAB.WinFormsUI.Resources.DocumentWindow.ScrollRightDisabled.bmp
+D:\My Documents\Visual Studio 2005\Projects\EMILAB_JinKaiBo\WinFormsUI\obj\Debug\EMILAB.WinFormsUI.Resources.DocumentWindow.ScrollRightEnabled.bmp
+D:\My Documents\Visual Studio 2005\Projects\EMILAB_JinKaiBo\WinFormsUI\obj\Debug\EMILAB.WinFormsUI.Strings.resources
+D:\My Documents\Visual Studio 2005\Projects\EMILAB_JinKaiBo\WinFormsUI\obj\Debug\EMILAB.WinFormsUI.Strings.zh-CN.resources
+D:\My Documents\Visual Studio 2005\Projects\EMILAB_JinKaiBo\WinFormsUI\obj\Debug\EMILAB.WinFormsUI.Content.resources
+D:\My Documents\Visual Studio 2005\Projects\EMILAB_JinKaiBo\WinFormsUI\obj\Debug\EMILAB.WinFormsUI.DockManager.resources
+D:\My Documents\Visual Studio 2005\Projects\EMILAB_JinKaiBo\WinFormsUI\obj\Debug\EMILAB.WinFormsUI.TabWindow.resources
+D:\My Documents\Visual Studio 2005\Projects\EMILAB_JinKaiBo\WinFormsUI\obj\Debug\WinFormsUI.csproj.GenerateResource.Cache
+D:\My Documents\Visual Studio 2005\Projects\EMILAB_JinKaiBo\WinFormsUI\obj\Debug\zh-CN\EMILAB.WinFormsUI.resources.dll
+D:\My Documents\Visual Studio 2005\Projects\EMILAB_JinKaiBo\WinFormsUI\obj\Debug\EMILAB.WinFormsUI.dll
+D:\My Documents\Visual Studio 2005\Projects\EMILAB_JinKaiBo\WinFormsUI\obj\Debug\EMILAB.WinFormsUI.pdb
+F:\MyDocuments\Visual Studio 2005\Projects\EMIMON_SHENZHEN_ZHAOSHANG\WinFormsUI\bin\Release\EMILAB.WinFormsUI.dll
+F:\MyDocuments\Visual Studio 2005\Projects\EMIMON_SHENZHEN_ZHAOSHANG\WinFormsUI\bin\Release\zh-CN\EMILAB.WinFormsUI.resources.dll
+F:\MyDocuments\Visual Studio 2005\Projects\EMIMON_SHENZHEN_ZHAOSHANG\WinFormsUI\obj\Release\ResolveAssemblyReference.cache
+F:\MyDocuments\Visual Studio 2005\Projects\EMIMON_SHENZHEN_ZHAOSHANG\WinFormsUI\obj\Release\EMILAB.WinFormsUI.Resources.DockWindow.AutoHideNo.bmp
+F:\MyDocuments\Visual Studio 2005\Projects\EMIMON_SHENZHEN_ZHAOSHANG\WinFormsUI\obj\Release\EMILAB.WinFormsUI.Resources.DockWindow.AutoHideYes.bmp
+F:\MyDocuments\Visual Studio 2005\Projects\EMIMON_SHENZHEN_ZHAOSHANG\WinFormsUI\obj\Release\EMILAB.WinFormsUI.Resources.DockWindow.CloseDisabled.bmp
+F:\MyDocuments\Visual Studio 2005\Projects\EMIMON_SHENZHEN_ZHAOSHANG\WinFormsUI\obj\Release\EMILAB.WinFormsUI.Resources.DockWindow.CloseEnabled.bmp
+F:\MyDocuments\Visual Studio 2005\Projects\EMIMON_SHENZHEN_ZHAOSHANG\WinFormsUI\obj\Release\EMILAB.WinFormsUI.Resources.DocumentWindow.CloseDisabled.bmp
+F:\MyDocuments\Visual Studio 2005\Projects\EMIMON_SHENZHEN_ZHAOSHANG\WinFormsUI\obj\Release\EMILAB.WinFormsUI.Resources.DocumentWindow.CloseEnabled.bmp
+F:\MyDocuments\Visual Studio 2005\Projects\EMIMON_SHENZHEN_ZHAOSHANG\WinFormsUI\obj\Release\EMILAB.WinFormsUI.Resources.DocumentWindow.ScrollLeftDisabled.bmp
+F:\MyDocuments\Visual Studio 2005\Projects\EMIMON_SHENZHEN_ZHAOSHANG\WinFormsUI\obj\Release\EMILAB.WinFormsUI.Resources.DocumentWindow.ScrollLeftEnabled.bmp
+F:\MyDocuments\Visual Studio 2005\Projects\EMIMON_SHENZHEN_ZHAOSHANG\WinFormsUI\obj\Release\EMILAB.WinFormsUI.Resources.DocumentWindow.ScrollRightDisabled.bmp
+F:\MyDocuments\Visual Studio 2005\Projects\EMIMON_SHENZHEN_ZHAOSHANG\WinFormsUI\obj\Release\EMILAB.WinFormsUI.Resources.DocumentWindow.ScrollRightEnabled.bmp
+F:\MyDocuments\Visual Studio 2005\Projects\EMIMON_SHENZHEN_ZHAOSHANG\WinFormsUI\obj\Release\EMILAB.WinFormsUI.Strings.resources
+F:\MyDocuments\Visual Studio 2005\Projects\EMIMON_SHENZHEN_ZHAOSHANG\WinFormsUI\obj\Release\EMILAB.WinFormsUI.Strings.zh-CN.resources
+F:\MyDocuments\Visual Studio 2005\Projects\EMIMON_SHENZHEN_ZHAOSHANG\WinFormsUI\obj\Release\EMILAB.WinFormsUI.Content.resources
+F:\MyDocuments\Visual Studio 2005\Projects\EMIMON_SHENZHEN_ZHAOSHANG\WinFormsUI\obj\Release\EMILAB.WinFormsUI.DockManager.resources
+F:\MyDocuments\Visual Studio 2005\Projects\EMIMON_SHENZHEN_ZHAOSHANG\WinFormsUI\obj\Release\EMILAB.WinFormsUI.TabWindow.resources
+F:\MyDocuments\Visual Studio 2005\Projects\EMIMON_SHENZHEN_ZHAOSHANG\WinFormsUI\obj\Release\WinFormsUI.csproj.GenerateResource.Cache
+F:\MyDocuments\Visual Studio 2005\Projects\EMIMON_SHENZHEN_ZHAOSHANG\WinFormsUI\obj\Release\zh-CN\EMILAB.WinFormsUI.resources.dll
+F:\MyDocuments\Visual Studio 2005\Projects\EMIMON_SHENZHEN_ZHAOSHANG\WinFormsUI\obj\Release\EMILAB.WinFormsUI.dll
+F:\MyDocuments\Visual Studio 2005\Projects\EMIMON_SHENZHEN_ZHAOSHANG\WinFormsUI\obj\Release\EMILAB.WinFormsUI.HiddenMdiChild.resources
+F:\MyDocuments\Visual Studio 2005\Projects\EMIMON_SHENZHEN_ZHAOSHANG\WinFormsUI\obj\Release\EMILAB.WinFormsUI.FloatWindow.resources
+F:\MyDocuments\Visual Studio 2005\Projects\EMIMON_SHENZHEN_ZHAOSHANG - New\WinFormsUI\bin\Release\EMILAB.WinFormsUI.dll
+F:\MyDocuments\Visual Studio 2005\Projects\EMIMON_SHENZHEN_ZHAOSHANG - New\WinFormsUI\bin\Release\zh-CN\EMILAB.WinFormsUI.resources.dll
+F:\MyDocuments\Visual Studio 2005\Projects\EMIMON_SHENZHEN_ZHAOSHANG - New\WinFormsUI\obj\Release\ResolveAssemblyReference.cache
+F:\MyDocuments\Visual Studio 2005\Projects\EMIMON_SHENZHEN_ZHAOSHANG - New\WinFormsUI\obj\Release\EMILAB.WinFormsUI.Resources.DockWindow.AutoHideNo.bmp
+F:\MyDocuments\Visual Studio 2005\Projects\EMIMON_SHENZHEN_ZHAOSHANG - New\WinFormsUI\obj\Release\EMILAB.WinFormsUI.Resources.DockWindow.AutoHideYes.bmp
+F:\MyDocuments\Visual Studio 2005\Projects\EMIMON_SHENZHEN_ZHAOSHANG - New\WinFormsUI\obj\Release\EMILAB.WinFormsUI.Resources.DockWindow.CloseDisabled.bmp
+F:\MyDocuments\Visual Studio 2005\Projects\EMIMON_SHENZHEN_ZHAOSHANG - New\WinFormsUI\obj\Release\EMILAB.WinFormsUI.Resources.DockWindow.CloseEnabled.bmp
+F:\MyDocuments\Visual Studio 2005\Projects\EMIMON_SHENZHEN_ZHAOSHANG - New\WinFormsUI\obj\Release\EMILAB.WinFormsUI.Resources.DocumentWindow.CloseDisabled.bmp
+F:\MyDocuments\Visual Studio 2005\Projects\EMIMON_SHENZHEN_ZHAOSHANG - New\WinFormsUI\obj\Release\EMILAB.WinFormsUI.Resources.DocumentWindow.CloseEnabled.bmp
+F:\MyDocuments\Visual Studio 2005\Projects\EMIMON_SHENZHEN_ZHAOSHANG - New\WinFormsUI\obj\Release\EMILAB.WinFormsUI.Resources.DocumentWindow.ScrollLeftDisabled.bmp
+F:\MyDocuments\Visual Studio 2005\Projects\EMIMON_SHENZHEN_ZHAOSHANG - New\WinFormsUI\obj\Release\EMILAB.WinFormsUI.Resources.DocumentWindow.ScrollLeftEnabled.bmp
+F:\MyDocuments\Visual Studio 2005\Projects\EMIMON_SHENZHEN_ZHAOSHANG - New\WinFormsUI\obj\Release\EMILAB.WinFormsUI.Resources.DocumentWindow.ScrollRightDisabled.bmp
+F:\MyDocuments\Visual Studio 2005\Projects\EMIMON_SHENZHEN_ZHAOSHANG - New\WinFormsUI\obj\Release\EMILAB.WinFormsUI.Resources.DocumentWindow.ScrollRightEnabled.bmp
+F:\MyDocuments\Visual Studio 2005\Projects\EMIMON_SHENZHEN_ZHAOSHANG - New\WinFormsUI\obj\Release\EMILAB.WinFormsUI.Strings.resources
+F:\MyDocuments\Visual Studio 2005\Projects\EMIMON_SHENZHEN_ZHAOSHANG - New\WinFormsUI\obj\Release\EMILAB.WinFormsUI.Strings.zh-CN.resources
+F:\MyDocuments\Visual Studio 2005\Projects\EMIMON_SHENZHEN_ZHAOSHANG - New\WinFormsUI\obj\Release\EMILAB.WinFormsUI.Content.resources
+F:\MyDocuments\Visual Studio 2005\Projects\EMIMON_SHENZHEN_ZHAOSHANG - New\WinFormsUI\obj\Release\EMILAB.WinFormsUI.DockManager.resources
+F:\MyDocuments\Visual Studio 2005\Projects\EMIMON_SHENZHEN_ZHAOSHANG - New\WinFormsUI\obj\Release\EMILAB.WinFormsUI.FloatWindow.resources
+F:\MyDocuments\Visual Studio 2005\Projects\EMIMON_SHENZHEN_ZHAOSHANG - New\WinFormsUI\obj\Release\EMILAB.WinFormsUI.HiddenMdiChild.resources
+F:\MyDocuments\Visual Studio 2005\Projects\EMIMON_SHENZHEN_ZHAOSHANG - New\WinFormsUI\obj\Release\EMILAB.WinFormsUI.TabWindow.resources
+F:\MyDocuments\Visual Studio 2005\Projects\EMIMON_SHENZHEN_ZHAOSHANG - New\WinFormsUI\obj\Release\WinFormsUI.csproj.GenerateResource.Cache
+F:\MyDocuments\Visual Studio 2005\Projects\EMIMON_SHENZHEN_ZHAOSHANG - New\WinFormsUI\obj\Release\zh-CN\EMILAB.WinFormsUI.resources.dll
+F:\MyDocuments\Visual Studio 2005\Projects\EMIMON_SHENZHEN_ZHAOSHANG - New\WinFormsUI\obj\Release\EMILAB.WinFormsUI.dll
+D:\EMIMON\WinFormsUI\bin\Release\EMILAB.WinFormsUI.dll
+D:\EMIMON\WinFormsUI\bin\Release\zh-CN\EMILAB.WinFormsUI.resources.dll
+D:\EMIMON\WinFormsUI\obj\Release\ResolveAssemblyReference.cache
+D:\EMIMON\WinFormsUI\obj\Release\EMILAB.WinFormsUI.Resources.DockWindow.AutoHideNo.bmp
+D:\EMIMON\WinFormsUI\obj\Release\EMILAB.WinFormsUI.Resources.DockWindow.AutoHideYes.bmp
+D:\EMIMON\WinFormsUI\obj\Release\EMILAB.WinFormsUI.Resources.DockWindow.CloseDisabled.bmp
+D:\EMIMON\WinFormsUI\obj\Release\EMILAB.WinFormsUI.Resources.DockWindow.CloseEnabled.bmp
+D:\EMIMON\WinFormsUI\obj\Release\EMILAB.WinFormsUI.Resources.DocumentWindow.CloseDisabled.bmp
+D:\EMIMON\WinFormsUI\obj\Release\EMILAB.WinFormsUI.Resources.DocumentWindow.CloseEnabled.bmp
+D:\EMIMON\WinFormsUI\obj\Release\EMILAB.WinFormsUI.Resources.DocumentWindow.ScrollLeftDisabled.bmp
+D:\EMIMON\WinFormsUI\obj\Release\EMILAB.WinFormsUI.Resources.DocumentWindow.ScrollLeftEnabled.bmp
+D:\EMIMON\WinFormsUI\obj\Release\EMILAB.WinFormsUI.Resources.DocumentWindow.ScrollRightDisabled.bmp
+D:\EMIMON\WinFormsUI\obj\Release\EMILAB.WinFormsUI.Resources.DocumentWindow.ScrollRightEnabled.bmp
+D:\EMIMON\WinFormsUI\obj\Release\EMILAB.WinFormsUI.Strings.resources
+D:\EMIMON\WinFormsUI\obj\Release\EMILAB.WinFormsUI.Strings.zh-CN.resources
+D:\EMIMON\WinFormsUI\obj\Release\EMILAB.WinFormsUI.Content.resources
+D:\EMIMON\WinFormsUI\obj\Release\EMILAB.WinFormsUI.DockManager.resources
+D:\EMIMON\WinFormsUI\obj\Release\EMILAB.WinFormsUI.FloatWindow.resources
+D:\EMIMON\WinFormsUI\obj\Release\EMILAB.WinFormsUI.HiddenMdiChild.resources
+D:\EMIMON\WinFormsUI\obj\Release\EMILAB.WinFormsUI.TabWindow.resources
+D:\EMIMON\WinFormsUI\obj\Release\WinFormsUI.csproj.GenerateResource.Cache
+D:\EMIMON\WinFormsUI\obj\Release\zh-CN\EMILAB.WinFormsUI.resources.dll
+D:\EMIMON\WinFormsUI\obj\Release\EMILAB.WinFormsUI.dll
+D:\EMILAB\EMILAB\WinFormsUI\bin\Debug\EMILAB.WinFormsUI.dll
+D:\EMILAB\EMILAB\WinFormsUI\bin\Debug\EMILAB.WinFormsUI.pdb
+D:\EMILAB\EMILAB\WinFormsUI\bin\Debug\zh-CN\EMILAB.WinFormsUI.resources.dll
+D:\EMILAB\EMILAB\WinFormsUI\obj\Debug\ResolveAssemblyReference.cache
+D:\EMILAB\EMILAB\WinFormsUI\obj\Debug\EMILAB.WinFormsUI.Resources.DockWindow.AutoHideNo.bmp
+D:\EMILAB\EMILAB\WinFormsUI\obj\Debug\EMILAB.WinFormsUI.Resources.DockWindow.AutoHideYes.bmp
+D:\EMILAB\EMILAB\WinFormsUI\obj\Debug\EMILAB.WinFormsUI.Resources.DockWindow.CloseDisabled.bmp
+D:\EMILAB\EMILAB\WinFormsUI\obj\Debug\EMILAB.WinFormsUI.Resources.DockWindow.CloseEnabled.bmp
+D:\EMILAB\EMILAB\WinFormsUI\obj\Debug\EMILAB.WinFormsUI.Resources.DocumentWindow.CloseDisabled.bmp
+D:\EMILAB\EMILAB\WinFormsUI\obj\Debug\EMILAB.WinFormsUI.Resources.DocumentWindow.CloseEnabled.bmp
+D:\EMILAB\EMILAB\WinFormsUI\obj\Debug\EMILAB.WinFormsUI.Resources.DocumentWindow.ScrollLeftDisabled.bmp
+D:\EMILAB\EMILAB\WinFormsUI\obj\Debug\EMILAB.WinFormsUI.Resources.DocumentWindow.ScrollLeftEnabled.bmp
+D:\EMILAB\EMILAB\WinFormsUI\obj\Debug\EMILAB.WinFormsUI.Resources.DocumentWindow.ScrollRightDisabled.bmp
+D:\EMILAB\EMILAB\WinFormsUI\obj\Debug\EMILAB.WinFormsUI.Resources.DocumentWindow.ScrollRightEnabled.bmp
+D:\EMILAB\EMILAB\WinFormsUI\obj\Debug\EMILAB.WinFormsUI.Strings.resources
+D:\EMILAB\EMILAB\WinFormsUI\obj\Debug\EMILAB.WinFormsUI.Strings.zh-CN.resources
+D:\EMILAB\EMILAB\WinFormsUI\obj\Debug\EMILAB.WinFormsUI.Content.resources
+D:\EMILAB\EMILAB\WinFormsUI\obj\Debug\EMILAB.WinFormsUI.DockManager.resources
+D:\EMILAB\EMILAB\WinFormsUI\obj\Debug\EMILAB.WinFormsUI.FloatWindow.resources
+D:\EMILAB\EMILAB\WinFormsUI\obj\Debug\EMILAB.WinFormsUI.HiddenMdiChild.resources
+D:\EMILAB\EMILAB\WinFormsUI\obj\Debug\EMILAB.WinFormsUI.TabWindow.resources
+D:\EMILAB\EMILAB\WinFormsUI\obj\Debug\WinFormsUI.csproj.GenerateResource.Cache
+D:\EMILAB\EMILAB\WinFormsUI\obj\Debug\zh-CN\EMILAB.WinFormsUI.resources.dll
+D:\EMILAB\EMILAB\WinFormsUI\obj\Debug\EMILAB.WinFormsUI.dll
+D:\EMILAB\EMILAB\WinFormsUI\obj\Debug\EMILAB.WinFormsUI.pdb
+D:\EMILAB\WinFormsUI\bin\Debug\EMILAB.WinFormsUI.dll
+D:\EMILAB\WinFormsUI\bin\Debug\EMILAB.WinFormsUI.pdb
+D:\EMILAB\WinFormsUI\bin\Debug\zh-CN\EMILAB.WinFormsUI.resources.dll
+D:\EMILAB\WinFormsUI\obj\Debug\ResolveAssemblyReference.cache
+D:\EMILAB\WinFormsUI\obj\Debug\EMILAB.WinFormsUI.Resources.DockWindow.AutoHideNo.bmp
+D:\EMILAB\WinFormsUI\obj\Debug\EMILAB.WinFormsUI.Resources.DockWindow.AutoHideYes.bmp
+D:\EMILAB\WinFormsUI\obj\Debug\EMILAB.WinFormsUI.Resources.DockWindow.CloseDisabled.bmp
+D:\EMILAB\WinFormsUI\obj\Debug\EMILAB.WinFormsUI.Resources.DockWindow.CloseEnabled.bmp
+D:\EMILAB\WinFormsUI\obj\Debug\EMILAB.WinFormsUI.Resources.DocumentWindow.CloseDisabled.bmp
+D:\EMILAB\WinFormsUI\obj\Debug\EMILAB.WinFormsUI.Resources.DocumentWindow.CloseEnabled.bmp
+D:\EMILAB\WinFormsUI\obj\Debug\EMILAB.WinFormsUI.Resources.DocumentWindow.ScrollLeftDisabled.bmp
+D:\EMILAB\WinFormsUI\obj\Debug\EMILAB.WinFormsUI.Resources.DocumentWindow.ScrollLeftEnabled.bmp
+D:\EMILAB\WinFormsUI\obj\Debug\EMILAB.WinFormsUI.Resources.DocumentWindow.ScrollRightDisabled.bmp
+D:\EMILAB\WinFormsUI\obj\Debug\EMILAB.WinFormsUI.Resources.DocumentWindow.ScrollRightEnabled.bmp
+D:\EMILAB\WinFormsUI\obj\Debug\EMILAB.WinFormsUI.Strings.resources
+D:\EMILAB\WinFormsUI\obj\Debug\EMILAB.WinFormsUI.Strings.zh-CN.resources
+D:\EMILAB\WinFormsUI\obj\Debug\EMILAB.WinFormsUI.Content.resources
+D:\EMILAB\WinFormsUI\obj\Debug\EMILAB.WinFormsUI.DockManager.resources
+D:\EMILAB\WinFormsUI\obj\Debug\EMILAB.WinFormsUI.FloatWindow.resources
+D:\EMILAB\WinFormsUI\obj\Debug\EMILAB.WinFormsUI.HiddenMdiChild.resources
+D:\EMILAB\WinFormsUI\obj\Debug\EMILAB.WinFormsUI.TabWindow.resources
+D:\EMILAB\WinFormsUI\obj\Debug\WinFormsUI.csproj.GenerateResource.Cache
+D:\EMILAB\WinFormsUI\obj\Debug\zh-CN\EMILAB.WinFormsUI.resources.dll
+D:\EMILAB\WinFormsUI\obj\Debug\EMILAB.WinFormsUI.dll
+D:\EMILAB\WinFormsUI\obj\Debug\EMILAB.WinFormsUI.pdb
+D:\EMILAB\WinFormsUI\bin\Release\EMILAB.WinFormsUI.dll
+D:\EMILAB\WinFormsUI\bin\Release\zh-CN\EMILAB.WinFormsUI.resources.dll
+D:\EMILAB\WinFormsUI\obj\Release\ResolveAssemblyReference.cache
+D:\EMILAB\WinFormsUI\obj\Release\EMILAB.WinFormsUI.Resources.DockWindow.AutoHideNo.bmp
+D:\EMILAB\WinFormsUI\obj\Release\EMILAB.WinFormsUI.Resources.DockWindow.AutoHideYes.bmp
+D:\EMILAB\WinFormsUI\obj\Release\EMILAB.WinFormsUI.Resources.DockWindow.CloseDisabled.bmp
+D:\EMILAB\WinFormsUI\obj\Release\EMILAB.WinFormsUI.Resources.DockWindow.CloseEnabled.bmp
+D:\EMILAB\WinFormsUI\obj\Release\EMILAB.WinFormsUI.Resources.DocumentWindow.CloseDisabled.bmp
+D:\EMILAB\WinFormsUI\obj\Release\EMILAB.WinFormsUI.Resources.DocumentWindow.CloseEnabled.bmp
+D:\EMILAB\WinFormsUI\obj\Release\EMILAB.WinFormsUI.Resources.DocumentWindow.ScrollLeftDisabled.bmp
+D:\EMILAB\WinFormsUI\obj\Release\EMILAB.WinFormsUI.Resources.DocumentWindow.ScrollLeftEnabled.bmp
+D:\EMILAB\WinFormsUI\obj\Release\EMILAB.WinFormsUI.Resources.DocumentWindow.ScrollRightDisabled.bmp
+D:\EMILAB\WinFormsUI\obj\Release\EMILAB.WinFormsUI.Resources.DocumentWindow.ScrollRightEnabled.bmp
+D:\EMILAB\WinFormsUI\obj\Release\EMILAB.WinFormsUI.Strings.resources
+D:\EMILAB\WinFormsUI\obj\Release\EMILAB.WinFormsUI.Strings.zh-CN.resources
+D:\EMILAB\WinFormsUI\obj\Release\EMILAB.WinFormsUI.Content.resources
+D:\EMILAB\WinFormsUI\obj\Release\EMILAB.WinFormsUI.DockManager.resources
+D:\EMILAB\WinFormsUI\obj\Release\EMILAB.WinFormsUI.FloatWindow.resources
+D:\EMILAB\WinFormsUI\obj\Release\EMILAB.WinFormsUI.HiddenMdiChild.resources
+D:\EMILAB\WinFormsUI\obj\Release\EMILAB.WinFormsUI.TabWindow.resources
+D:\EMILAB\WinFormsUI\obj\Release\WinFormsUI.csproj.GenerateResource.Cache
+D:\EMILAB\WinFormsUI\obj\Release\zh-CN\EMILAB.WinFormsUI.resources.dll
+D:\EMILAB\WinFormsUI\obj\Release\EMILAB.WinFormsUI.dll
+D:\LFI-LAB\WinFormsUI\bin\Release\EMILAB.WinFormsUI.dll
+D:\LFI-LAB\WinFormsUI\bin\Release\zh-CN\EMILAB.WinFormsUI.resources.dll
+D:\LFI-LAB\WinFormsUI\obj\Release\ResolveAssemblyReference.cache
+D:\LFI-LAB\WinFormsUI\obj\Release\EMILAB.WinFormsUI.Resources.DockWindow.AutoHideNo.bmp
+D:\LFI-LAB\WinFormsUI\obj\Release\EMILAB.WinFormsUI.Resources.DockWindow.AutoHideYes.bmp
+D:\LFI-LAB\WinFormsUI\obj\Release\EMILAB.WinFormsUI.Resources.DockWindow.CloseDisabled.bmp
+D:\LFI-LAB\WinFormsUI\obj\Release\EMILAB.WinFormsUI.Resources.DockWindow.CloseEnabled.bmp
+D:\LFI-LAB\WinFormsUI\obj\Release\EMILAB.WinFormsUI.Resources.DocumentWindow.CloseDisabled.bmp
+D:\LFI-LAB\WinFormsUI\obj\Release\EMILAB.WinFormsUI.Resources.DocumentWindow.CloseEnabled.bmp
+D:\LFI-LAB\WinFormsUI\obj\Release\EMILAB.WinFormsUI.Resources.DocumentWindow.ScrollLeftDisabled.bmp
+D:\LFI-LAB\WinFormsUI\obj\Release\EMILAB.WinFormsUI.Resources.DocumentWindow.ScrollLeftEnabled.bmp
+D:\LFI-LAB\WinFormsUI\obj\Release\EMILAB.WinFormsUI.Resources.DocumentWindow.ScrollRightDisabled.bmp
+D:\LFI-LAB\WinFormsUI\obj\Release\EMILAB.WinFormsUI.Resources.DocumentWindow.ScrollRightEnabled.bmp
+D:\LFI-LAB\WinFormsUI\obj\Release\EMILAB.WinFormsUI.Strings.resources
+D:\LFI-LAB\WinFormsUI\obj\Release\EMILAB.WinFormsUI.Strings.zh-CN.resources
+D:\LFI-LAB\WinFormsUI\obj\Release\EMILAB.WinFormsUI.Content.resources
+D:\LFI-LAB\WinFormsUI\obj\Release\EMILAB.WinFormsUI.DockManager.resources
+D:\LFI-LAB\WinFormsUI\obj\Release\EMILAB.WinFormsUI.FloatWindow.resources
+D:\LFI-LAB\WinFormsUI\obj\Release\EMILAB.WinFormsUI.HiddenMdiChild.resources
+D:\LFI-LAB\WinFormsUI\obj\Release\EMILAB.WinFormsUI.TabWindow.resources
+D:\LFI-LAB\WinFormsUI\obj\Release\WinFormsUI.csproj.GenerateResource.Cache
+D:\LFI-LAB\WinFormsUI\obj\Release\zh-CN\EMILAB.WinFormsUI.resources.dll
+D:\LFI-LAB\WinFormsUI\obj\Release\EMILAB.WinFormsUI.dll
+F:\LFI-LAB\WinFormsUI\bin\Release\EMILAB.WinFormsUI.dll
+F:\LFI-LAB\WinFormsUI\bin\Release\zh-CN\EMILAB.WinFormsUI.resources.dll
+F:\LFI-LAB\WinFormsUI\obj\Release\ResolveAssemblyReference.cache
+F:\LFI-LAB\WinFormsUI\obj\Release\EMILAB.WinFormsUI.Resources.DockWindow.AutoHideNo.bmp
+F:\LFI-LAB\WinFormsUI\obj\Release\EMILAB.WinFormsUI.Resources.DockWindow.AutoHideYes.bmp
+F:\LFI-LAB\WinFormsUI\obj\Release\EMILAB.WinFormsUI.Resources.DockWindow.CloseDisabled.bmp
+F:\LFI-LAB\WinFormsUI\obj\Release\EMILAB.WinFormsUI.Resources.DockWindow.CloseEnabled.bmp
+F:\LFI-LAB\WinFormsUI\obj\Release\EMILAB.WinFormsUI.Resources.DocumentWindow.CloseDisabled.bmp
+F:\LFI-LAB\WinFormsUI\obj\Release\EMILAB.WinFormsUI.Resources.DocumentWindow.CloseEnabled.bmp
+F:\LFI-LAB\WinFormsUI\obj\Release\EMILAB.WinFormsUI.Resources.DocumentWindow.ScrollLeftDisabled.bmp
+F:\LFI-LAB\WinFormsUI\obj\Release\EMILAB.WinFormsUI.Resources.DocumentWindow.ScrollLeftEnabled.bmp
+F:\LFI-LAB\WinFormsUI\obj\Release\EMILAB.WinFormsUI.Resources.DocumentWindow.ScrollRightDisabled.bmp
+F:\LFI-LAB\WinFormsUI\obj\Release\EMILAB.WinFormsUI.Resources.DocumentWindow.ScrollRightEnabled.bmp
+F:\LFI-LAB\WinFormsUI\obj\Release\EMILAB.WinFormsUI.Strings.resources
+F:\LFI-LAB\WinFormsUI\obj\Release\EMILAB.WinFormsUI.Strings.zh-CN.resources
+F:\LFI-LAB\WinFormsUI\obj\Release\EMILAB.WinFormsUI.Content.resources
+F:\LFI-LAB\WinFormsUI\obj\Release\EMILAB.WinFormsUI.DockManager.resources
+F:\LFI-LAB\WinFormsUI\obj\Release\EMILAB.WinFormsUI.FloatWindow.resources
+F:\LFI-LAB\WinFormsUI\obj\Release\EMILAB.WinFormsUI.HiddenMdiChild.resources
+F:\LFI-LAB\WinFormsUI\obj\Release\EMILAB.WinFormsUI.TabWindow.resources
+F:\LFI-LAB\WinFormsUI\obj\Release\WinFormsUI.csproj.GenerateResource.Cache
+F:\LFI-LAB\WinFormsUI\obj\Release\zh-CN\EMILAB.WinFormsUI.resources.dll
+F:\LFI-LAB\WinFormsUI\obj\Release\EMILAB.WinFormsUI.dll
+D:\LFT-LAB\WinFormsUI\bin\Release\EMILAB.WinFormsUI.dll
+D:\LFT-LAB\WinFormsUI\bin\Release\zh-CN\EMILAB.WinFormsUI.resources.dll
+D:\LFT-LAB\WinFormsUI\obj\Release\ResolveAssemblyReference.cache
+D:\LFT-LAB\WinFormsUI\obj\Release\EMILAB.WinFormsUI.Resources.DockWindow.AutoHideNo.bmp
+D:\LFT-LAB\WinFormsUI\obj\Release\EMILAB.WinFormsUI.Resources.DockWindow.AutoHideYes.bmp
+D:\LFT-LAB\WinFormsUI\obj\Release\EMILAB.WinFormsUI.Resources.DockWindow.CloseDisabled.bmp
+D:\LFT-LAB\WinFormsUI\obj\Release\EMILAB.WinFormsUI.Resources.DockWindow.CloseEnabled.bmp
+D:\LFT-LAB\WinFormsUI\obj\Release\EMILAB.WinFormsUI.Resources.DocumentWindow.CloseDisabled.bmp
+D:\LFT-LAB\WinFormsUI\obj\Release\EMILAB.WinFormsUI.Resources.DocumentWindow.CloseEnabled.bmp
+D:\LFT-LAB\WinFormsUI\obj\Release\EMILAB.WinFormsUI.Resources.DocumentWindow.ScrollLeftDisabled.bmp
+D:\LFT-LAB\WinFormsUI\obj\Release\EMILAB.WinFormsUI.Resources.DocumentWindow.ScrollLeftEnabled.bmp
+D:\LFT-LAB\WinFormsUI\obj\Release\EMILAB.WinFormsUI.Resources.DocumentWindow.ScrollRightDisabled.bmp
+D:\LFT-LAB\WinFormsUI\obj\Release\EMILAB.WinFormsUI.Resources.DocumentWindow.ScrollRightEnabled.bmp
+D:\LFT-LAB\WinFormsUI\obj\Release\EMILAB.WinFormsUI.Strings.resources
+D:\LFT-LAB\WinFormsUI\obj\Release\EMILAB.WinFormsUI.Strings.zh-CN.resources
+D:\LFT-LAB\WinFormsUI\obj\Release\EMILAB.WinFormsUI.Content.resources
+D:\LFT-LAB\WinFormsUI\obj\Release\EMILAB.WinFormsUI.DockManager.resources
+D:\LFT-LAB\WinFormsUI\obj\Release\EMILAB.WinFormsUI.FloatWindow.resources
+D:\LFT-LAB\WinFormsUI\obj\Release\EMILAB.WinFormsUI.HiddenMdiChild.resources
+D:\LFT-LAB\WinFormsUI\obj\Release\EMILAB.WinFormsUI.TabWindow.resources
+D:\LFT-LAB\WinFormsUI\obj\Release\WinFormsUI.csproj.GenerateResource.Cache
+D:\LFT-LAB\WinFormsUI\obj\Release\zh-CN\EMILAB.WinFormsUI.resources.dll
+D:\LFT-LAB\WinFormsUI\obj\Release\EMILAB.WinFormsUI.dll
+D:\LFT-LAB\WinFormsUI\bin\Debug\EMILAB.WinFormsUI.dll
+D:\LFT-LAB\WinFormsUI\bin\Debug\EMILAB.WinFormsUI.pdb
+D:\LFT-LAB\WinFormsUI\bin\Debug\zh-CN\EMILAB.WinFormsUI.resources.dll
+D:\LFT-LAB\WinFormsUI\obj\Debug\ResolveAssemblyReference.cache
+D:\LFT-LAB\WinFormsUI\obj\Debug\EMILAB.WinFormsUI.Resources.DockWindow.AutoHideNo.bmp
+D:\LFT-LAB\WinFormsUI\obj\Debug\EMILAB.WinFormsUI.Resources.DockWindow.AutoHideYes.bmp
+D:\LFT-LAB\WinFormsUI\obj\Debug\EMILAB.WinFormsUI.Resources.DockWindow.CloseDisabled.bmp
+D:\LFT-LAB\WinFormsUI\obj\Debug\EMILAB.WinFormsUI.Resources.DockWindow.CloseEnabled.bmp
+D:\LFT-LAB\WinFormsUI\obj\Debug\EMILAB.WinFormsUI.Resources.DocumentWindow.CloseDisabled.bmp
+D:\LFT-LAB\WinFormsUI\obj\Debug\EMILAB.WinFormsUI.Resources.DocumentWindow.CloseEnabled.bmp
+D:\LFT-LAB\WinFormsUI\obj\Debug\EMILAB.WinFormsUI.Resources.DocumentWindow.ScrollLeftDisabled.bmp
+D:\LFT-LAB\WinFormsUI\obj\Debug\EMILAB.WinFormsUI.Resources.DocumentWindow.ScrollLeftEnabled.bmp
+D:\LFT-LAB\WinFormsUI\obj\Debug\EMILAB.WinFormsUI.Resources.DocumentWindow.ScrollRightDisabled.bmp
+D:\LFT-LAB\WinFormsUI\obj\Debug\EMILAB.WinFormsUI.Resources.DocumentWindow.ScrollRightEnabled.bmp
+D:\LFT-LAB\WinFormsUI\obj\Debug\EMILAB.WinFormsUI.Strings.resources
+D:\LFT-LAB\WinFormsUI\obj\Debug\EMILAB.WinFormsUI.Strings.zh-CN.resources
+D:\LFT-LAB\WinFormsUI\obj\Debug\EMILAB.WinFormsUI.Content.resources
+D:\LFT-LAB\WinFormsUI\obj\Debug\EMILAB.WinFormsUI.DockManager.resources
+D:\LFT-LAB\WinFormsUI\obj\Debug\EMILAB.WinFormsUI.FloatWindow.resources
+D:\LFT-LAB\WinFormsUI\obj\Debug\EMILAB.WinFormsUI.HiddenMdiChild.resources
+D:\LFT-LAB\WinFormsUI\obj\Debug\EMILAB.WinFormsUI.TabWindow.resources
+D:\LFT-LAB\WinFormsUI\obj\Debug\WinFormsUI.csproj.GenerateResource.Cache
+D:\LFT-LAB\WinFormsUI\obj\Debug\zh-CN\EMILAB.WinFormsUI.resources.dll
+D:\LFT-LAB\WinFormsUI\obj\Debug\EMILAB.WinFormsUI.dll
+D:\LFT-LAB\WinFormsUI\obj\Debug\EMILAB.WinFormsUI.pdb

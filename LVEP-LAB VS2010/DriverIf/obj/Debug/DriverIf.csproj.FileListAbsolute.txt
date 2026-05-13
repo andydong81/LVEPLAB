@@ -1,0 +1,9 @@
+D:\work\LEVP\new\LVEP-LAB VS2010\DriverIf\bin\Debug\DriverIf.dll
+D:\work\LEVP\new\LVEP-LAB VS2010\DriverIf\bin\Debug\DriverIf.pdb
+D:\work\LEVP\new\LVEP-LAB VS2010\DriverIf\bin\Debug\Ivi.Visa.Interop.dll
+D:\work\LEVP\new\LVEP-LAB VS2010\DriverIf\bin\Debug\NationalInstruments.Common.Native.dll
+D:\work\LEVP\new\LVEP-LAB VS2010\DriverIf\bin\Debug\NationalInstruments.NI4882.dll
+D:\work\LEVP\new\LVEP-LAB VS2010\DriverIf\bin\Debug\NationalInstruments.VisaNS.dll
+D:\work\LEVP\new\LVEP-LAB VS2010\DriverIf\obj\Debug\DriverIf.csprojResolveAssemblyReference.cache
+D:\work\LEVP\new\LVEP-LAB VS2010\DriverIf\obj\Debug\DriverIf.dll
+D:\work\LEVP\new\LVEP-LAB VS2010\DriverIf\obj\Debug\DriverIf.pdb

@@ -1,0 +1,302 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!-- 
+    Microsoft ResX Schema 
+    
+    Version 2.0
+    
+    The primary goals of this format is to allow a simple XML format 
+    that is mostly human readable. The generation and parsing of the 
+    various data types are done through the TypeConverter classes 
+    associated with the data types.
+    
+    Example:
+    
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+                
+    There are any number of "resheader" rows that contain simple 
+    name/value pairs.
+    
+    Each data row contains a name, and value. The row also contains a 
+    type or mimetype. Type corresponds to a .NET class that support 
+    text/value conversion through the TypeConverter architecture. 
+    Classes that don't support this are serialized and stored with the 
+    mimetype set.
+    
+    The mimetype is used for serialized objects, and tells the 
+    ResXResourceReader how to depersist the object. This is currently not 
+    extensible. For a given mimetype the value must be set accordingly:
+    
+    Note - application/x-microsoft.net.object.binary.base64 is the format 
+    that the ResXResourceWriter will generate, however the reader can 
+    read any of the formats listed below.
+    
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+    
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array 
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="label10.Text" xml:space="preserve">
+    <value>周期间隔时间(s)：</value>
+  </data>
+  <data name="label8.Text" xml:space="preserve">
+    <value>测试后保持时间(s)：</value>
+  </data>
+  <data name="label9.Text" xml:space="preserve">
+    <value>周期间隔电压(V)：</value>
+  </data>
+  <data name="label6.Text" xml:space="preserve">
+    <value>测试后电压(V):</value>
+  </data>
+  <assembly alias="System.Drawing" name="System.Drawing, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a" />
+  <data name="label2.Size" type="System.Drawing.Size, System.Drawing">
+    <value>53, 12</value>
+  </data>
+  <data name="label2.Text" xml:space="preserve">
+    <value>信号源：</value>
+  </data>
+  <data name="label4.Location" type="System.Drawing.Point, System.Drawing">
+    <value>572, 9</value>
+  </data>
+  <data name="label4.Size" type="System.Drawing.Size, System.Drawing">
+    <value>65, 12</value>
+  </data>
+  <data name="label4.Text" xml:space="preserve">
+    <value>周期个数：</value>
+  </data>
+  <data name="nudPeriods.Location" type="System.Drawing.Point, System.Drawing">
+    <value>643, 4</value>
+  </data>
+  <data name="nudPeriods.Size" type="System.Drawing.Size, System.Drawing">
+    <value>71, 21</value>
+  </data>
+  <data name="label7.Text" xml:space="preserve">
+    <value>上电电压(V)：</value>
+  </data>
+  <data name="tbSG.Location" type="System.Drawing.Point, System.Drawing">
+    <value>86, 4</value>
+  </data>
+  <data name="label3.Text" xml:space="preserve">
+    <value>上电时长(s)：</value>
+  </data>
+  <data name="btnOpen.Location" type="System.Drawing.Point, System.Drawing">
+    <value>298, 2</value>
+  </data>
+  <data name="btnView.Location" type="System.Drawing.Point, System.Drawing">
+    <value>352, 1</value>
+  </data>
+  <data name="btnView.Text" xml:space="preserve">
+    <value>查看</value>
+  </data>
+  <data name="nudPortNum.Location" type="System.Drawing.Point, System.Drawing">
+    <value>488, 6</value>
+  </data>
+  <assembly alias="System.Windows.Forms" name="System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" />
+  <data name="label1.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="label1.Location" type="System.Drawing.Point, System.Drawing">
+    <value>429, 8</value>
+  </data>
+  <data name="label1.Size" type="System.Drawing.Size, System.Drawing">
+    <value>53, 12</value>
+  </data>
+  <data name="label1.Text" xml:space="preserve">
+    <value>端口号：</value>
+  </data>
+  <data name="label5.Location" type="System.Drawing.Point, System.Drawing">
+    <value>530, 41</value>
+  </data>
+  <data name="label5.Size" type="System.Drawing.Size, System.Drawing">
+    <value>77, 12</value>
+  </data>
+  <data name="label5.Text" xml:space="preserve">
+    <value>信号衰减(%):</value>
+  </data>
+  <data name="rbStepTime.Location" type="System.Drawing.Point, System.Drawing">
+    <value>259, 38</value>
+  </data>
+  <data name="rbStepTime.Size" type="System.Drawing.Size, System.Drawing">
+    <value>125, 16</value>
+  </data>
+  <data name="rbStepTime.Text" xml:space="preserve">
+    <value>采样间隔时间(ms):</value>
+  </data>
+  <data name="rbTotalPoints.Location" type="System.Drawing.Point, System.Drawing">
+    <value>5, 38</value>
+  </data>
+  <data name="rbTotalPoints.Size" type="System.Drawing.Size, System.Drawing">
+    <value>83, 16</value>
+  </data>
+  <data name="rbTotalPoints.Text" xml:space="preserve">
+    <value>总的点数：</value>
+  </data>
+  <data name="btnAdd.Size" type="System.Drawing.Size, System.Drawing">
+    <value>123, 24</value>
+  </data>
+  <data name="btnAdd.Text" xml:space="preserve">
+    <value>在选定波形之后插入</value>
+  </data>
+  <data name="btnRefresh.Location" type="System.Drawing.Point, System.Drawing">
+    <value>502, 5</value>
+  </data>
+  <data name="btnRefresh.Size" type="System.Drawing.Size, System.Drawing">
+    <value>114, 23</value>
+  </data>
+  <data name="btnRefresh.Text" xml:space="preserve">
+    <value>刷新波形图</value>
+  </data>
+  <data name="btnRight.Image" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+    <value>
+        iVBORw0KGgoAAAANSUhEUgAAACAAAAAUCAYAAADskT9PAAAABGdBTUEAALGOfPtRkwAAACBjSFJNAAB6
+        JQAAgIMAAPn/AACA6QAAdTAAAOpgAAA6mAAAF2+SX8VGAAAACXBIWXMAAAsMAAALDAE/QCLIAAAEYUlE
+        QVRIS7WVe1DUVRTHLwvs8gZBJ3YlJFiQlQwRpAWiCFJDwEpSAoWxSYqnG4SRuP1RgSyygCDP8jUIC8Su
+        u4Ijjm2kTdYUY9NMg8gjhGCXXZRpNYdp+ud07k/YEGQhqjvzmd/+fvfec77nce8SMjN8ow4R97CcBczO
+        z33yfCOcQ1Mvcp7gh5GAVwrJNtFl4vPie8TSyoGsct9CPJ/LIsHJTYQXkETMWBbE2oVPXDbEk42JcuIm
+        zGZMWdqsedT0YgJsXLznLmThi3VS6eg3KZ98d84jPHvrhpfFtv+rgKcijhBH95BZEWz8wd0pvgHXex/A
+        KbVhemeO6nx42sUdHqEZFnTRf54BWhYPFLHaN5aBZiA6/wc4c3kS1D/eA/VP0yBp6rsXm9Op4kcWxDhw
+        N1r80xKYoVG2YOsHxV4RhygSr4j3F+D9kliClKwTplZGvHsdJC0aKGnVQEOnDrq+N0BXz32QyjX3o7K6
+        FJ7horigvY0Wrv4JTOaW6gFLXLMmMrcHZFcNDC0maL32O5z7Qgdln2tBihQ1j0OxTAO1qglovzYFF741
+        wOGTQ9ORaQr1k8K0581tubZsB57JJqR1dQtNvwqlbRqGouYxkxzF+aOyh3zc+CvDR42jzJMKk389hSXS
+        Q17dIESJultWCXbvsPPcbr/YKeBQAcGpaiYiypHTt5fNh2duwyxiuu8UZQSqlFqQdd+Fug4dZNeOGTbv
+        rlb5xLfGcwNTzecfQ0bApv1XjALyPxuGFfMp7kXy6odBfHoEjiu0cPLSJFSoDJBS2DMdkNisdHs2M8ac
+        bU/9MoMR4Lf3klFATu0QrJTcOXtFNUMgqhmEAsxKpWIC6jvvQKFsAiJzbzzgxzbso81vFLA+odMoIOvE
+        AKyUTNybUdUPGZX9kF09yGThWJsW0cPB6mHYJur+zSe6rMWOGxiMzm2MAjx3KY0C3pLehOXyTsUtmOVA
+        WR9Q0tD5YeyDcrkWyhV3QFQ7Ci+kX5lyDSlQclyFuwgxc0fHtghzeTElcIuTGwWkH78Fy+XN0j7YX3IT
+        kot7Ged59b9AmVwH0nYtHKwZR8df6pyD8mXmqzcnoh8e4ohYIfRa/7sHXKMVUN0xxVClumsapR6O4SVE
+        SSr6GZIlvZBbN4THchwq5HrIxABC3v7qD6dnMhuJ46Y3CItDI6b1ptCL75FBP651Ci0b8Y6pH0PG18c1
+        mEIjSLgA5e0TDLTJJK20xnjcqgYgYF+HwXmLuI1YcV9DX15o2x6hl50x4vkC6Ll0ImbmmB6WL+KHPL0I
+        /vhdaBt+FiOdgBOqSUy1DlKlAxCU0mmw8c9vZzkHvoqO1zE2H0a8qOO5QqgI2gvWCO3Mx0GbhhrlW4ed
+        xaj1cEDaD4I953Uc36wWYiN4nZixqeMFNZ4f8b95pyLXWoQ0/em3R65n8dObiUMA/cehNbabCWJZEa9U
+        BD02LoQXl0wsvbZjhrkz2Xpsc63UyVL7aEPNDlq6BV29lIG5838Bixd7H1ufjOYAAAAASUVORK5CYII=
+</value>
+  </data>
+  <data name="btnRight.Location" type="System.Drawing.Point, System.Drawing">
+    <value>676, 4</value>
+  </data>
+  <data name="btnLeft.Image" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+    <value>
+        iVBORw0KGgoAAAANSUhEUgAAACAAAAAUCAYAAADskT9PAAAABGdBTUEAALGOfPtRkwAAACBjSFJNAAB6
+        JQAAgIMAAPn/AACA6QAAdTAAAOpgAAA6mAAAF2+SX8VGAAAACXBIWXMAAAsMAAALDAE/QCLIAAAD1UlE
+        QVRIS62WDUxTVxTHH632UShrjTNaBAdI5hdSFYUqiYtmQ1yALAOUhCAaRQcKTNFq6hBcFAWGFUrEgUpZ
+        VFpAECuKJGQYE7eoMcbFKMWCCqMFaXBhW6KJnp3z7HPpBqVFX/LLe70f5/3v/5x7XxnmA1wy/yWMX0iU
+        9AOEci+EyHuaeO4X+1alHLpdu66g8xbOliBC96JMYLSPPHSyfOFXaxLUHQ0VLYOvbvw2AnG5dwFDzUI8
+        JxDStSms1M9z7pr82Hj19YsljQN/Xb3zB7Qhp64MQrTqFgmY7lok90cJ5YqkmLU72wxH9H0vm28Ow+Vf
+        h+GkcQAK9b9zRO3+BYIiUkuRw8hBJH8M8gLCUw/YnRI4leI5JZCduWxr1MpNuqu5ut6/DR02qL9ugxPN
+        Vig41wdHzvfBD3X9UFLfD1Ut/aBr/9Mp1dhPfK66T27NdJIugWi6IiX6s/TWxpyKrtenrg2D/mcbaJus
+        cOhsL3z/0zO8v4VEECRiPMoarUCsSO8gAcGIt4MD7JRgVr5sR0xEck3zNo1p5KTRCrprz6H0ggUO1jyD
+        PN1Tjvyaf+HbXLmTW0R4WruDAA+hSOLtF5ERp9zccnFj4YM3xfVWLKznUIKDKbD6dA/s5zmDzxOEF7Bo
+        Y5uDANHsL7VJq3PuQV5NL1QYB6EMrc6tfgKqSjOofjTD3spu2Fv1/vACFiRfcRDgKfFdGh4cXXQ+Krt9
+        KFPbDUdr0ap6CxzA1e9BAbtOPIacCvN7wwuYs/6Sg4BJXDEIJgewM5Yn+kZ+17g6s+NFltYMmguDUIxp
+        yK1+CjtRRJa2C7LKuyC7/PE7uDYX4QUEfd30vyKk/ShCPmIYD3+B9NOEaUr12citrcPkSKH+rSPq008g
+        EwV8c7wTMkpNkFFmgm9RmKvwu8Q/tmH0XYACPBDWfqYHCqeGxcsUO2qVm1tH0jVdKGIAitARKsr00k5I
+        O/YIig39HCUo8FjTC6dosJ+QxzimYLTDiBwhIegI48d4fZIoC9tnWLrBOLT9uAmKDBYOFRYntyoUFZps
+        hAVx5T1I91jMxz7ELFMWmDBuEOI13qHMC6EDI4CRKuIli1T6sJRLti1Fj7jUlDUNgKbBAuyKM2TrKiQc
+        WTIGi7FdYT+EPranfTwNXD8vRMYI2CBGErJOHJJdG5LUbEsrfghH9RYQR+pIwDxkqn1lYryPBn0tqd6o
+        +Cnlbl00gSb7ILMYn4WJ4tA9dfMS6oYmKXWvsW22K7a69cYxBpMjtBKph5ANZNjgaMY3NhV/z0Codtxe
+        2URFkRCykqB/QuSO80/sf970D/FxPZb3u0/xAAAAAElFTkSuQmCC
+</value>
+  </data>
+  <data name="btnLeft.Location" type="System.Drawing.Point, System.Drawing">
+    <value>634, 4</value>
+  </data>
+  <data name="btnDelete.Location" type="System.Drawing.Point, System.Drawing">
+    <value>381, 5</value>
+  </data>
+  <data name="btnDelete.Size" type="System.Drawing.Size, System.Drawing">
+    <value>115, 23</value>
+  </data>
+  <data name="btnDelete.Text" xml:space="preserve">
+    <value>删除波形</value>
+  </data>
+  <data name="btnInsert.Location" type="System.Drawing.Point, System.Drawing">
+    <value>247, 5</value>
+  </data>
+  <data name="btnInsert.Size" type="System.Drawing.Size, System.Drawing">
+    <value>128, 23</value>
+  </data>
+  <data name="btnInsert.Text" xml:space="preserve">
+    <value>在选定波形之前插入</value>
+  </data>
+</root>

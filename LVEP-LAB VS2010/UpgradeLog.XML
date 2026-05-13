@@ -1,0 +1,609 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-stylesheet type='text/xsl' href='_UpgradeReport_Files/UpgradeReport.xslt'?><UpgradeLog>
+<Properties><Property Name="Solution" Value="LFT-LAB">
+</Property><Property Name="解决方案文件" Value="D:\LFT-LAB\LFT-LAB.sln">
+</Property><Property Name="用户选项文件" Value="D:\LFT-LAB\LFT-LAB.suo">
+</Property><Property Name="Date" Value="2022年7月26日">
+</Property><Property Name="Time" Value="11:23">
+</Property></Properties><Event ErrorLevel="0" Project="" Source="LFT-LAB.sln" Description="文件已成功备份为 D:\LFT-LAB\Backup\LFT-LAB.sln">
+</Event><Event ErrorLevel="0" Project="" Source="LFT-LAB.suo" Description="文件已成功备份为 D:\LFT-LAB\Backup\LFT-LAB.suo">
+</Event><Event ErrorLevel="0" Project="DriverIf" Source="DriverIf\DriverIf.csproj" Description="项目文件已成功备份为 D:\LFT-LAB\Backup\DriverIf\DriverIf.csproj">
+</Event><Event ErrorLevel="0" Project="DriverIf" Source="DriverIf\DriverIf.csproj.user" Description="项目用户文件成功备份为 D:\LFT-LAB\Backup\DriverIf\DriverIf.csproj.user">
+</Event><Event ErrorLevel="0" Project="DriverIf" Source="DriverIf\DriverIf.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\DriverIf\DriverIf.cs">
+</Event><Event ErrorLevel="0" Project="DriverIf" Source="DriverIf\USBCtrl.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\DriverIf\USBCtrl.cs">
+</Event><Event ErrorLevel="1" Project="DriverIf" Source="DriverIf\DriverIf.csproj" Description="您的项目以 .NET Framework 2.0 或 3.0 为目标。如果您的项目使用的程序集需要更新的 .NET Framework，则项目生成将失败。通过单击项目菜单上的“属性”，然后在“.NET Framework”下拉框中选择一个新版本，可以更改 .NET Framework 的版本。(在 Visual Basic 中，可在单击“高级编辑器选项...”按钮时显示的“编译”选项卡上找到此下拉框。)">
+</Event><Event ErrorLevel="0" Project="DriverIf" Source="DriverIf\DriverIf.csproj" Description="项目已成功转换">
+</Event><Event ErrorLevel="3" Project="DriverIf" Source="DriverIf\DriverIf.csproj" Description="Converted">
+</Event><Event ErrorLevel="0" Project="MONITORDRIVERS" Source="MONITORDRIVERS\MONITORDRIVERS.csproj" Description="项目文件已成功备份为 D:\LFT-LAB\Backup\MONITORDRIVERS\MONITORDRIVERS.csproj">
+</Event><Event ErrorLevel="0" Project="MONITORDRIVERS" Source="MONITORDRIVERS\Angilent34401A.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\MONITORDRIVERS\Angilent34401A.cs">
+</Event><Event ErrorLevel="0" Project="MONITORDRIVERS" Source="MONITORDRIVERS\Angilent34420A.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\MONITORDRIVERS\Angilent34420A.cs">
+</Event><Event ErrorLevel="0" Project="MONITORDRIVERS" Source="MONITORDRIVERS\CD-RVS.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\MONITORDRIVERS\CD-RVS.cs">
+</Event><Event ErrorLevel="0" Project="MONITORDRIVERS" Source="MONITORDRIVERS\Agilent34410A.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\MONITORDRIVERS\Agilent34410A.cs">
+</Event><Event ErrorLevel="0" Project="MONITORDRIVERS" Source="MONITORDRIVERS\CD-RV6.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\MONITORDRIVERS\CD-RV6.cs">
+</Event><Event ErrorLevel="0" Project="MONITORDRIVERS" Source="MONITORDRIVERS\PRD_300x_New.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\MONITORDRIVERS\PRD_300x_New.cs">
+</Event><Event ErrorLevel="0" Project="MONITORDRIVERS" Source="MONITORDRIVERS\RTO 1022.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\MONITORDRIVERS\RTO 1022.cs">
+</Event><Event ErrorLevel="0" Project="MONITORDRIVERS" Source="MONITORDRIVERS\RTM 2032.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\MONITORDRIVERS\RTM 2032.cs">
+</Event><Event ErrorLevel="0" Project="MONITORDRIVERS" Source="MONITORDRIVERS\PRD_300x.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\MONITORDRIVERS\PRD_300x.cs">
+</Event><Event ErrorLevel="0" Project="MONITORDRIVERS" Source="MONITORDRIVERS\PRD_240x.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\MONITORDRIVERS\PRD_240x.cs">
+</Event><Event ErrorLevel="0" Project="MONITORDRIVERS" Source="MONITORDRIVERS\HP_54520A.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\MONITORDRIVERS\HP_54520A.cs">
+</Event><Event ErrorLevel="0" Project="MONITORDRIVERS" Source="MONITORDRIVERS\DSOX3034A.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\MONITORDRIVERS\DSOX3034A.cs">
+</Event><Event ErrorLevel="0" Project="MONITORDRIVERS" Source="MONITORDRIVERS\RTM 1054.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\MONITORDRIVERS\RTM 1054.cs">
+</Event><Event ErrorLevel="0" Project="MONITORDRIVERS" Source="MONITORDRIVERS\MonGeneric.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\MONITORDRIVERS\MonGeneric.cs">
+</Event><Event ErrorLevel="0" Project="MONITORDRIVERS" Source="MONITORDRIVERS\Utils.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\MONITORDRIVERS\Utils.cs">
+</Event><Event ErrorLevel="0" Project="MONITORDRIVERS" Source="MONITORDRIVERS\LogicVM.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\MONITORDRIVERS\LogicVM.cs">
+</Event><Event ErrorLevel="0" Project="MONITORDRIVERS" Source="MONITORDRIVERS\Properties\AssemblyInfo.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\MONITORDRIVERS\Properties\AssemblyInfo.cs">
+</Event><Event ErrorLevel="1" Project="MONITORDRIVERS" Source="MONITORDRIVERS\MONITORDRIVERS.csproj" Description="您的项目以 .NET Framework 2.0 或 3.0 为目标。如果您的项目使用的程序集需要更新的 .NET Framework，则项目生成将失败。通过单击项目菜单上的“属性”，然后在“.NET Framework”下拉框中选择一个新版本，可以更改 .NET Framework 的版本。(在 Visual Basic 中，可在单击“高级编辑器选项...”按钮时显示的“编译”选项卡上找到此下拉框。)">
+</Event><Event ErrorLevel="0" Project="MONITORDRIVERS" Source="MONITORDRIVERS\MONITORDRIVERS.csproj" Description="项目已成功转换">
+</Event><Event ErrorLevel="3" Project="MONITORDRIVERS" Source="MONITORDRIVERS\MONITORDRIVERS.csproj" Description="Converted">
+</Event><Event ErrorLevel="0" Project="SGDRIVERS" Source="SGDRIVERS\SGDRIVERS.csproj" Description="项目文件已成功备份为 D:\LFT-LAB\Backup\SGDRIVERS\SGDRIVERS.csproj">
+</Event><Event ErrorLevel="0" Project="SGDRIVERS" Source="SGDRIVERS\Angilent33220.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\SGDRIVERS\Angilent33220.cs">
+</Event><Event ErrorLevel="0" Project="SGDRIVERS" Source="SGDRIVERS\Angilent33500B.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\SGDRIVERS\Angilent33500B.cs">
+</Event><Event ErrorLevel="0" Project="SGDRIVERS" Source="SGDRIVERS\Angilent33521B.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\SGDRIVERS\Angilent33521B.cs">
+</Event><Event ErrorLevel="0" Project="SGDRIVERS" Source="SGDRIVERS\AWG2500.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\SGDRIVERS\AWG2500.cs">
+</Event><Event ErrorLevel="0" Project="SGDRIVERS" Source="SGDRIVERS\NSG5500.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\SGDRIVERS\NSG5500.cs">
+</Event><Event ErrorLevel="0" Project="SGDRIVERS" Source="SGDRIVERS\TTG_A12C.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\SGDRIVERS\TTG_A12C.cs">
+</Event><Event ErrorLevel="0" Project="SGDRIVERS" Source="SGDRIVERS\IT-M3902C.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\SGDRIVERS\IT-M3902C.cs">
+</Event><Event ErrorLevel="0" Project="SGDRIVERS" Source="SGDRIVERS\PFS-3016.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\SGDRIVERS\PFS-3016.cs">
+</Event><Event ErrorLevel="0" Project="SGDRIVERS" Source="SGDRIVERS\Hantek1025G.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\SGDRIVERS\Hantek1025G.cs">
+</Event><Event ErrorLevel="0" Project="SGDRIVERS" Source="SGDRIVERS\RS_HMF2525.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\SGDRIVERS\RS_HMF2525.cs">
+</Event><Event ErrorLevel="0" Project="SGDRIVERS" Source="SGDRIVERS\DDS3005.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\SGDRIVERS\DDS3005.cs">
+</Event><Event ErrorLevel="0" Project="SGDRIVERS" Source="SGDRIVERS\HAMEG.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\SGDRIVERS\HAMEG.cs">
+</Event><Event ErrorLevel="0" Project="SGDRIVERS" Source="SGDRIVERS\Properties\AssemblyInfo.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\SGDRIVERS\Properties\AssemblyInfo.cs">
+</Event><Event ErrorLevel="0" Project="SGDRIVERS" Source="SGDRIVERS\LogicSG.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\SGDRIVERS\LogicSG.cs">
+</Event><Event ErrorLevel="0" Project="SGDRIVERS" Source="SGDRIVERS\SGGeneric.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\SGDRIVERS\SGGeneric.cs">
+</Event><Event ErrorLevel="0" Project="SGDRIVERS" Source="SGDRIVERS\SMC100A.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\SGDRIVERS\SMC100A.cs">
+</Event><Event ErrorLevel="0" Project="SGDRIVERS" Source="SGDRIVERS\Utils.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\SGDRIVERS\Utils.cs">
+</Event><Event ErrorLevel="1" Project="SGDRIVERS" Source="SGDRIVERS\SGDRIVERS.csproj" Description="您的项目以 .NET Framework 2.0 或 3.0 为目标。如果您的项目使用的程序集需要更新的 .NET Framework，则项目生成将失败。通过单击项目菜单上的“属性”，然后在“.NET Framework”下拉框中选择一个新版本，可以更改 .NET Framework 的版本。(在 Visual Basic 中，可在单击“高级编辑器选项...”按钮时显示的“编译”选项卡上找到此下拉框。)">
+</Event><Event ErrorLevel="0" Project="SGDRIVERS" Source="SGDRIVERS\SGDRIVERS.csproj" Description="项目已成功转换">
+</Event><Event ErrorLevel="3" Project="SGDRIVERS" Source="SGDRIVERS\SGDRIVERS.csproj" Description="Converted">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\LFT-LAB.csproj" Description="项目文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\LFT-LAB.csproj">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\LFT-LAB.csproj.user" Description="项目用户文件成功备份为 D:\LFT-LAB\Backup\WinApp1\LFT-LAB.csproj.user">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\AccountForm.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\AccountForm.cs">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\AccountForm.Designer.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\AccountForm.Designer.cs">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\NGS5500.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\NGS5500.cs">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\ReportChangCheng\AddMultiLineObjDialog.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\ReportChangCheng\AddMultiLineObjDialog.cs">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\ReportChangCheng\AddMultiLineObjDialog.Designer.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\ReportChangCheng\AddMultiLineObjDialog.Designer.cs">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\ReportChangCheng\ChangChengReportTmpl.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\ReportChangCheng\ChangChengReportTmpl.cs">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\ReportChangCheng\ChangChengReportTmpl.designer.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\ReportChangCheng\ChangChengReportTmpl.designer.cs">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\ReportChangCheng\OpenTestTmpl.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\ReportChangCheng\OpenTestTmpl.cs">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\ReportChangCheng\OpenTestTmpl.designer.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\ReportChangCheng\OpenTestTmpl.designer.cs">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\ReportChangCheng\DeviationTmpl.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\ReportChangCheng\DeviationTmpl.cs">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\ReportChangCheng\DeviationTmpl.designer.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\ReportChangCheng\DeviationTmpl.designer.cs">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\ReportChangCheng\ReverseVoltageTmpl.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\ReportChangCheng\ReverseVoltageTmpl.cs">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\ReportChangCheng\ReverseVoltageTmpl.designer.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\ReportChangCheng\ReverseVoltageTmpl.designer.cs">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\ReportChangCheng\LoadDumpTmpl.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\ReportChangCheng\LoadDumpTmpl.cs">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\ReportChangCheng\LoadDumpTmpl.designer.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\ReportChangCheng\LoadDumpTmpl.designer.cs">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\ReportChangCheng\SpireDoc.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\ReportChangCheng\SpireDoc.cs">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\ReportChangCheng\StartProfileTmpl.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\ReportChangCheng\StartProfileTmpl.cs">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\ReportChangCheng\StartProfileTmpl.designer.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\ReportChangCheng\StartProfileTmpl.designer.cs">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\ReportChangCheng\DropResetTmpl.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\ReportChangCheng\DropResetTmpl.cs">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\ReportChangCheng\DropResetTmpl.designer.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\ReportChangCheng\DropResetTmpl.designer.cs">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\ReportChangCheng\MomentaryDropTmpl.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\ReportChangCheng\MomentaryDropTmpl.cs">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\ReportChangCheng\MomentaryDropTmpl.designer.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\ReportChangCheng\MomentaryDropTmpl.designer.cs">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\ReportChangCheng\SlowDecreaseIncreaseTmpl.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\ReportChangCheng\SlowDecreaseIncreaseTmpl.cs">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\ReportChangCheng\SlowDecreaseIncreaseTmpl.designer.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\ReportChangCheng\SlowDecreaseIncreaseTmpl.designer.cs">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\ReportChangCheng\SuperImposedACTmpl.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\ReportChangCheng\SuperImposedACTmpl.cs">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\ReportChangCheng\SuperImposedACTmpl.designer.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\ReportChangCheng\SuperImposedACTmpl.designer.cs">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\ReportChangCheng\OverVoltageTmpl.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\ReportChangCheng\OverVoltageTmpl.cs">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\ReportChangCheng\OverVoltageTmpl.designer.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\ReportChangCheng\OverVoltageTmpl.designer.cs">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\ReportChangCheng\DCTestTmpl.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\ReportChangCheng\DCTestTmpl.cs">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\ReportChangCheng\DCTestTmpl.designer.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\ReportChangCheng\DCTestTmpl.designer.cs">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\ReportChangCheng\ShowImageForm.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\ReportChangCheng\ShowImageForm.cs">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\ReportChangCheng\ShowImageForm.Designer.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\ReportChangCheng\ShowImageForm.Designer.cs">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\Report\AddDeviationDialog.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\Report\AddDeviationDialog.cs">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\Report\AddDeviationDialog.Designer.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\Report\AddDeviationDialog.Designer.cs">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\Report\DeviationList.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\Report\DeviationList.cs">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\Report\DocGenerate.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\Report\DocGenerate.cs">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\Report\ReportCI220TestResult_UC.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\Report\ReportCI220TestResult_UC.cs">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\Report\ReportCI220TestResult_UC.Designer.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\Report\ReportCI220TestResult_UC.Designer.cs">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\Report\ReportCI220Tmpl.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\Report\ReportCI220Tmpl.cs">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\Report\ReportCI220Tmpl.Designer.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\Report\ReportCI220Tmpl.Designer.cs">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\Report\SampleSelection.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\Report\SampleSelection.cs">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\Report\SampleSelection.Designer.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\Report\SampleSelection.Designer.cs">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\Report\StartTest.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\Report\StartTest.cs">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\Report\TestCondition_US.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\Report\TestCondition_US.cs">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\Report\TestCondition_US.Designer.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\Report\TestCondition_US.Designer.cs">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\Report\TestStandard.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\Report\TestStandard.cs">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\SampleInfoTmpl.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\SampleInfoTmpl.cs">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\SampleInfoTmpl.Designer.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\SampleInfoTmpl.Designer.cs">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\TestDeviceTmpl.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\TestDeviceTmpl.cs">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\TestDeviceTmpl.Designer.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\TestDeviceTmpl.Designer.cs">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\AWG.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\AWG.cs">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\Compare.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\Compare.cs">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\Const.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\Const.cs">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\CustomWaveFormTest.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\CustomWaveFormTest.cs">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\CustomWaveFormTest.Designer.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\CustomWaveFormTest.Designer.cs">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\CustomWaveForms\LineForm.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\CustomWaveForms\LineForm.cs">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\CustomWaveForms\LineForm.Designer.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\CustomWaveForms\LineForm.Designer.cs">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\CustomWaveForms\ButtonEx.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\CustomWaveForms\ButtonEx.cs">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\CustomWaveForms\PolyLineForm.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\CustomWaveForms\PolyLineForm.cs">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\CustomWaveForms\PolyLineForm.Designer.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\CustomWaveForms\PolyLineForm.Designer.cs">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\CustomWaveForms\PulseForm.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\CustomWaveForms\PulseForm.cs">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\CustomWaveForms\PulseForm.Designer.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\CustomWaveForms\PulseForm.Designer.cs">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\CustomWaveForms\SineForm.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\CustomWaveForms\SineForm.cs">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\CustomWaveForms\SineForm.Designer.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\CustomWaveForms\SineForm.Designer.cs">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\CustomWaveForms\TransientPulseForm.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\CustomWaveForms\TransientPulseForm.cs">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\CustomWaveForms\TransientPulseForm.Designer.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\CustomWaveForms\TransientPulseForm.Designer.cs">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\CustomWaveForms\TriangleForm.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\CustomWaveForms\TriangleForm.cs">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\CustomWaveForms\TriangleForm.Designer.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\CustomWaveForms\TriangleForm.Designer.cs">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\CustomWave_UC.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\CustomWave_UC.cs">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\CustomWave_UC.Designer.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\CustomWave_UC.Designer.cs">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\Devices\AmplifierForm.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\Devices\AmplifierForm.cs">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\Devices\AmplifierForm.Designer.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\Devices\AmplifierForm.Designer.cs">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\Devices\Factor.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\Devices\Factor.cs">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\Devices\Factor.Designer.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\Devices\Factor.Designer.cs">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\Devices\General.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\Devices\General.cs">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\Devices\General.Designer.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\Devices\General.Designer.cs">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\Devices\OcsilloscopeForm.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\Devices\OcsilloscopeForm.cs">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\Devices\OcsilloscopeForm.Designer.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\Devices\OcsilloscopeForm.Designer.cs">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\Devices\RemoteCtrl.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\Devices\RemoteCtrl.cs">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\Devices\RemoteCtrl.Designer.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\Devices\RemoteCtrl.Designer.cs">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\Devices\SignalGeneratorForm.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\Devices\SignalGeneratorForm.cs">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\Devices\SignalGeneratorForm.Designer.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\Devices\SignalGeneratorForm.Designer.cs">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\EMSChart.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\EMSChart.cs">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\EMSChart.designer.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\EMSChart.designer.cs">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\GlobalCfgForm.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\GlobalCfgForm.cs">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\GlobalCfgForm.Designer.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\GlobalCfgForm.Designer.cs">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\PowerSupplyDialog.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\PowerSupplyDialog.cs">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\PowerSupplyDialog.Designer.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\PowerSupplyDialog.Designer.cs">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\RefLevel.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\RefLevel.cs">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\RefLevel.designer.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\RefLevel.designer.cs">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\RefLevelForm.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\RefLevelForm.cs">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\RefLevelForm.Designer.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\RefLevelForm.Designer.cs">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\RTFGenerator.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\RTFGenerator.cs">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\SetChartRangeDialog.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\SetChartRangeDialog.cs">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\SetChartRangeDialog.Designer.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\SetChartRangeDialog.Designer.cs">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\ShutDownForm.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\ShutDownForm.cs">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\ShutDownForm.Designer.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\ShutDownForm.Designer.cs">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\UserControls\LevelRange.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\UserControls\LevelRange.cs">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\UserControls\LevelRange.Designer.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\UserControls\LevelRange.Designer.cs">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\UserControls\Time.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\UserControls\Time.cs">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\UserControls\Time.Designer.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\UserControls\Time.Designer.cs">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\VISA32.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\VISA32.cs">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\UserControls\WaveForms\7637-2\ISO7637-2-Pulse1.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\UserControls\WaveForms\7637-2\ISO7637-2-Pulse1.cs">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\UserControls\WaveForms\7637-2\ISO7637-2-Pulse1.Designer.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\UserControls\WaveForms\7637-2\ISO7637-2-Pulse1.Designer.cs">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\UserControls\WaveForms\CATL\CATL_7637_4.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\UserControls\WaveForms\CATL\CATL_7637_4.cs">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\UserControls\WaveForms\CATL\CATL_7637_4.Designer.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\UserControls\WaveForms\CATL\CATL_7637_4.Designer.cs">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\UserControls\WaveForms\CATL\CATL Ripple.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\UserControls\WaveForms\CATL\CATL Ripple.cs">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\UserControls\WaveForms\CATL\CATL Ripple.Designer.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\UserControls\WaveForms\CATL\CATL Ripple.Designer.cs">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\UserControls\WaveForms\ChangAn\ChangAn Pulse7C.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\UserControls\WaveForms\ChangAn\ChangAn Pulse7C.cs">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\UserControls\WaveForms\ChangAn\ChangAn Pulse7C.Designer.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\UserControls\WaveForms\ChangAn\ChangAn Pulse7C.Designer.cs">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\UserControls\WaveForms\ChangAn\ChangAn Pulse7D.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\UserControls\WaveForms\ChangAn\ChangAn Pulse7D.cs">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\UserControls\WaveForms\ChangAn\ChangAn Pulse7D.Designer.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\UserControls\WaveForms\ChangAn\ChangAn Pulse7D.Designer.cs">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\UserControls\WaveForms\CATL\CATL square voltage.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\UserControls\WaveForms\CATL\CATL square voltage.cs">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\UserControls\WaveForms\CATL\CATL square voltage.Designer.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\UserControls\WaveForms\CATL\CATL square voltage.Designer.cs">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\UserControls\WaveForms\ChangCheng\CCSlowICC.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\UserControls\WaveForms\ChangCheng\CCSlowICC.cs">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\UserControls\WaveForms\ChangCheng\CCSlowICC.Designer.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\UserControls\WaveForms\ChangCheng\CCSlowICC.Designer.cs">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\UserControls\WaveForms\ChangCheng\OverCurrent.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\UserControls\WaveForms\ChangCheng\OverCurrent.cs">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\UserControls\WaveForms\ChangCheng\OverCurrent.Designer.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\UserControls\WaveForms\ChangCheng\OverCurrent.Designer.cs">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\UserControls\WaveForms\ChangCheng\ShortProtect.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\UserControls\WaveForms\ChangCheng\ShortProtect.cs">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\UserControls\WaveForms\ChangCheng\ShortProtect.Designer.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\UserControls\WaveForms\ChangCheng\ShortProtect.Designer.cs">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\UserControls\WaveForms\ChangCheng\OpenTest_E13.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\UserControls\WaveForms\ChangCheng\OpenTest_E13.cs">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\UserControls\WaveForms\ChangCheng\OpenTest_E13.Designer.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\UserControls\WaveForms\ChangCheng\OpenTest_E13.Designer.cs">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\UserControls\WaveForms\ChangCheng\GroundSupplyDeviation.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\UserControls\WaveForms\ChangCheng\GroundSupplyDeviation.cs">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\UserControls\WaveForms\ChangCheng\GroundSupplyDeviation.Designer.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\UserControls\WaveForms\ChangCheng\GroundSupplyDeviation.Designer.cs">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\UserControls\WaveForms\ChangCheng\ReversePowerSupply.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\UserControls\WaveForms\ChangCheng\ReversePowerSupply.cs">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\UserControls\WaveForms\ChangCheng\ReversePowerSupply.Designer.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\UserControls\WaveForms\ChangCheng\ReversePowerSupply.Designer.cs">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\UserControls\WaveForms\ChangCheng\LoadDump.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\UserControls\WaveForms\ChangCheng\LoadDump.cs">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\UserControls\WaveForms\ChangCheng\LoadDump.Designer.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\UserControls\WaveForms\ChangCheng\LoadDump.Designer.cs">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\UserControls\WaveForms\ChangCheng\CCFastCCC.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\UserControls\WaveForms\ChangCheng\CCFastCCC.cs">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\UserControls\WaveForms\ChangCheng\CCFastCCC.Designer.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\UserControls\WaveForms\ChangCheng\CCFastCCC.Designer.cs">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\UserControls\WaveForms\ChangCheng\StartProfile.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\UserControls\WaveForms\ChangCheng\StartProfile.cs">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\UserControls\WaveForms\ChangCheng\StartProfile.Designer.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\UserControls\WaveForms\ChangCheng\StartProfile.Designer.cs">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\UserControls\WaveForms\ChangCheng\VoltageDropReset.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\UserControls\WaveForms\ChangCheng\VoltageDropReset.cs">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\UserControls\WaveForms\ChangCheng\VoltageDropReset.Designer.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\UserControls\WaveForms\ChangCheng\VoltageDropReset.Designer.cs">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\UserControls\WaveForms\ChangCheng\ShortTimeInterrupt_E10.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\UserControls\WaveForms\ChangCheng\ShortTimeInterrupt_E10.cs">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\UserControls\WaveForms\ChangCheng\ShortTimeInterrupt_E10.Designer.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\UserControls\WaveForms\ChangCheng\ShortTimeInterrupt_E10.Designer.cs">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\UserControls\WaveForms\ChangCheng\MomentaryDrop.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\UserControls\WaveForms\ChangCheng\MomentaryDrop.cs">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\UserControls\WaveForms\ChangCheng\MomentaryDrop.Designer.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\UserControls\WaveForms\ChangCheng\MomentaryDrop.Designer.cs">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\UserControls\WaveForms\ChangCheng\SlowIncreaseDecrease.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\UserControls\WaveForms\ChangCheng\SlowIncreaseDecrease.cs">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\UserControls\WaveForms\ChangCheng\SlowIncreaseDecrease.Designer.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\UserControls\WaveForms\ChangCheng\SlowIncreaseDecrease.Designer.cs">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\UserControls\WaveForms\ChangCheng\SuperImposedAV.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\UserControls\WaveForms\ChangCheng\SuperImposedAV.cs">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\UserControls\WaveForms\ChangCheng\SuperImposedAV.Designer.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\UserControls\WaveForms\ChangCheng\SuperImposedAV.Designer.cs">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\UserControls\WaveForms\ChangCheng\OverVoltage.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\UserControls\WaveForms\ChangCheng\OverVoltage.cs">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\UserControls\WaveForms\ChangCheng\OverVoltage.Designer.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\UserControls\WaveForms\ChangCheng\OverVoltage.Designer.cs">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\UserControls\WaveForms\ChangCheng\ShortTimeIntDataDialogForm.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\UserControls\WaveForms\ChangCheng\ShortTimeIntDataDialogForm.cs">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\UserControls\WaveForms\ChangCheng\ShortTimeIntDataDialogForm.Designer.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\UserControls\WaveForms\ChangCheng\ShortTimeIntDataDialogForm.Designer.cs">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\UserControls\WaveForms\ChangCheng\ShortTimeInterruption.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\UserControls\WaveForms\ChangCheng\ShortTimeInterruption.cs">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\UserControls\WaveForms\ChangCheng\ShortTimeInterruption.Designer.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\UserControls\WaveForms\ChangCheng\ShortTimeInterruption.Designer.cs">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\UserControls\WaveForms\ChangCheng\DataDialogForm.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\UserControls\WaveForms\ChangCheng\DataDialogForm.cs">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\UserControls\WaveForms\ChangCheng\DataDialogForm.Designer.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\UserControls\WaveForms\ChangCheng\DataDialogForm.Designer.cs">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\UserControls\WaveForms\ChangCheng\HV_Ripple.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\UserControls\WaveForms\ChangCheng\HV_Ripple.cs">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\UserControls\WaveForms\ChangCheng\HV_Ripple.Designer.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\UserControls\WaveForms\ChangCheng\HV_Ripple.Designer.cs">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\UserControls\WaveForms\CS_00054\SignalLintShortCircuit.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\UserControls\WaveForms\CS_00054\SignalLintShortCircuit.cs">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\UserControls\WaveForms\CS_00054\SignalLintShortCircuit.Designer.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\UserControls\WaveForms\CS_00054\SignalLintShortCircuit.Designer.cs">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\UserControls\WaveForms\EnviromentParms_UC.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\UserControls\WaveForms\EnviromentParms_UC.cs">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\UserControls\WaveForms\EnviromentParms_UC.Designer.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\UserControls\WaveForms\EnviromentParms_UC.Designer.cs">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\UserControls\WaveForms\FMC1278\AWG_CI230.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\UserControls\WaveForms\FMC1278\AWG_CI230.cs">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\UserControls\WaveForms\FMC1278\AWG_CI230.Designer.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\UserControls\WaveForms\FMC1278\AWG_CI230.Designer.cs">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\UserControls\WaveForms\FMC1278\SIG_CI250.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\UserControls\WaveForms\FMC1278\SIG_CI250.cs">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\UserControls\WaveForms\FMC1278\SIG_CI250.Designer.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\UserControls\WaveForms\FMC1278\SIG_CI250.Designer.cs">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\UserControls\WaveForms\FMC1278\PFS3001.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\UserControls\WaveForms\FMC1278\PFS3001.cs">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\UserControls\WaveForms\FMC1278\PFS3001.Designer.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\UserControls\WaveForms\FMC1278\PFS3001.Designer.cs">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\UserControls\WaveForms\FMC1278\CI250ParmsSelect.Dialog.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\UserControls\WaveForms\FMC1278\CI250ParmsSelect.Dialog.cs">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\UserControls\WaveForms\FMC1278\CI250ParmsSelect.Dialog.Designer.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\UserControls\WaveForms\FMC1278\CI250ParmsSelect.Dialog.Designer.cs">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\UserControls\WaveForms\FMC1278\CI250_Correction.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\UserControls\WaveForms\FMC1278\CI250_Correction.cs">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\UserControls\WaveForms\FMC1278\CI250_Correction.Designer.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\UserControls\WaveForms\FMC1278\CI250_Correction.Designer.cs">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\UserControls\WaveForms\FMC1278\CI260ParmsSelect.Dialog.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\UserControls\WaveForms\FMC1278\CI260ParmsSelect.Dialog.cs">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\UserControls\WaveForms\FMC1278\CI260ParmsSelect.Dialog.Designer.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\UserControls\WaveForms\FMC1278\CI260ParmsSelect.Dialog.Designer.cs">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\UserControls\WaveForms\FMC1278\TTG RI150Cali.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\UserControls\WaveForms\FMC1278\TTG RI150Cali.cs">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\UserControls\WaveForms\FMC1278\TTG RI150Cali.Designer.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\UserControls\WaveForms\FMC1278\TTG RI150Cali.Designer.cs">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\UserControls\WaveForms\FMC1278\TTG_A12C.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\UserControls\WaveForms\FMC1278\TTG_A12C.cs">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\UserControls\WaveForms\FMC1278\TTG_A12C.Designer.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\UserControls\WaveForms\FMC1278\TTG_A12C.Designer.cs">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\UserControls\WaveForms\FMC1278\DeviationDialogForm.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\UserControls\WaveForms\FMC1278\DeviationDialogForm.cs">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\UserControls\WaveForms\FMC1278\DeviationDialogForm.Designer.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\UserControls\WaveForms\FMC1278\DeviationDialogForm.Designer.cs">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\UserControls\WaveForms\FMC1278\ReportDialog.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\UserControls\WaveForms\FMC1278\ReportDialog.cs">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\UserControls\WaveForms\FMC1278\ReportDialog.Designer.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\UserControls\WaveForms\FMC1278\ReportDialog.Designer.cs">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\UserControls\WaveForms\FMC1278\SamplesSelectForm.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\UserControls\WaveForms\FMC1278\SamplesSelectForm.cs">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\UserControls\WaveForms\FMC1278\SamplesSelectForm.Designer.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\UserControls\WaveForms\FMC1278\SamplesSelectForm.Designer.cs">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\UserControls\WaveForms\FMC1278\FMC1278-V3-CI260.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\UserControls\WaveForms\FMC1278\FMC1278-V3-CI260.cs">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\UserControls\WaveForms\FMC1278\FMC1278-V3-CI260.Designer.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\UserControls\WaveForms\FMC1278\FMC1278-V3-CI260.Designer.cs">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\UserControls\WaveForms\FMC1278\FMC1278-V4-RE321.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\UserControls\WaveForms\FMC1278\FMC1278-V4-RE321.cs">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\UserControls\WaveForms\FMC1278\FMC1278-V4-RE321.designer.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\UserControls\WaveForms\FMC1278\FMC1278-V4-RE321.designer.cs">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\UserControls\WaveForms\FMC1278\FMC1278-V2-CI220-Mode1.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\UserControls\WaveForms\FMC1278\FMC1278-V2-CI220-Mode1.cs">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\UserControls\WaveForms\FMC1278\FMC1278-V2-CI220-Mode1.Designer.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\UserControls\WaveForms\FMC1278\FMC1278-V2-CI220-Mode1.Designer.cs">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\UserControls\WaveForms\FMC1278\FMC1278-V2-CI220-Mode2.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\UserControls\WaveForms\FMC1278\FMC1278-V2-CI220-Mode2.cs">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\UserControls\WaveForms\FMC1278\FMC1278-V2-CI220-Mode2.designer.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\UserControls\WaveForms\FMC1278\FMC1278-V2-CI220-Mode2.designer.cs">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\UserControls\WaveForms\7637-2\ISO7637-2-Pulse2B.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\UserControls\WaveForms\7637-2\ISO7637-2-Pulse2B.cs">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\UserControls\WaveForms\7637-2\ISO7637-2-Pulse2B.Designer.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\UserControls\WaveForms\7637-2\ISO7637-2-Pulse2B.Designer.cs">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\UserControls\WaveForms\FMC1278\FMC1278-V2-CI230.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\UserControls\WaveForms\FMC1278\FMC1278-V2-CI230.cs">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\UserControls\WaveForms\FMC1278\FMC1278-V2-CI230.Designer.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\UserControls\WaveForms\FMC1278\FMC1278-V2-CI230.Designer.cs">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\UserControls\WaveForms\FMC1278\FMC1278-V2-CI231.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\UserControls\WaveForms\FMC1278\FMC1278-V2-CI231.cs">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\UserControls\WaveForms\FMC1278\FMC1278-V2-CI231.designer.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\UserControls\WaveForms\FMC1278\FMC1278-V2-CI231.designer.cs">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\UserControls\WaveForms\FMC1278\SamplesForm.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\UserControls\WaveForms\FMC1278\SamplesForm.cs">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\UserControls\WaveForms\FMC1278\SamplesForm.Designer.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\UserControls\WaveForms\FMC1278\SamplesForm.Designer.cs">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\UserControls\WaveForms\OBDFunction\OBD_KL30_KL87.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\UserControls\WaveForms\OBDFunction\OBD_KL30_KL87.cs">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\UserControls\WaveForms\OBDFunction\OBD_KL30_KL87.Designer.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\UserControls\WaveForms\OBDFunction\OBD_KL30_KL87.Designer.cs">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\UserControls\WaveForms\OBDFunction\OBD_Endurance.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\UserControls\WaveForms\OBDFunction\OBD_Endurance.cs">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\UserControls\WaveForms\OBDFunction\OBD_Endurance.Designer.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\UserControls\WaveForms\OBDFunction\OBD_Endurance.Designer.cs">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\UserControls\WaveForms\RENAULT\HEQ-IC-07.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\UserControls\WaveForms\RENAULT\HEQ-IC-07.cs">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\UserControls\WaveForms\RENAULT\HEQ-IC-07.Designer.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\UserControls\WaveForms\RENAULT\HEQ-IC-07.Designer.cs">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\UserControls\WaveForms\RENAULT\EQ-IC-04.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\UserControls\WaveForms\RENAULT\EQ-IC-04.cs">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\UserControls\WaveForms\RENAULT\EQ-IC-04.Designer.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\UserControls\WaveForms\RENAULT\EQ-IC-04.Designer.cs">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\UserControls\WaveForms\VinFast\PulseHV1.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\UserControls\WaveForms\VinFast\PulseHV1.cs">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\UserControls\WaveForms\VinFast\PulseHV1.Designer.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\UserControls\WaveForms\VinFast\PulseHV1.Designer.cs">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\UserControls\WaveForms\VinFast\VinsFast_PulseHV1_RiseData.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\UserControls\WaveForms\VinFast\VinsFast_PulseHV1_RiseData.cs">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\UserControls\WaveForms\VinFast\VinsFast_PulseHV1_RiseData.Designer.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\UserControls\WaveForms\VinFast\VinsFast_PulseHV1_RiseData.Designer.cs">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\UserControls\WaveForms\WaveForm.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\UserControls\WaveForms\WaveForm.cs">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\UserControls\WaveForms\WaveForm.Designer.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\UserControls\WaveForms\WaveForm.Designer.cs">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\UserControls\WaveForms\TransientReportDialog.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\UserControls\WaveForms\TransientReportDialog.cs">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\UserControls\WaveForms\TransientReportDialog.Designer.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\UserControls\WaveForms\TransientReportDialog.Designer.cs">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\UserControls\WaveForms\Volks Wagon\VW EHV-9.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\UserControls\WaveForms\Volks Wagon\VW EHV-9.cs">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\UserControls\WaveForms\Volks Wagon\VW EHV-9.designer.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\UserControls\WaveForms\Volks Wagon\VW EHV-9.designer.cs">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\UserControls\WaveForms\HyundaiMoto\HyundaiMoto-PowerResponseFeasture.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\UserControls\WaveForms\HyundaiMoto\HyundaiMoto-PowerResponseFeasture.cs">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\UserControls\WaveForms\HyundaiMoto\HyundaiMoto-PowerResponseFeasture.Designer.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\UserControls\WaveForms\HyundaiMoto\HyundaiMoto-PowerResponseFeasture.Designer.cs">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\UserControls\WaveForms\Volks Wagon\VW EHV-10-2.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\UserControls\WaveForms\Volks Wagon\VW EHV-10-2.cs">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\UserControls\WaveForms\Volks Wagon\VW EHV-10-2.Designer.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\UserControls\WaveForms\Volks Wagon\VW EHV-10-2.Designer.cs">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\UserControls\WaveForms\Volks Wagon\VW EHV-10-1.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\UserControls\WaveForms\Volks Wagon\VW EHV-10-1.cs">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\UserControls\WaveForms\Volks Wagon\VW EHV-10-1.Designer.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\UserControls\WaveForms\Volks Wagon\VW EHV-10-1.Designer.cs">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\UserControls\WaveForms\7637-2\ISO7637-2-Pulse4.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\UserControls\WaveForms\7637-2\ISO7637-2-Pulse4.cs">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\UserControls\WaveForms\7637-2\ISO7637-2-Pulse4.Designer.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\UserControls\WaveForms\7637-2\ISO7637-2-Pulse4.Designer.cs">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\UserControls\WaveForms\GMW3172\GMW3172-CrankWaveforms.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\UserControls\WaveForms\GMW3172\GMW3172-CrankWaveforms.cs">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\UserControls\WaveForms\GMW3172\GMW3172-CrankWaveforms.Designer.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\UserControls\WaveForms\GMW3172\GMW3172-CrankWaveforms.Designer.cs">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\UserControls\WaveForms\GMW3172\GMW3172-DiscreteThresholdVoltage.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\UserControls\WaveForms\GMW3172\GMW3172-DiscreteThresholdVoltage.cs">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\UserControls\WaveForms\GMW3172\GMW3172-DiscreteThresholdVoltage.Designer.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\UserControls\WaveForms\GMW3172\GMW3172-DiscreteThresholdVoltage.Designer.cs">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\UserControls\WaveForms\GMW3172\GMW3172-BatteryVoltageDropout.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\UserControls\WaveForms\GMW3172\GMW3172-BatteryVoltageDropout.cs">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\UserControls\WaveForms\GMW3172\GMW3172-BatteryVoltageDropout.Designer.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\UserControls\WaveForms\GMW3172\GMW3172-BatteryVoltageDropout.Designer.cs">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\UserControls\WaveForms\GMW3172\GMW3172-BatteryLine.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\UserControls\WaveForms\GMW3172\GMW3172-BatteryLine.cs">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\UserControls\WaveForms\GMW3172\GMW3172-BatteryLine.Designer.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\UserControls\WaveForms\GMW3172\GMW3172-BatteryLine.Designer.cs">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\UserControls\WaveForms\FMC1278\FMC1278-V2-CI260.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\UserControls\WaveForms\FMC1278\FMC1278-V2-CI260.cs">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\UserControls\WaveForms\FMC1278\FMC1278-V2-CI260.Designer.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\UserControls\WaveForms\FMC1278\FMC1278-V2-CI260.Designer.cs">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\UserControls\WaveForms\FMC1278\FMC1278-V2-CI250.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\UserControls\WaveForms\FMC1278\FMC1278-V2-CI250.cs">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\UserControls\WaveForms\FMC1278\FMC1278-V2-CI250.Designer.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\UserControls\WaveForms\FMC1278\FMC1278-V2-CI250.Designer.cs">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\UserControls\WaveForms\DataWave.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\UserControls\WaveForms\DataWave.cs">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\UserControls\WaveForms\DataWave.Designer.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\UserControls\WaveForms\DataWave.Designer.cs">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\UserControls\WaveForms\ISO16750\Load dump.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\UserControls\WaveForms\ISO16750\Load dump.cs">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\UserControls\WaveForms\ISO16750\Load dump.Designer.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\UserControls\WaveForms\ISO16750\Load dump.Designer.cs">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\UserControls\WaveForms\ISO16750\Starting profile.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\UserControls\WaveForms\ISO16750\Starting profile.cs">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\UserControls\WaveForms\ISO16750\Starting profile.Designer.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\UserControls\WaveForms\ISO16750\Starting profile.Designer.cs">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\StartupForm.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\StartupForm.cs">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\StartupForm.designer.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\StartupForm.designer.cs">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\SaveDeviceForm.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\SaveDeviceForm.cs">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\SaveDeviceForm.designer.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\SaveDeviceForm.designer.cs">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\Chart.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\Chart.cs">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\Chart.Designer.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\Chart.Designer.cs">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\CRockey2.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\CRockey2.cs">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\NavigateForm.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\NavigateForm.cs">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\NavigateForm.Designer.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\NavigateForm.Designer.cs">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\OpenDeviceForm.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\OpenDeviceForm.cs">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\OpenDeviceForm.designer.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\OpenDeviceForm.designer.cs">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\OpenForm.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\OpenForm.cs">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\OpenForm.Designer.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\OpenForm.Designer.cs">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\Event.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\Event.cs">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\ProgressForm.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\ProgressForm.cs">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\ProgressForm.Designer.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\ProgressForm.Designer.cs">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\Properties\Resources.Designer.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\Properties\Resources.Designer.cs">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\Report.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\Report.cs">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\SaveForm.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\SaveForm.cs">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\SaveForm.Designer.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\SaveForm.Designer.cs">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\SimpleTable.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\SimpleTable.cs">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\Units.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\Units.cs">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\VersionForm.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\VersionForm.cs">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\VersionForm.Designer.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\VersionForm.Designer.cs">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\CoverForm.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\CoverForm.cs">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\CoverForm.designer.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\CoverForm.designer.cs">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\Drivers.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\Drivers.cs">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\Structs.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\Structs.cs">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\Utils.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\Utils.cs">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\LoginForm.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\LoginForm.cs">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\LoginForm.designer.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\LoginForm.designer.cs">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\MainForm.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\MainForm.cs">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\MainForm.Designer.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\MainForm.Designer.cs">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\Program.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\Program.cs">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\Properties\AssemblyInfo.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\Properties\AssemblyInfo.cs">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\Properties\Settings.Designer.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\Properties\Settings.Designer.cs">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\UserControls\WaveForms\ISO16750\Momentary drop.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\UserControls\WaveForms\ISO16750\Momentary drop.cs">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\UserControls\WaveForms\ISO16750\Momentary drop.Designer.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\UserControls\WaveForms\ISO16750\Momentary drop.Designer.cs">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\UserControls\WaveForms\ISO16750\Superimposed alternating voltage.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\UserControls\WaveForms\ISO16750\Superimposed alternating voltage.cs">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\UserControls\WaveForms\ISO16750\Superimposed alternating voltage.Designer.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\UserControls\WaveForms\ISO16750\Superimposed alternating voltage.Designer.cs">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\UserControls\WaveForms\ISO16750\Voltage Drop.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\UserControls\WaveForms\ISO16750\Voltage Drop.cs">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\UserControls\WaveForms\ISO16750\Voltage Drop.Designer.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\UserControls\WaveForms\ISO16750\Voltage Drop.Designer.cs">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\UserControls\WaveForms\WaveChart.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\UserControls\WaveForms\WaveChart.cs">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\UserControls\WaveForms\WaveChart.Designer.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\UserControls\WaveForms\WaveChart.Designer.cs">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\UserControls\WaveForms\WaveFormCapture.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\UserControls\WaveForms\WaveFormCapture.cs">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\Properties\Settings.settings" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\Properties\Settings.settings">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\ClassDiagram1.cd" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\ClassDiagram1.cd">
+</Event><Event ErrorLevel="2" Project="LFT-LAB" Source="WinApp1\Devices\Resources\FOLDER_CLOSE.bmp" Description="未能将文件备份为 D:\LFT-LAB\Backup\WinApp1\Devices\Resources\FOLDER_CLOSE.bmp">
+</Event><Event ErrorLevel="2" Project="LFT-LAB" Source="WinApp1\Devices\Resources\FOLDER_OPEN.bmp" Description="未能将文件备份为 D:\LFT-LAB\Backup\WinApp1\Devices\Resources\FOLDER_OPEN.bmp">
+</Event><Event ErrorLevel="2" Project="LFT-LAB" Source="WinApp1\Devices\Resources\dB1.png" Description="未能将文件备份为 D:\LFT-LAB\Backup\WinApp1\Devices\Resources\dB1.png">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\Resources\RadiateLoop.png" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\Resources\RadiateLoop.png">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\Resources\发射环.png" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\Resources\发射环.png">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\Resources\Coils.png" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\Resources\Coils.png">
+</Event><Event ErrorLevel="2" Project="LFT-LAB" Source="WinApp1\Devices\Resources\Transducer.jpg" Description="未能将文件备份为 D:\LFT-LAB\Backup\WinApp1\Devices\Resources\Transducer.jpg">
+</Event><Event ErrorLevel="2" Project="LFT-LAB" Source="WinApp1\Devices\Resources\SG.jpg" Description="未能将文件备份为 D:\LFT-LAB\Backup\WinApp1\Devices\Resources\SG.jpg">
+</Event><Event ErrorLevel="2" Project="LFT-LAB" Source="WinApp1\Devices\Resources\NAVIGATE.gif" Description="未能将文件备份为 D:\LFT-LAB\Backup\WinApp1\Devices\Resources\NAVIGATE.gif">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\lfilab_icon.ico" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\lfilab_icon.ico">
+</Event><Event ErrorLevel="2" Project="LFT-LAB" Source="WinApp1\Devices\Resources\dB.png" Description="未能将文件备份为 D:\LFT-LAB\Backup\WinApp1\Devices\Resources\dB.png">
+</Event><Event ErrorLevel="2" Project="LFT-LAB" Source="WinApp1\Devices\Resources\freqChart.jpg" Description="未能将文件备份为 D:\LFT-LAB\Backup\WinApp1\Devices\Resources\freqChart.jpg">
+</Event><Event ErrorLevel="2" Project="LFT-LAB" Source="WinApp1\Devices\Resources\lfilab_icon.png" Description="未能将文件备份为 D:\LFT-LAB\Backup\WinApp1\Devices\Resources\lfilab_icon.png">
+</Event><Event ErrorLevel="2" Project="LFT-LAB" Source="WinApp1\Devices\Resources\Pause.png" Description="未能将文件备份为 D:\LFT-LAB\Backup\WinApp1\Devices\Resources\Pause.png">
+</Event><Event ErrorLevel="2" Project="LFT-LAB" Source="WinApp1\Devices\Resources\Start.png" Description="未能将文件备份为 D:\LFT-LAB\Backup\WinApp1\Devices\Resources\Start.png">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\LFTLAB.ico" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\LFTLAB.ico">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\LFTLAB_1.ico" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\LFTLAB_1.ico">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\Resources\ChangChengWaveForm\MomentaryDrop.png" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\Resources\ChangChengWaveForm\MomentaryDrop.png">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\AccountForm.resx" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\AccountForm.resx">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\AccountForm.zh-CN.resx" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\AccountForm.zh-CN.resx">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\ReportChangCheng\AddMultiLineObjDialog.resx" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\ReportChangCheng\AddMultiLineObjDialog.resx">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\ReportChangCheng\ChangChengReportTmpl.resx" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\ReportChangCheng\ChangChengReportTmpl.resx">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\ReportChangCheng\OpenTestTmpl.resx" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\ReportChangCheng\OpenTestTmpl.resx">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\ReportChangCheng\DeviationTmpl.resx" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\ReportChangCheng\DeviationTmpl.resx">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\ReportChangCheng\ReverseVoltageTmpl.resx" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\ReportChangCheng\ReverseVoltageTmpl.resx">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\ReportChangCheng\LoadDumpTmpl.resx" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\ReportChangCheng\LoadDumpTmpl.resx">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\ReportChangCheng\StartProfileTmpl.resx" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\ReportChangCheng\StartProfileTmpl.resx">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\ReportChangCheng\DropResetTmpl.resx" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\ReportChangCheng\DropResetTmpl.resx">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\ReportChangCheng\MomentaryDropTmpl.resx" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\ReportChangCheng\MomentaryDropTmpl.resx">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\ReportChangCheng\SlowDecreaseIncreaseTmpl.resx" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\ReportChangCheng\SlowDecreaseIncreaseTmpl.resx">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\ReportChangCheng\SuperImposedACTmpl.resx" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\ReportChangCheng\SuperImposedACTmpl.resx">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\ReportChangCheng\OverVoltageTmpl.resx" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\ReportChangCheng\OverVoltageTmpl.resx">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\ReportChangCheng\DCTestTmpl.resx" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\ReportChangCheng\DCTestTmpl.resx">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\ReportChangCheng\ShowImageForm.resx" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\ReportChangCheng\ShowImageForm.resx">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\Report\AddDeviationDialog.resx" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\Report\AddDeviationDialog.resx">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\Report\ReportCI220TestResult_UC.resx" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\Report\ReportCI220TestResult_UC.resx">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\Report\ReportCI220Tmpl.resx" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\Report\ReportCI220Tmpl.resx">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\Report\SampleSelection.resx" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\Report\SampleSelection.resx">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\Report\TestCondition_US.resx" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\Report\TestCondition_US.resx">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\SampleInfoTmpl.resx" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\SampleInfoTmpl.resx">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\TestDeviceTmpl.resx" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\TestDeviceTmpl.resx">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\CustomWaveFormTest.resx" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\CustomWaveFormTest.resx">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\CustomWaveFormTest.zh-CN.resx" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\CustomWaveFormTest.zh-CN.resx">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\CustomWaveForms\LineForm.resx" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\CustomWaveForms\LineForm.resx">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\CustomWaveForms\LineForm.zh-CN.resx" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\CustomWaveForms\LineForm.zh-CN.resx">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\CustomWaveForms\PolyLineForm.resx" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\CustomWaveForms\PolyLineForm.resx">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\CustomWaveForms\PolyLineForm.zh-CN.resx" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\CustomWaveForms\PolyLineForm.zh-CN.resx">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\CustomWaveForms\PulseForm.resx" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\CustomWaveForms\PulseForm.resx">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\CustomWaveForms\PulseForm.zh-CN.resx" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\CustomWaveForms\PulseForm.zh-CN.resx">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\CustomWaveForms\SineForm.resx" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\CustomWaveForms\SineForm.resx">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\CustomWaveForms\SineForm.zh-CN.resx" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\CustomWaveForms\SineForm.zh-CN.resx">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\CustomWaveForms\TransientPulseForm.resx" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\CustomWaveForms\TransientPulseForm.resx">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\CustomWaveForms\TransientPulseForm.zh-CN.resx" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\CustomWaveForms\TransientPulseForm.zh-CN.resx">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\CustomWaveForms\TriangleForm.resx" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\CustomWaveForms\TriangleForm.resx">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\CustomWaveForms\TriangleForm.zh-CN.resx" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\CustomWaveForms\TriangleForm.zh-CN.resx">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\CustomWave_UC.resx" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\CustomWave_UC.resx">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\CustomWave_UC.zh-CN.resx" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\CustomWave_UC.zh-CN.resx">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\Devices\AmplifierForm.resx" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\Devices\AmplifierForm.resx">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\Devices\AmplifierForm.zh-CN.resx" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\Devices\AmplifierForm.zh-CN.resx">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\Devices\Factor.resx" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\Devices\Factor.resx">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\Devices\Factor.zh-CN.resx" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\Devices\Factor.zh-CN.resx">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\Devices\General.resx" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\Devices\General.resx">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\Devices\General.zh-CN.resx" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\Devices\General.zh-CN.resx">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\Devices\OcsilloscopeForm.resx" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\Devices\OcsilloscopeForm.resx">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\Devices\OcsilloscopeForm.zh-CN.resx" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\Devices\OcsilloscopeForm.zh-CN.resx">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\Devices\RemoteCtrl.resx" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\Devices\RemoteCtrl.resx">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\Devices\RemoteCtrl.zh-CN.resx" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\Devices\RemoteCtrl.zh-CN.resx">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\Devices\SignalGeneratorForm.resx" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\Devices\SignalGeneratorForm.resx">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\Devices\SignalGeneratorForm.zh-CN.resx" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\Devices\SignalGeneratorForm.zh-CN.resx">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\EMSChart.resx" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\EMSChart.resx">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\GlobalCfgForm.resx" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\GlobalCfgForm.resx">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\MainForm.zh-CN.resx" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\MainForm.zh-CN.resx">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\NavigateForm.zh-CN.resx" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\NavigateForm.zh-CN.resx">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\PowerSupplyDialog.resx" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\PowerSupplyDialog.resx">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\RefLevel.resx" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\RefLevel.resx">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\RefLevelForm.resx" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\RefLevelForm.resx">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\RefLevelForm.zh-CN.resx" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\RefLevelForm.zh-CN.resx">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\SetChartRangeDialog.resx" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\SetChartRangeDialog.resx">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\ShutDownForm.resx" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\ShutDownForm.resx">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\ShutDownForm.zh-CN.resx" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\ShutDownForm.zh-CN.resx">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\UserControls\LevelRange.resx" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\UserControls\LevelRange.resx">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\UserControls\Time.resx" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\UserControls\Time.resx">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\UserControls\WaveForms\7637-2\ISO7637-2-Pulse1.resx" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\UserControls\WaveForms\7637-2\ISO7637-2-Pulse1.resx">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\UserControls\WaveForms\CATL\CATL_7637_4.resx" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\UserControls\WaveForms\CATL\CATL_7637_4.resx">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\UserControls\WaveForms\CATL\CATL_7637_4.zh-CN.resx" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\UserControls\WaveForms\CATL\CATL_7637_4.zh-CN.resx">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\UserControls\WaveForms\CATL\CATL Ripple.resx" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\UserControls\WaveForms\CATL\CATL Ripple.resx">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\UserControls\WaveForms\CATL\CATL Ripple.zh-CN.resx" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\UserControls\WaveForms\CATL\CATL Ripple.zh-CN.resx">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\UserControls\WaveForms\ChangAn\ChangAn Pulse7C.resx" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\UserControls\WaveForms\ChangAn\ChangAn Pulse7C.resx">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\UserControls\WaveForms\ChangAn\ChangAn Pulse7D.resx" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\UserControls\WaveForms\ChangAn\ChangAn Pulse7D.resx">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\UserControls\WaveForms\CATL\CATL square voltage.resx" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\UserControls\WaveForms\CATL\CATL square voltage.resx">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\UserControls\WaveForms\CATL\CATL square voltage.zh-CN.resx" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\UserControls\WaveForms\CATL\CATL square voltage.zh-CN.resx">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\UserControls\WaveForms\ChangCheng\CCSlowICC.resx" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\UserControls\WaveForms\ChangCheng\CCSlowICC.resx">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\UserControls\WaveForms\ChangCheng\CCSlowICC.zh-CN.resx" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\UserControls\WaveForms\ChangCheng\CCSlowICC.zh-CN.resx">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\UserControls\WaveForms\ChangCheng\OverCurrent.resx" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\UserControls\WaveForms\ChangCheng\OverCurrent.resx">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\UserControls\WaveForms\ChangCheng\ShortProtect.resx" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\UserControls\WaveForms\ChangCheng\ShortProtect.resx">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\UserControls\WaveForms\ChangCheng\OpenTest_E13.resx" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\UserControls\WaveForms\ChangCheng\OpenTest_E13.resx">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\UserControls\WaveForms\ChangCheng\GroundSupplyDeviation.resx" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\UserControls\WaveForms\ChangCheng\GroundSupplyDeviation.resx">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\UserControls\WaveForms\ChangCheng\ReversePowerSupply.resx" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\UserControls\WaveForms\ChangCheng\ReversePowerSupply.resx">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\UserControls\WaveForms\ChangCheng\LoadDump.resx" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\UserControls\WaveForms\ChangCheng\LoadDump.resx">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\UserControls\WaveForms\ChangCheng\CCFastCCC.resx" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\UserControls\WaveForms\ChangCheng\CCFastCCC.resx">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\UserControls\WaveForms\ChangCheng\CCFastCCC.zh-CN.resx" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\UserControls\WaveForms\ChangCheng\CCFastCCC.zh-CN.resx">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\UserControls\WaveForms\ChangCheng\StartProfile.resx" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\UserControls\WaveForms\ChangCheng\StartProfile.resx">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\UserControls\WaveForms\ChangCheng\VoltageDropReset.resx" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\UserControls\WaveForms\ChangCheng\VoltageDropReset.resx">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\UserControls\WaveForms\ChangCheng\ShortTimeInterrupt_E10.resx" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\UserControls\WaveForms\ChangCheng\ShortTimeInterrupt_E10.resx">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\UserControls\WaveForms\ChangCheng\MomentaryDrop.resx" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\UserControls\WaveForms\ChangCheng\MomentaryDrop.resx">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\UserControls\WaveForms\ChangCheng\SlowIncreaseDecrease.resx" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\UserControls\WaveForms\ChangCheng\SlowIncreaseDecrease.resx">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\UserControls\WaveForms\ChangCheng\SuperImposedAV.resx" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\UserControls\WaveForms\ChangCheng\SuperImposedAV.resx">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\UserControls\WaveForms\ChangCheng\OverVoltage.resx" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\UserControls\WaveForms\ChangCheng\OverVoltage.resx">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\UserControls\WaveForms\ChangCheng\ShortTimeIntDataDialogForm.resx" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\UserControls\WaveForms\ChangCheng\ShortTimeIntDataDialogForm.resx">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\UserControls\WaveForms\ChangCheng\ShortTimeInterruption.resx" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\UserControls\WaveForms\ChangCheng\ShortTimeInterruption.resx">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\UserControls\WaveForms\ChangCheng\ShortTimeInterruption.zh-CN.resx" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\UserControls\WaveForms\ChangCheng\ShortTimeInterruption.zh-CN.resx">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\UserControls\WaveForms\ChangCheng\DataDialogForm.resx" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\UserControls\WaveForms\ChangCheng\DataDialogForm.resx">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\UserControls\WaveForms\ChangCheng\HV_Ripple.resx" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\UserControls\WaveForms\ChangCheng\HV_Ripple.resx">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\UserControls\WaveForms\ChangCheng\HV_Ripple.zh-CN.resx" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\UserControls\WaveForms\ChangCheng\HV_Ripple.zh-CN.resx">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\UserControls\WaveForms\CS_00054\SignalLintShortCircuit.resx" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\UserControls\WaveForms\CS_00054\SignalLintShortCircuit.resx">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\UserControls\WaveForms\EnviromentParms_UC.resx" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\UserControls\WaveForms\EnviromentParms_UC.resx">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\UserControls\WaveForms\EnviromentParms_UC.zh-CN.resx" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\UserControls\WaveForms\EnviromentParms_UC.zh-CN.resx">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\UserControls\WaveForms\FMC1278\AWG_CI230.resx" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\UserControls\WaveForms\FMC1278\AWG_CI230.resx">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\UserControls\WaveForms\FMC1278\AWG_CI230.zh-CN.resx" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\UserControls\WaveForms\FMC1278\AWG_CI230.zh-CN.resx">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\UserControls\WaveForms\FMC1278\SIG_CI250.resx" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\UserControls\WaveForms\FMC1278\SIG_CI250.resx">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\UserControls\WaveForms\FMC1278\SIG_CI250.zh-CN.resx" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\UserControls\WaveForms\FMC1278\SIG_CI250.zh-CN.resx">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\UserControls\WaveForms\FMC1278\PFS3001.resx" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\UserControls\WaveForms\FMC1278\PFS3001.resx">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\UserControls\WaveForms\FMC1278\PFS3001.zh-CN.resx" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\UserControls\WaveForms\FMC1278\PFS3001.zh-CN.resx">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\UserControls\WaveForms\FMC1278\CI250ParmsSelect.Dialog.resx" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\UserControls\WaveForms\FMC1278\CI250ParmsSelect.Dialog.resx">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\UserControls\WaveForms\FMC1278\CI250_Correction.resx" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\UserControls\WaveForms\FMC1278\CI250_Correction.resx">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\UserControls\WaveForms\FMC1278\CI260ParmsSelect.Dialog.resx" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\UserControls\WaveForms\FMC1278\CI260ParmsSelect.Dialog.resx">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\UserControls\WaveForms\FMC1278\TTG RI150Cali.resx" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\UserControls\WaveForms\FMC1278\TTG RI150Cali.resx">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\UserControls\WaveForms\FMC1278\TTG_A12C.resx" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\UserControls\WaveForms\FMC1278\TTG_A12C.resx">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\UserControls\WaveForms\FMC1278\DeviationDialogForm.resx" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\UserControls\WaveForms\FMC1278\DeviationDialogForm.resx">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\UserControls\WaveForms\FMC1278\ReportDialog.resx" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\UserControls\WaveForms\FMC1278\ReportDialog.resx">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\UserControls\WaveForms\FMC1278\SamplesSelectForm.resx" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\UserControls\WaveForms\FMC1278\SamplesSelectForm.resx">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\UserControls\WaveForms\FMC1278\FMC1278-V3-CI260.resx" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\UserControls\WaveForms\FMC1278\FMC1278-V3-CI260.resx">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\UserControls\WaveForms\FMC1278\FMC1278-V4-RE321.resx" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\UserControls\WaveForms\FMC1278\FMC1278-V4-RE321.resx">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\UserControls\WaveForms\FMC1278\FMC1278-V2-CI220-Mode1.resx" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\UserControls\WaveForms\FMC1278\FMC1278-V2-CI220-Mode1.resx">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\UserControls\WaveForms\FMC1278\FMC1278-V2-CI220-Mode2.resx" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\UserControls\WaveForms\FMC1278\FMC1278-V2-CI220-Mode2.resx">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\UserControls\WaveForms\7637-2\ISO7637-2-Pulse2B.resx" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\UserControls\WaveForms\7637-2\ISO7637-2-Pulse2B.resx">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\UserControls\WaveForms\FMC1278\FMC1278-V2-CI230.resx" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\UserControls\WaveForms\FMC1278\FMC1278-V2-CI230.resx">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\UserControls\WaveForms\FMC1278\FMC1278-V2-CI231.resx" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\UserControls\WaveForms\FMC1278\FMC1278-V2-CI231.resx">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\UserControls\WaveForms\FMC1278\SamplesForm.resx" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\UserControls\WaveForms\FMC1278\SamplesForm.resx">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\UserControls\WaveForms\OBDFunction\OBD_KL30_KL87.resx" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\UserControls\WaveForms\OBDFunction\OBD_KL30_KL87.resx">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\UserControls\WaveForms\OBDFunction\OBD_Endurance.resx" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\UserControls\WaveForms\OBDFunction\OBD_Endurance.resx">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\UserControls\WaveForms\RENAULT\HEQ-IC-07.resx" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\UserControls\WaveForms\RENAULT\HEQ-IC-07.resx">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\UserControls\WaveForms\RENAULT\EQ-IC-04.resx" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\UserControls\WaveForms\RENAULT\EQ-IC-04.resx">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\UserControls\WaveForms\VinFast\PulseHV1.resx" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\UserControls\WaveForms\VinFast\PulseHV1.resx">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\UserControls\WaveForms\VinFast\VinsFast_PulseHV1_RiseData.resx" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\UserControls\WaveForms\VinFast\VinsFast_PulseHV1_RiseData.resx">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\UserControls\WaveForms\WaveForm.resx" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\UserControls\WaveForms\WaveForm.resx">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\UserControls\WaveForms\TransientReportDialog.resx" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\UserControls\WaveForms\TransientReportDialog.resx">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\UserControls\WaveForms\Volks Wagon\VW EHV-9.resx" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\UserControls\WaveForms\Volks Wagon\VW EHV-9.resx">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\UserControls\WaveForms\HyundaiMoto\HyundaiMoto-PowerResponseFeasture.resx" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\UserControls\WaveForms\HyundaiMoto\HyundaiMoto-PowerResponseFeasture.resx">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\UserControls\WaveForms\Volks Wagon\VW EHV-10-2.resx" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\UserControls\WaveForms\Volks Wagon\VW EHV-10-2.resx">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\UserControls\WaveForms\Volks Wagon\VW EHV-10-2.zh-CN.resx" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\UserControls\WaveForms\Volks Wagon\VW EHV-10-2.zh-CN.resx">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\UserControls\WaveForms\Volks Wagon\VW EHV-10-1.resx" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\UserControls\WaveForms\Volks Wagon\VW EHV-10-1.resx">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\UserControls\WaveForms\Volks Wagon\VW EHV-10-1.zh-CN.resx" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\UserControls\WaveForms\Volks Wagon\VW EHV-10-1.zh-CN.resx">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\UserControls\WaveForms\7637-2\ISO7637-2-Pulse4.resx" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\UserControls\WaveForms\7637-2\ISO7637-2-Pulse4.resx">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\UserControls\WaveForms\GMW3172\GMW3172-CrankWaveforms.resx" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\UserControls\WaveForms\GMW3172\GMW3172-CrankWaveforms.resx">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\UserControls\WaveForms\GMW3172\GMW3172-DiscreteThresholdVoltage.resx" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\UserControls\WaveForms\GMW3172\GMW3172-DiscreteThresholdVoltage.resx">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\UserControls\WaveForms\GMW3172\GMW3172-BatteryVoltageDropout.resx" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\UserControls\WaveForms\GMW3172\GMW3172-BatteryVoltageDropout.resx">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\UserControls\WaveForms\GMW3172\GMW3172-BatteryLine.resx" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\UserControls\WaveForms\GMW3172\GMW3172-BatteryLine.resx">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\UserControls\WaveForms\GMW3172\GMW3172-BatteryLine.zh-CN.resx" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\UserControls\WaveForms\GMW3172\GMW3172-BatteryLine.zh-CN.resx">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\UserControls\WaveForms\FMC1278\FMC1278-V2-CI260.resx" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\UserControls\WaveForms\FMC1278\FMC1278-V2-CI260.resx">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\UserControls\WaveForms\FMC1278\FMC1278-V2-CI250.resx" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\UserControls\WaveForms\FMC1278\FMC1278-V2-CI250.resx">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\UserControls\WaveForms\DataWave.resx" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\UserControls\WaveForms\DataWave.resx">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\UserControls\WaveForms\ISO16750\Load dump.resx" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\UserControls\WaveForms\ISO16750\Load dump.resx">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\UserControls\WaveForms\ISO16750\Load dump.zh-CN.resx" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\UserControls\WaveForms\ISO16750\Load dump.zh-CN.resx">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\UserControls\WaveForms\ISO16750\Starting profile.resx" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\UserControls\WaveForms\ISO16750\Starting profile.resx">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\StartupForm.resx" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\StartupForm.resx">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\StartupForm.zh-CN.resx" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\StartupForm.zh-CN.resx">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\SaveDeviceForm.resx" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\SaveDeviceForm.resx">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\SaveDeviceForm.zh-CN.resx" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\SaveDeviceForm.zh-CN.resx">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\Chart.resx" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\Chart.resx">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\NavigateForm.resx" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\NavigateForm.resx">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\OpenDeviceForm.resx" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\OpenDeviceForm.resx">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\OpenDeviceForm.zh-CN.resx" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\OpenDeviceForm.zh-CN.resx">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\OpenForm.resx" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\OpenForm.resx">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\OpenForm.zh-CN.resx" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\OpenForm.zh-CN.resx">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\ProgressForm.resx" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\ProgressForm.resx">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\Properties\Resources.resx" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\Properties\Resources.resx">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\SaveForm.resx" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\SaveForm.resx">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\SaveForm.zh-CN.resx" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\SaveForm.zh-CN.resx">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\VersionForm.resx" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\VersionForm.resx">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\VersionForm.zh-CN.resx" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\VersionForm.zh-CN.resx">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\CoverForm.resx" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\CoverForm.resx">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\LoginForm.resx" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\LoginForm.resx">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\LoginForm.zh-CN.resx" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\LoginForm.zh-CN.resx">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\MainForm.resx" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\MainForm.resx">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\UserControls\WaveForms\ISO16750\Momentary drop.resx" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\UserControls\WaveForms\ISO16750\Momentary drop.resx">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\UserControls\WaveForms\ISO16750\Superimposed alternating voltage.resx" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\UserControls\WaveForms\ISO16750\Superimposed alternating voltage.resx">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\UserControls\WaveForms\ISO16750\Superimposed alternating voltage.zh-CN.resx" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\UserControls\WaveForms\ISO16750\Superimposed alternating voltage.zh-CN.resx">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\UserControls\WaveForms\ISO16750\Voltage Drop.resx" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\UserControls\WaveForms\ISO16750\Voltage Drop.resx">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\UserControls\WaveForms\WaveChart.resx" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinApp1\UserControls\WaveForms\WaveChart.resx">
+</Event><Event ErrorLevel="1" Project="LFT-LAB" Source="WinApp1\LFT-LAB.csproj" Description="您的项目以 .NET Framework 2.0 或 3.0 为目标。如果您的项目使用的程序集需要更新的 .NET Framework，则项目生成将失败。通过单击项目菜单上的“属性”，然后在“.NET Framework”下拉框中选择一个新版本，可以更改 .NET Framework 的版本。(在 Visual Basic 中，可在单击“高级编辑器选项...”按钮时显示的“编译”选项卡上找到此下拉框。)">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\LFT-LAB.csproj" Description="项目已成功转换">
+</Event><Event ErrorLevel="3" Project="LFT-LAB" Source="WinApp1\LFT-LAB.csproj" Description="Converted">
+</Event><Event ErrorLevel="0" Project="WinFormsUI" Source="WinFormsUI\WinFormsUI.csproj" Description="项目文件已成功备份为 D:\LFT-LAB\Backup\WinFormsUI\WinFormsUI.csproj">
+</Event><Event ErrorLevel="0" Project="WinFormsUI" Source="WinFormsUI\WinFormsUI.csproj.user" Description="项目用户文件成功备份为 D:\LFT-LAB\Backup\WinFormsUI\WinFormsUI.csproj.user">
+</Event><Event ErrorLevel="0" Project="WinFormsUI" Source="WinFormsUI\AssemblyInfo.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinFormsUI\AssemblyInfo.cs">
+</Event><Event ErrorLevel="0" Project="WinFormsUI" Source="WinFormsUI\Content.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinFormsUI\Content.cs">
+</Event><Event ErrorLevel="0" Project="WinFormsUI" Source="WinFormsUI\ContentCollection.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinFormsUI\ContentCollection.cs">
+</Event><Event ErrorLevel="0" Project="WinFormsUI" Source="WinFormsUI\ContentStatesEditor.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinFormsUI\ContentStatesEditor.cs">
+</Event><Event ErrorLevel="0" Project="WinFormsUI" Source="WinFormsUI\ContentWindow.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinFormsUI\ContentWindow.cs">
+</Event><Event ErrorLevel="0" Project="WinFormsUI" Source="WinFormsUI\ContentWindowCollection.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinFormsUI\ContentWindowCollection.cs">
+</Event><Event ErrorLevel="0" Project="WinFormsUI" Source="WinFormsUI\DockHelper.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinFormsUI\DockHelper.cs">
+</Event><Event ErrorLevel="0" Project="WinFormsUI" Source="WinFormsUI\DockManager.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinFormsUI\DockManager.cs">
+</Event><Event ErrorLevel="0" Project="WinFormsUI" Source="WinFormsUI\DockWindow.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinFormsUI\DockWindow.cs">
+</Event><Event ErrorLevel="0" Project="WinFormsUI" Source="WinFormsUI\DocumentWindow.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinFormsUI\DocumentWindow.cs">
+</Event><Event ErrorLevel="0" Project="WinFormsUI" Source="WinFormsUI\DragHandler.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinFormsUI\DragHandler.cs">
+</Event><Event ErrorLevel="0" Project="WinFormsUI" Source="WinFormsUI\DragHandlerBase.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinFormsUI\DragHandlerBase.cs">
+</Event><Event ErrorLevel="0" Project="WinFormsUI" Source="WinFormsUI\DrawHelper.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinFormsUI\DrawHelper.cs">
+</Event><Event ErrorLevel="0" Project="WinFormsUI" Source="WinFormsUI\Enums.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinFormsUI\Enums.cs">
+</Event><Event ErrorLevel="0" Project="WinFormsUI" Source="WinFormsUI\EventArgs.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinFormsUI\EventArgs.cs">
+</Event><Event ErrorLevel="0" Project="WinFormsUI" Source="WinFormsUI\FloatWindow.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinFormsUI\FloatWindow.cs">
+</Event><Event ErrorLevel="0" Project="WinFormsUI" Source="WinFormsUI\FloatWindowCollection.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinFormsUI\FloatWindowCollection.cs">
+</Event><Event ErrorLevel="0" Project="WinFormsUI" Source="WinFormsUI\HiddenMdiChild.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinFormsUI\HiddenMdiChild.cs">
+</Event><Event ErrorLevel="0" Project="WinFormsUI" Source="WinFormsUI\InertButton.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinFormsUI\InertButton.cs">
+</Event><Event ErrorLevel="0" Project="WinFormsUI" Source="WinFormsUI\Localization.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinFormsUI\Localization.cs">
+</Event><Event ErrorLevel="0" Project="WinFormsUI" Source="WinFormsUI\Measures.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinFormsUI\Measures.cs">
+</Event><Event ErrorLevel="0" Project="WinFormsUI" Source="WinFormsUI\ResourceHelper.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinFormsUI\ResourceHelper.cs">
+</Event><Event ErrorLevel="0" Project="WinFormsUI" Source="WinFormsUI\TabWindow.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinFormsUI\TabWindow.cs">
+</Event><Event ErrorLevel="0" Project="WinFormsUI" Source="WinFormsUI\TabWindowSplitter.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinFormsUI\TabWindowSplitter.cs">
+</Event><Event ErrorLevel="0" Project="WinFormsUI" Source="WinFormsUI\Win32\Enums.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinFormsUI\Win32\Enums.cs">
+</Event><Event ErrorLevel="0" Project="WinFormsUI" Source="WinFormsUI\Win32\Gdi32.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinFormsUI\Win32\Gdi32.cs">
+</Event><Event ErrorLevel="0" Project="WinFormsUI" Source="WinFormsUI\Win32\Structs.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinFormsUI\Win32\Structs.cs">
+</Event><Event ErrorLevel="0" Project="WinFormsUI" Source="WinFormsUI\Win32\User32.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinFormsUI\Win32\User32.cs">
+</Event><Event ErrorLevel="0" Project="WinFormsUI" Source="WinFormsUI\Content.resx" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinFormsUI\Content.resx">
+</Event><Event ErrorLevel="0" Project="WinFormsUI" Source="WinFormsUI\DockManager.resx" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinFormsUI\DockManager.resx">
+</Event><Event ErrorLevel="0" Project="WinFormsUI" Source="WinFormsUI\FloatWindow.resx" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinFormsUI\FloatWindow.resx">
+</Event><Event ErrorLevel="0" Project="WinFormsUI" Source="WinFormsUI\HiddenMdiChild.resx" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinFormsUI\HiddenMdiChild.resx">
+</Event><Event ErrorLevel="0" Project="WinFormsUI" Source="WinFormsUI\Resources\DockWindow.AutoHideNo.bmp" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinFormsUI\Resources\DockWindow.AutoHideNo.bmp">
+</Event><Event ErrorLevel="0" Project="WinFormsUI" Source="WinFormsUI\Resources\DockWindow.AutoHideYes.bmp" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinFormsUI\Resources\DockWindow.AutoHideYes.bmp">
+</Event><Event ErrorLevel="0" Project="WinFormsUI" Source="WinFormsUI\Resources\DockWindow.CloseDisabled.bmp" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinFormsUI\Resources\DockWindow.CloseDisabled.bmp">
+</Event><Event ErrorLevel="0" Project="WinFormsUI" Source="WinFormsUI\Resources\DockWindow.CloseEnabled.bmp" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinFormsUI\Resources\DockWindow.CloseEnabled.bmp">
+</Event><Event ErrorLevel="0" Project="WinFormsUI" Source="WinFormsUI\Resources\DocumentWindow.CloseDisabled.bmp" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinFormsUI\Resources\DocumentWindow.CloseDisabled.bmp">
+</Event><Event ErrorLevel="0" Project="WinFormsUI" Source="WinFormsUI\Resources\DocumentWindow.CloseEnabled.bmp" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinFormsUI\Resources\DocumentWindow.CloseEnabled.bmp">
+</Event><Event ErrorLevel="0" Project="WinFormsUI" Source="WinFormsUI\Resources\DocumentWindow.ScrollLeftDisabled.bmp" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinFormsUI\Resources\DocumentWindow.ScrollLeftDisabled.bmp">
+</Event><Event ErrorLevel="0" Project="WinFormsUI" Source="WinFormsUI\Resources\DocumentWindow.ScrollLeftEnabled.bmp" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinFormsUI\Resources\DocumentWindow.ScrollLeftEnabled.bmp">
+</Event><Event ErrorLevel="0" Project="WinFormsUI" Source="WinFormsUI\Resources\DocumentWindow.ScrollRightDisabled.bmp" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinFormsUI\Resources\DocumentWindow.ScrollRightDisabled.bmp">
+</Event><Event ErrorLevel="0" Project="WinFormsUI" Source="WinFormsUI\Resources\DocumentWindow.ScrollRightEnabled.bmp" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinFormsUI\Resources\DocumentWindow.ScrollRightEnabled.bmp">
+</Event><Event ErrorLevel="0" Project="WinFormsUI" Source="WinFormsUI\Strings.resources" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinFormsUI\Strings.resources">
+</Event><Event ErrorLevel="0" Project="WinFormsUI" Source="WinFormsUI\Strings.zh-CN.resources" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinFormsUI\Strings.zh-CN.resources">
+</Event><Event ErrorLevel="0" Project="WinFormsUI" Source="WinFormsUI\TabWindow.resx" Description="文件已成功备份为 D:\LFT-LAB\Backup\WinFormsUI\TabWindow.resx">
+</Event><Event ErrorLevel="1" Project="WinFormsUI" Source="WinFormsUI\WinFormsUI.csproj" Description="您的项目以 .NET Framework 2.0 或 3.0 为目标。如果您的项目使用的程序集需要更新的 .NET Framework，则项目生成将失败。通过单击项目菜单上的“属性”，然后在“.NET Framework”下拉框中选择一个新版本，可以更改 .NET Framework 的版本。(在 Visual Basic 中，可在单击“高级编辑器选项...”按钮时显示的“编译”选项卡上找到此下拉框。)">
+</Event><Event ErrorLevel="0" Project="WinFormsUI" Source="WinFormsUI\WinFormsUI.csproj" Description="项目已成功转换">
+</Event><Event ErrorLevel="3" Project="WinFormsUI" Source="WinFormsUI\WinFormsUI.csproj" Description="Converted">
+</Event><Event ErrorLevel="0" Project="AMPLIFIER" Source="AMPLIFIER\AMPLIFIER.csproj" Description="项目文件已成功备份为 D:\LFT-LAB\Backup\AMPLIFIER\AMPLIFIER.csproj">
+</Event><Event ErrorLevel="0" Project="AMPLIFIER" Source="AMPLIFIER\BonnAMPL.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\AMPLIFIER\BonnAMPL.cs">
+</Event><Event ErrorLevel="0" Project="AMPLIFIER" Source="AMPLIFIER\AMPLGeneric.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\AMPLIFIER\AMPLGeneric.cs">
+</Event><Event ErrorLevel="0" Project="AMPLIFIER" Source="AMPLIFIER\Properties\AssemblyInfo.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\AMPLIFIER\Properties\AssemblyInfo.cs">
+</Event><Event ErrorLevel="0" Project="AMPLIFIER" Source="AMPLIFIER\Properties\Resources.Designer.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\AMPLIFIER\Properties\Resources.Designer.cs">
+</Event><Event ErrorLevel="0" Project="AMPLIFIER" Source="AMPLIFIER\Properties\Settings.Designer.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\AMPLIFIER\Properties\Settings.Designer.cs">
+</Event><Event ErrorLevel="0" Project="AMPLIFIER" Source="AMPLIFIER\LogicAMPL.cs" Description="文件已成功备份为 D:\LFT-LAB\Backup\AMPLIFIER\LogicAMPL.cs">
+</Event><Event ErrorLevel="0" Project="AMPLIFIER" Source="AMPLIFIER\Properties\Settings.settings" Description="文件已成功备份为 D:\LFT-LAB\Backup\AMPLIFIER\Properties\Settings.settings">
+</Event><Event ErrorLevel="0" Project="AMPLIFIER" Source="AMPLIFIER\Properties\Resources.resx" Description="文件已成功备份为 D:\LFT-LAB\Backup\AMPLIFIER\Properties\Resources.resx">
+</Event><Event ErrorLevel="1" Project="AMPLIFIER" Source="AMPLIFIER\AMPLIFIER.csproj" Description="您的项目以 .NET Framework 2.0 或 3.0 为目标。如果您的项目使用的程序集需要更新的 .NET Framework，则项目生成将失败。通过单击项目菜单上的“属性”，然后在“.NET Framework”下拉框中选择一个新版本，可以更改 .NET Framework 的版本。(在 Visual Basic 中，可在单击“高级编辑器选项...”按钮时显示的“编译”选项卡上找到此下拉框。)">
+</Event><Event ErrorLevel="0" Project="AMPLIFIER" Source="AMPLIFIER\AMPLIFIER.csproj" Description="项目已成功转换">
+</Event><Event ErrorLevel="3" Project="AMPLIFIER" Source="AMPLIFIER\AMPLIFIER.csproj" Description="Converted">
+</Event><Event ErrorLevel="0" Project="Setup1.vdproj" Source="Setup1\Setup1.vdproj" Description="项目文件已成功备份为 D:\LFT-LAB\Backup\Setup1\Setup1.vdproj">
+</Event><Event ErrorLevel="0" Project="" Source="LFT-LAB.sln" Description="成功转换解决方案">
+</Event><Event ErrorLevel="3" Project="" Source="LFT-LAB.sln" Description="Converted">
+</Event><Event ErrorLevel="0" Project="DriverIf" Source="DriverIf\DriverIf.csproj" Description="扫描完成: 项目文件不需要升级。">
+</Event><Event ErrorLevel="0" Project="MONITORDRIVERS" Source="MONITORDRIVERS\MONITORDRIVERS.csproj" Description="扫描完成: 项目文件不需要升级。">
+</Event><Event ErrorLevel="0" Project="SGDRIVERS" Source="SGDRIVERS\SGDRIVERS.csproj" Description="扫描完成: 项目文件不需要升级。">
+</Event><Event ErrorLevel="0" Project="LFT-LAB" Source="WinApp1\LFT-LAB.csproj" Description="扫描完成: 项目文件不需要升级。">
+</Event><Event ErrorLevel="0" Project="WinFormsUI" Source="WinFormsUI\WinFormsUI.csproj" Description="扫描完成: 项目文件不需要升级。">
+</Event><Event ErrorLevel="0" Project="AMPLIFIER" Source="AMPLIFIER\AMPLIFIER.csproj" Description="扫描完成: 项目文件不需要升级。">
+</Event></UpgradeLog>

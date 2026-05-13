@@ -1,0 +1,394 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!-- 
+    Microsoft ResX Schema 
+    
+    Version 2.0
+    
+    The primary goals of this format is to allow a simple XML format 
+    that is mostly human readable. The generation and parsing of the 
+    various data types are done through the TypeConverter classes 
+    associated with the data types.
+    
+    Example:
+    
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+                
+    There are any number of "resheader" rows that contain simple 
+    name/value pairs.
+    
+    Each data row contains a name, and value. The row also contains a 
+    type or mimetype. Type corresponds to a .NET class that support 
+    text/value conversion through the TypeConverter architecture. 
+    Classes that don't support this are serialized and stored with the 
+    mimetype set.
+    
+    The mimetype is used for serialized objects, and tells the 
+    ResXResourceReader how to depersist the object. This is currently not 
+    extensible. For a given mimetype the value must be set accordingly:
+    
+    Note - application/x-microsoft.net.object.binary.base64 is the format 
+    that the ResXResourceWriter will generate, however the reader can 
+    read any of the formats listed below.
+    
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+    
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array 
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <assembly alias="System.Drawing" name="System.Drawing, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a" />
+  <data name="label1.Location" type="System.Drawing.Point, System.Drawing">
+    <value>672, 395</value>
+  </data>
+  <data name="label1.Size" type="System.Drawing.Size, System.Drawing">
+    <value>83, 12</value>
+  </data>
+  <data name="label1.Text" xml:space="preserve">
+    <value>频率（MHz）：</value>
+  </data>
+  <data name="label2.Location" type="System.Drawing.Point, System.Drawing">
+    <value>672, 422</value>
+  </data>
+  <data name="label2.Size" type="System.Drawing.Size, System.Drawing">
+    <value>41, 12</value>
+  </data>
+  <data name="label2.Text" xml:space="preserve">
+    <value>因子：</value>
+  </data>
+  <data name="button1.Location" type="System.Drawing.Point, System.Drawing">
+    <value>672, 474</value>
+  </data>
+  <data name="button1.Text" xml:space="preserve">
+    <value>插入行</value>
+  </data>
+  <data name="button2.Location" type="System.Drawing.Point, System.Drawing">
+    <value>757, 474</value>
+  </data>
+  <data name="button2.Text" xml:space="preserve">
+    <value>删除行</value>
+  </data>
+  <data name="button3.Location" type="System.Drawing.Point, System.Drawing">
+    <value>164, 515</value>
+  </data>
+  <data name="button3.Size" type="System.Drawing.Size, System.Drawing">
+    <value>81, 23</value>
+  </data>
+  <data name="button3.Text" xml:space="preserve">
+    <value>导入</value>
+  </data>
+  <data name="button4.Location" type="System.Drawing.Point, System.Drawing">
+    <value>371, 515</value>
+  </data>
+  <data name="button4.Text" xml:space="preserve">
+    <value>保存</value>
+  </data>
+  <data name="button5.Location" type="System.Drawing.Point, System.Drawing">
+    <value>468, 515</value>
+  </data>
+  <data name="button5.Text" xml:space="preserve">
+    <value>退出</value>
+  </data>
+  <data name="button7.Location" type="System.Drawing.Point, System.Drawing">
+    <value>265, 515</value>
+  </data>
+  <data name="button7.Text" xml:space="preserve">
+    <value>更新曲线图</value>
+  </data>
+  <data name="label3.Size" type="System.Drawing.Size, System.Drawing">
+    <value>89, 12</value>
+  </data>
+  <data name="label3.Text" xml:space="preserve">
+    <value>修正因子名称：</value>
+  </data>
+  <data name="nudFactor.Location" type="System.Drawing.Point, System.Drawing">
+    <value>757, 420</value>
+  </data>
+  <data name="nudFreq.Location" type="System.Drawing.Point, System.Drawing">
+    <value>757, 393</value>
+  </data>
+  <data name="nudFreq.Size" type="System.Drawing.Size, System.Drawing">
+    <value>120, 21</value>
+  </data>
+  <assembly alias="System.Windows.Forms" name="System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" />
+  <data name="label4.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="label4.Location" type="System.Drawing.Point, System.Drawing">
+    <value>672, 450</value>
+  </data>
+  <data name="label4.Size" type="System.Drawing.Size, System.Drawing">
+    <value>65, 12</value>
+  </data>
+  <data name="label4.Text" xml:space="preserve">
+    <value>因子单位：</value>
+  </data>
+  <data name="tbTmplName.Size" type="System.Drawing.Size, System.Drawing">
+    <value>541, 21</value>
+  </data>
+  <data name="cbFreqLog.Location" type="System.Drawing.Point, System.Drawing">
+    <value>679, 59</value>
+  </data>
+  <data name="cbFreqLog.Size" type="System.Drawing.Size, System.Drawing">
+    <value>72, 16</value>
+  </data>
+  <data name="cbFreqLog.Text" xml:space="preserve">
+    <value>频率对数</value>
+  </data>
+  <data name="cbFactorLog.Location" type="System.Drawing.Point, System.Drawing">
+    <value>796, 59</value>
+  </data>
+  <data name="cbFactorLog.Size" type="System.Drawing.Size, System.Drawing">
+    <value>72, 16</value>
+  </data>
+  <data name="cbFactorLog.Text" xml:space="preserve">
+    <value>因子对数</value>
+  </data>
+  <data name="panel1.Location" type="System.Drawing.Point, System.Drawing">
+    <value>16, 59</value>
+  </data>
+  <data name="panel1.Size" type="System.Drawing.Size, System.Drawing">
+    <value>650, 430</value>
+  </data>
+  <data name="cbxUnit.Items1" xml:space="preserve">
+    <value>dB/m</value>
+  </data>
+  <data name="cbxUnit.Items3" xml:space="preserve">
+    <value>dBµV</value>
+  </data>
+  <data name="cbxUnit.Items4" xml:space="preserve">
+    <value>dBm</value>
+  </data>
+  <data name="cbxUnit.Items6" xml:space="preserve">
+    <value>dBµV/m</value>
+  </data>
+  <data name="cbxUnit.Items7" xml:space="preserve">
+    <value>dBpT</value>
+  </data>
+  <data name="cbxUnit.Items8" xml:space="preserve">
+    <value>dBmW/m/m</value>
+  </data>
+  <data name="cbxUnit.Items9" xml:space="preserve">
+    <value>dBΩ</value>
+  </data>
+  <data name="cbxUnit.Items10" xml:space="preserve">
+    <value>dBpT/µV</value>
+  </data>
+  <data name="cbxUnit.Items11" xml:space="preserve">
+    <value>dBµT</value>
+  </data>
+  <data name="cbxUnit.Items12" xml:space="preserve">
+    <value>µA</value>
+  </data>
+  <data name="cbxUnit.Items13" xml:space="preserve">
+    <value>V</value>
+  </data>
+  <data name="cbxUnit.Items14" xml:space="preserve">
+    <value>mV</value>
+  </data>
+  <data name="cbxUnit.Items15" xml:space="preserve">
+    <value>µV</value>
+  </data>
+  <data name="cbxUnit.Items16" xml:space="preserve">
+    <value>W</value>
+  </data>
+  <data name="cbxUnit.Items17" xml:space="preserve">
+    <value>mW</value>
+  </data>
+  <data name="cbxUnit.Items18" xml:space="preserve">
+    <value>µW</value>
+  </data>
+  <data name="cbxUnit.Items19" xml:space="preserve">
+    <value>A/m</value>
+  </data>
+  <data name="cbxUnit.Items20" xml:space="preserve">
+    <value>V/m</value>
+  </data>
+  <data name="cbxUnit.Location" type="System.Drawing.Point, System.Drawing">
+    <value>757, 447</value>
+  </data>
+  <data name="panel2.Location" type="System.Drawing.Point, System.Drawing">
+    <value>672, 81</value>
+  </data>
+  <data name="panel2.Size" type="System.Drawing.Size, System.Drawing">
+    <value>219, 306</value>
+  </data>
+  <data name="cbYAxisDescription.Location" type="System.Drawing.Point, System.Drawing">
+    <value>679, 508</value>
+  </data>
+  <data name="cbYAxisDescription.Size" type="System.Drawing.Size, System.Drawing">
+    <value>66, 16</value>
+  </data>
+  <data name="cbYAxisDescription.Text" xml:space="preserve">
+    <value>Y轴标题</value>
+  </data>
+  <data name="tbYAxisCaption.Location" type="System.Drawing.Point, System.Drawing">
+    <value>679, 530</value>
+  </data>
+  <assembly alias="mscorlib" name="mscorlib, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" />
+  <data name="$this.AutoScroll" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="$this.ClientSize" type="System.Drawing.Size, System.Drawing">
+    <value>927, 558</value>
+  </data>
+  <data name="$this.Icon" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+    <value>
+        AAABAAEAICAAAAEAIACoEAAAFgAAACgAAAAgAAAAQAAAAAEAIAAAAAAAgBAAAAAAAAAAAAAAAAAAAAAA
+        AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+        AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+        AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+        AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+        AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+        AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+        AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+        AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+        AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+        AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+        AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+        AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+        AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+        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
+        AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+        AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+        AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+        AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+        AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+        AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+        AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+        AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+        AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+        AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+        AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+        AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+        AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+        AAAAAAAAAAAAAAAAAAAAAAAA///////////////////////////////////////////w//4/4BHmP+AB
+        wh/gAcAf4ADAD+AAgA/wAAAP8AAAB/AAAAf4AAAD+AQAAfwEAAH8AAgA/gAMAP8ADgH/gA8B/8AP8f//
+        //////////////////////////////////8=
+</value>
+  </data>
+  <data name="$this.Text" xml:space="preserve">
+    <value>修正因子</value>
+  </data>
+</root>

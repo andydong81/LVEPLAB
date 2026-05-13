@@ -1,0 +1,13 @@
+D:\work\LEVP\new\LVEP-LAB VS2010\TmprChamber\bin\Debug\TmprChamber.dll
+D:\work\LEVP\new\LVEP-LAB VS2010\TmprChamber\bin\Debug\TmprChamber.pdb
+D:\work\LEVP\new\LVEP-LAB VS2010\TmprChamber\bin\Debug\DriverIf.dll
+D:\work\LEVP\new\LVEP-LAB VS2010\TmprChamber\bin\Debug\Ivi.Visa.Interop.dll
+D:\work\LEVP\new\LVEP-LAB VS2010\TmprChamber\bin\Debug\NationalInstruments.Common.Native.dll
+D:\work\LEVP\new\LVEP-LAB VS2010\TmprChamber\bin\Debug\NationalInstruments.NI4882.dll
+D:\work\LEVP\new\LVEP-LAB VS2010\TmprChamber\bin\Debug\NationalInstruments.VisaNS.dll
+D:\work\LEVP\new\LVEP-LAB VS2010\TmprChamber\bin\Debug\DriverIf.pdb
+D:\work\LEVP\new\LVEP-LAB VS2010\TmprChamber\obj\Debug\TmprChamber.csprojResolveAssemblyReference.cache
+D:\work\LEVP\new\LVEP-LAB VS2010\TmprChamber\obj\Debug\TmprChamber.Properties.Resources.resources
+D:\work\LEVP\new\LVEP-LAB VS2010\TmprChamber\obj\Debug\TmprChamber.csproj.GenerateResource.Cache
+D:\work\LEVP\new\LVEP-LAB VS2010\TmprChamber\obj\Debug\TmprChamber.dll
+D:\work\LEVP\new\LVEP-LAB VS2010\TmprChamber\obj\Debug\TmprChamber.pdb

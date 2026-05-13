@@ -1,0 +1,101 @@
+namespace LFILAB.Devices
+{
+    partial class VoltageMeterForm
+    {
+        /// <summary>
+        /// Required designer variable.
+        /// </summary>
+        private System.ComponentModel.IContainer components = null;
+
+        /// <summary>
+        /// Clean up any resources being used.
+        /// </summary>
+        /// <param name="disposing">true if managed resources should be disposed; otherwise, false.</param>
+        protected override void Dispose(bool disposing)
+        {
+            if (disposing && (components != null))
+            {
+                components.Dispose();
+            }
+            base.Dispose(disposing);
+        }
+
+        #region Windows Form Designer generated code
+
+        /// <summary>
+        /// Required method for Designer support - do not modify
+        /// the contents of this method with the code editor.
+        /// </summary>
+        private void InitializeComponent()
+        {
+            System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(WarmBoxForm));
+            this.general1 = new LFILAB.Devices.General();
+            this.remoteCtrl1 = new LFILAB.Devices.RemoteCtrl();
+            this.label1 = new System.Windows.Forms.Label();
+            this.tbTmplName = new System.Windows.Forms.TextBox();
+            this.btnSave = new System.Windows.Forms.Button();
+            this.btnCancel = new System.Windows.Forms.Button();
+            this.SuspendLayout();
+            // 
+            // general1
+            // 
+            resources.ApplyResources(this.general1, "general1");
+            this.general1.Name = "general1";
+            // 
+            // remoteCtrl1
+            // 
+            resources.ApplyResources(this.remoteCtrl1, "remoteCtrl1");
+            this.remoteCtrl1.Name = "remoteCtrl1";
+            // 
+            // label1
+            // 
+            resources.ApplyResources(this.label1, "label1");
+            this.label1.Name = "label1";
+            // 
+            // tbTmplName
+            // 
+            resources.ApplyResources(this.tbTmplName, "tbTmplName");
+            this.tbTmplName.Name = "tbTmplName";
+            // 
+            // btnSave
+            // 
+            resources.ApplyResources(this.btnSave, "btnSave");
+            this.btnSave.Name = "btnSave";
+            this.btnSave.UseVisualStyleBackColor = true;
+            this.btnSave.Click += new System.EventHandler(this.btnSave_Click);
+            // 
+            // btnCancel
+            // 
+            resources.ApplyResources(this.btnCancel, "btnCancel");
+            this.btnCancel.Name = "btnCancel";
+            this.btnCancel.UseVisualStyleBackColor = true;
+            this.btnCancel.Click += new System.EventHandler(this.btnCancel_Click);
+            // 
+            // WarmBoxForm
+            // 
+            resources.ApplyResources(this, "$this");
+            this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
+            this.Controls.Add(this.btnCancel);
+            this.Controls.Add(this.btnSave);
+            this.Controls.Add(this.tbTmplName);
+            this.Controls.Add(this.label1);
+            this.Controls.Add(this.remoteCtrl1);
+            this.Controls.Add(this.general1);
+            this.FormBorderStyle = System.Windows.Forms.FormBorderStyle.SizableToolWindow;
+            this.Name = "WarmBoxForm";
+            this.FormClosing += new System.Windows.Forms.FormClosingEventHandler(this.SignalGeneratorForm_FormClosing);
+            this.ResumeLayout(false);
+            this.PerformLayout();
+
+        }
+
+        #endregion
+
+        private General general1;
+        private RemoteCtrl remoteCtrl1;
+        private System.Windows.Forms.Label label1;
+        private System.Windows.Forms.TextBox tbTmplName;
+        private System.Windows.Forms.Button btnSave;
+        private System.Windows.Forms.Button btnCancel;
+    }
+}

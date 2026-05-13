@@ -1,0 +1,13 @@
+D:\work\LEVP\new\LVEP-LAB VS2010\SGDRIVERS\bin\Debug\SGDRIVERS.dll
+D:\work\LEVP\new\LVEP-LAB VS2010\SGDRIVERS\bin\Debug\SGDRIVERS.pdb
+D:\work\LEVP\new\LVEP-LAB VS2010\SGDRIVERS\bin\Debug\DriverIf.dll
+D:\work\LEVP\new\LVEP-LAB VS2010\SGDRIVERS\bin\Debug\Ivi.Visa.Interop.dll
+D:\work\LEVP\new\LVEP-LAB VS2010\SGDRIVERS\bin\Debug\NationalInstruments.Common.Native.dll
+D:\work\LEVP\new\LVEP-LAB VS2010\SGDRIVERS\bin\Debug\NationalInstruments.NI4882.dll
+D:\work\LEVP\new\LVEP-LAB VS2010\SGDRIVERS\bin\Debug\NationalInstruments.VisaNS.dll
+D:\work\LEVP\new\LVEP-LAB VS2010\SGDRIVERS\bin\Debug\SGINTF.dll
+D:\work\LEVP\new\LVEP-LAB VS2010\SGDRIVERS\bin\Debug\DriverIf.pdb
+D:\work\LEVP\new\LVEP-LAB VS2010\SGDRIVERS\bin\Debug\SGINTF.pdb
+D:\work\LEVP\new\LVEP-LAB VS2010\SGDRIVERS\obj\Debug\SGDRIVERS.csprojResolveAssemblyReference.cache
+D:\work\LEVP\new\LVEP-LAB VS2010\SGDRIVERS\obj\Debug\SGDRIVERS.dll
+D:\work\LEVP\new\LVEP-LAB VS2010\SGDRIVERS\obj\Debug\SGDRIVERS.pdb
